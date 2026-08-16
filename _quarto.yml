@@ -45,24 +45,18 @@ book:
   page-footer:  CC-BY (2025) Ashley Robertson & Wil Toivo
   chapters:
   - index.qmd
-  - part: Assessment Information
-    chapters:
-    - 01_Data_skills.qmd
-    - 02_Multiple_choice_questions.qmd
-    - 03_Qualitative_portfolio.qmd
-    - 04_Qualitative_report.qmd
   - part: Qualitative Project Information
     chapters:
-    - 05_labs.qmd
-    - 06_preparation.qmd
-    - 07_data_collection_processing.qmd
-    - 08_analysis.qmd
-    - 09_academic_writing.qmd
+    - 01_labs.qmd
+    - 02_preparation.qmd
+    - 03_data_collection_processing.qmd
+    - 04_analysis.qmd
+    - 05_academic_writing.qmd
   - part: Summative Submissions
     chapters:
-    - 10_group_proposal.qmd
-    - 11_qualitative_report.qmd
-    - 12_FAQs.qmd
+    - 06_group_proposal.qmd
+    - 07_qualitative_report.qmd
+    - 08_FAQs.qmd
   appendices:
     - appendix_a_showcase.qmd
 bibliography: include/references.bib
