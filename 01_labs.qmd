@@ -57,15 +57,15 @@ Choose whether a quantitative or qualitative design is most appropriate for each
 
 In Lab 2, you will form into the groups that you will  be in for the rest of the semester. You will be able to find your group in the spreadsheet at the bottom of the Week 2 Moodle (please note the spreadsheet will only become available once it has been released at the start of Week 2). In these groups, you will a) design, run and transcribe a focus group with a group in your lab as your participants, b) participate in another group's focus group, and c) write a qualitative group proposal. 
 
-In today's lab, there will be some time spent getting to know each other, then we will ask you to develop a group agreement (see below). You should also discuss the different topics that you can choose for your project (see **Chapter 6.3** in this book), seeing whether any stand out as preferred options among the group.
+In today's lab, there will be some time spent getting to know each other, then we will ask you to develop a group agreement (see below). You should also discuss the different topics that you can choose for your project (see the [Topic Guide](02_preparation.qmd#topic-guide) in the Preparation chapter), seeing whether any stand out as preferred options among the group.
 
 ### Lab 2 Activity 1: Group Agreements and Task Allocation
 
 We appreciate that group work can be challenging and we want to support you to have an enjoyable and educational group work experience. To that end, we would like each group to create a group agreement that all members sign. The purpose of this is for the group to come together and establish common ground and rules that each of the group members is committed to. 
 
-After you have all introduced yourselves, download the [group agreement template](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/EX0j7-IboldEnapucgQ7h-YBgvV1_YeuUcNhWi9z_996oQ?e=BkLLbx). Then look at the list of potential items to include. These are provided within the template document itself, as well as in **Chapter 6.2.1.** As a group, discuss which items you want to include in addition to the standard ones provided, and if there are any you would like to edit or add outside of this list. 
+After you have all introduced yourselves, download the [group agreement template](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/EX0j7-IboldEnapucgQ7h-YBgvV1_YeuUcNhWi9z_996oQ?e=BkLLbx). Then look at the list of potential items to include. These are in [Group Agreement Items](02_preparation.qmd#group-agreement-items-see-lab-2) in the Preparation chapter. As a group, discuss which items you want to include in addition to the standard ones provided, and if there are any you would like to edit or add outside of this list. 
 
-After this, you should allocate tasks for the **group proposal** among the members of the group. A starter list of tasks is provided in the template as well as in **Chapter 6.2.2**. The task allocation must be uploaded in the same document as the signed group agreement.
+After this, you should allocate tasks for the **group proposal** among the members of the group. A starter list of tasks is in [Group Proposal Task Allocation](02_preparation.qmd#group-proposal-task-allocation-see-lab-2) in the Preparation chapter. The task allocation must be uploaded in the same document as the signed group agreement.
 
 Work on a collaborative document on OneDrive to create your group work agreement and allocation of tasks for the group proposal. Once the group is happy with their agreement, *each group member* should sign it and submit it to Moodle individually (Formative Assessment Section). You can either all sign the same document and upload a copy each, or you can sign separately and upload the copy that only you have signed. Each person should submit their signed group agreement and task allocation before their lab in Week 3. 
 
@@ -203,13 +203,13 @@ negatively?”
 
 ## Week 4 Lab 4: Developing Focus Group questions
 
-In Lab 4, we will work on developing questions for your focus group. We have made a bank of questions available to you. You can find these in Chapter 7.2 of this book. Please select any questions that you would like to use and then adapt them to suit your research question. 
+In Lab 4, we will work on developing questions for your focus group. We have made a bank of questions available to you. You can find these in the [Question bank](03_data_collection_processing.qmd#question-bank) in the Data collection and processing chapter. Please select any questions that you would like to use and then adapt them to suit your research question. 
 
 If you have developed a research question that means you need different focus group questions to those in the question bank,then you may need to make up some new questions to go into your focus group schedule. 
 
 If you develop new questions that have not been adapted from the bank of questions provided, please ensure you do the following:
 
-1. Questions must be developed using the guidance provided to you in this lab and the information provided in Chapter 7.3 of this book.
+1. Questions must be developed using the guidance provided to you in this lab and the information in [How to structure your focus group schedule](03_data_collection_processing.qmd#how-to-structure-your-focus-group-schedule) in the Data collection and processing chapter.
 2. You **must** attend your tutor's office hours and ask for feedback on your questions. 
 
 If, however, you only use questions from the bank that is supplied or make minor tweaks, you are not *required* to formally discuss these with your tutor (although you are welcome to do so if you have specific questions that you want to ask). 
@@ -264,7 +264,7 @@ In this week's lab, we will cover some key things that you will need to know in 
 ### Lab 5 Activity 1: Allocation of tasks
 
 
-Look at the list of [focus group tasks](https://ashleyerobertson.github.io/RM2_F2F_quali_book_v4/06_preparation.html#focus-group-task-allocation-see-lab-5) in the Group project: Preparation chapter of this book (Chapter 6.2.3).
+Look at the list of [focus group tasks](02_preparation.qmd#focus-group-task-allocation-see-lab-5) in the Preparation chapter.
 
 Allocate tasks between your group members (write this down and make sure everybody has a copy of it). If you are missing group members, make sure to catch up with them to discuss task allocation. 
 

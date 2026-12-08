@@ -42,7 +42,7 @@ Insert labels beside quotes - what is interesting about the quote? What does it 
 
 ### How to actually do the coding (logistically)?
 
-While there are many different ways to approach this, **for your RM2 report you must code using Microsoft Word by adding comments**. This is so that we can see your process of coding with time stamps on the comments (we ask you to submit your full coding as a part of your [qualitative report submission document](https://ashleyerobertson.github.io/RM2_F2F_quali_book_v4/11_qualitative_report.html#submission-2-step-by-step-evidence-of-the-analysis-process). Do not use any other coding software or approach.
+While there are many different ways to approach this, **for your RM2 report you must code using Microsoft Word by adding comments**. This is so that we can see your process of coding with time stamps on the comments (we ask you to submit your full coding as a part of your [qualitative report submission document](07_qualitative_report.qmd#submission-2-step-by-step-evidence-of-the-analysis-process). Do not use any other coding software or approach.
 
 Code using Word, by adding comments
 ```{r img-commentcoded, echo=FALSE, fig.cap="Example of a transcript coded using comments on Microsoft Word"}
