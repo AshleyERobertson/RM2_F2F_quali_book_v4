@@ -98,7 +98,7 @@ We have a number of different processes in place to ensure confidentiality, and 
 
 **5. How is the FG is going to be operationalised? Are we supposed to host a meeting with the other group as a full team, and assign one person asking questions while the rest of us doing note-taking?**
 
-You can find out more information about this in the [Data collection and processing](03_data_collection_processing.qmd) chapter. In a nutshell, you will run the focus group with the other group, either online on Teams or in person, and record it on Teams. Two people from your group at a minimum have to attend the group (the facilitator and note-taker). However, if the rest of your team would like to come along and watch (or take notes, if they wish), then this is fine as long as the group being interviewed agree (please ask them in advance). From the group running the focus group, only the facilitator should speak (other than introductions) - anyone who is just watching must not engage in the focus group at any point. 
+You can find out more information about this in the [Data collection and processing](03_data_collection_processing.qmd) chapter. In a nutshell, you will run the focus group with the other group, either online on Teams or in person, and record it on Teams. Two people from your group at a minimum have to attend the group (the facilitator and note-taker). If your focus group is online, the rest of your team can come along and watch (or take notes, if they wish), as long as the group being interviewed agree (please ask them in advance). If it is in person, only the facilitator and the note-taker can attend. From the group running the focus group, only the facilitator should speak (other than introductions) - anyone who is just watching must not engage in the focus group at any point. 
 
 **6. In terms of piloting the focus group schedule, who should this be with? Does it need to be within our lab or this course?**
 
@@ -118,15 +118,19 @@ Yes, this sounds like a good idea. You can send things separately though if it i
 
 **10. We’ve picked two people to run the focus group (facilitator and note-taker) but the rest of us would like to attend. Would this be okay?**
 
-As long as your focus group participants agree to this, then it’s fine. However, the extra observers should not take part in the discussion, and if the focus group is online, they should keep their microphones and cameras off - this way the participants can focus on the facilitator and the questions being asked.
+If your focus group is online, this is fine as long as your participants agree to it. The extra observers should not take part in the discussion, and they should keep their microphones and cameras off. This way, the participants can focus on the facilitator and the questions being asked.
+
+**11. Can the rest of our group attend if we run the focus group in person?**
+
+No. For in-person focus groups, only the facilitator and the note-taker from your group can attend. Everyone else in the room should be a participant.
 
 
-**11. Can we share the role of moderator/swap half-way with the note-taker?**
+**12. Can we share the role of moderator/swap half-way with the note-taker?**
 
 If you want to do this, that’s okay. However, please let your participants know at the start of the group, and specify the role of each person. 
 
 
-**12. How do we use Microsoft Forms for gathering demographics or sharing information sheet and consent forms?**
+**13. How do we use Microsoft Forms for gathering demographics or sharing information sheet and consent forms?**
 
 You should use Microsoft Forms for gathering demographics  - guidance is given in the [Collecting demographics](03_data_collection_processing.qmd#collecting-demographics) section.
 
@@ -146,45 +150,41 @@ APA 7th. You can find guidance on this in the following places: [OWL Purdue](htt
 
 You can find guidance on this in the [Qualitative report](07_qualitative_report.qmd) chapter
 
-**3. Is our report written in a specific style, e.g. IPA, thematic analysis etc?**
-
-You must use thematic analysis to analyse your data from the focus group. We are covering this in detail in the lectures and labs. 
-
-**4. Will we be able to reuse the information from our group proposal in our qualitative report?**
+**3. Will we be able to reuse the information from our group proposal in our qualitative report?**
 
 You can use the same sources, but must not copy and paste information from your group proposal into your qualitative report. This could be considered as plagiarism, and therefore you must rewrite any information you had in your group proposal that you plan to use for your qualitative report. 
 
-**5. Do we need to make/outline study objectives in the introduction? And can they be different to the whole group or can this be decided alone?**
+**4. Do we need to make/outline study objectives in the introduction? And can they be different to the whole group or can this be decided alone?**
 
 It would be good to broadly state the aim of the study in your introduction. As long as it’s relevant to the data you collected, there is some flexibility in the individual part of the project.
 
-**6. Do we have to write about the ethical considerations in the methods section of our qualitative project?**
+**5. Do we have to write about the ethical considerations in the methods section of our qualitative project?**
 
 Yes, although you do not have the space to go into lots and lots of detail. So, you could mention anonymity and confidentiality, for example, and how you dealt with this in your group. You could also mention the steps you took to make participants feel comfortable. 
 
 
-**7. Will the qualitative report guide include estimate word counts for each section of the report?**
+**6. Will the qualitative report guide include estimate word counts for each section of the report?**
 
 We have suggested word counts for each section in the [Qualitative report](07_qualitative_report.qmd) chapter. Please note that these are not set in stone, but give an indication of how you might want to break down the report. 
 
-**8. I take it that we are meant to indicate if we are using a constructionist or realist/experientialist framework for the analysis.  Are we free to choose this or are there any recommendations? I would assume that focusing on semantic themes is more doable given the limited word count?  Also, where would we state this? In the methods section or at the start of the analysis?** 
+**7. I take it that we are meant to indicate if we are using a constructionist or realist/experientialist framework for the analysis.  Are we free to choose this or are there any recommendations? I would assume that focusing on semantic themes is more doable given the limited word count?  Also, where would we state this? In the methods section or at the start of the analysis?** 
 
 Yes, you should mention the theoretical perspective you have taken with your analysis in your Methods section. This should not be extensive (a sentence or two would suffice). Try to tell us why you have chosen the particular approach that you have. 
 
 It’s important to take the word limit into account, so it could well be the case that focusing at a semantic level will be more doable  - the key thing in your analysis is that you try to go beyond description, and develop a narrative. 
 
-**9. According to Braun and Clarke (2013) a good analysis section will link back to relevant research previously done on the topic (i.e citations to link it to the wider literature) however, i would presume that this will be better suited to the discussion section of our project given the word count? Or should we cite previous research to link our themes within the analysis section?**
+**8. According to Braun and Clarke (2013) a good analysis section will link back to relevant research previously done on the topic (i.e citations to link it to the wider literature) however, i would presume that this will be better suited to the discussion section of our project given the word count? Or should we cite previous research to link our themes within the analysis section?**
 
 Qual reports are written in one of two ways: 1) where the analysis and discussion are in separate sections  - in the analysis, you report your findings, in the discussion, you link your findings to the literature, identify limitations etc. 2) you have a joint analysis and discussion section, where you both present your results and link them to the research. Braun & Clarke are talking about the second, whereas we’re doing the first option. Although there are excellent reasons to do the second, this is an introductory course and we want to keep things as simple as possible to help build you up towards your dissertation. Therefore, your report should follow the usual report structure, meaning you should focus on presenting your themes in the analysis section - like with the quant report, you will then have a separate Discussion section where you link to the literature.
 
-**11. In the thematic analysis, what should we do if two participants give opposite answers for the same questions. how do we deal with that conflict?**
+**9. In the thematic analysis, what should we do if two participants give opposite answers for the same questions. how do we deal with that conflict?**
 
 This can make for a really interesting analysis and discussion section! You should explain the theme for the reader, and provide context for the different views presented by the participants. You can find more information in the Braun & Clarke (2013) book 
 
-**12. Can you increase the word count for the report? I don’t think 3000 words is high enough for qualitative.**
+**10. Can you increase the word count for the report? I don’t think 3000 words is high enough for qualitative.**
 
 No, it is not possible to increase the word count for the report. It is a tight word count, yes, but is an excellent opportunity for you to develop your ability to write succinctly and concisely. This will serve you well as you proceed to your dissertation, as I still have students tell me that they are struggling to cut lots of words despite the much larger word count!
 
-**13. Can I use NVivo to code my data?**
+**11. Can I use NVivo to code my data?**
 
 Not for this report. Please follow the guidance in the [coding section](04_analysis.qmd#coding-phases-1-2) - for this report, you must complete coding using Microsoft Word and by adding comments. 

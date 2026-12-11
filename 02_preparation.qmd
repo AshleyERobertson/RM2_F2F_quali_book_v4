@@ -125,7 +125,7 @@ In Lab 5, we will ask you to allocate tasks for running the focus group. Please 
 
 **Transcribing and Anonymisation**
 
-- Obtain the transcript from Stream 
+- Obtain the transcript from Teams 
 - Correct any errors in the automatic transcript 
 - Agree on how you will anonymise the data  
 - Anonymise the data 

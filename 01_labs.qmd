@@ -24,7 +24,7 @@ In Lab 1, we will introduce you to qualitative research, and consider the differ
 
 Decide whether each statement is true or false. Why?
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Statements"}
 
 1. Qualitative methods lack scientific rigour.
 2. Qualitative research aims to be objective in the same way as quantitative research.
@@ -74,7 +74,7 @@ As part of your qualitative report, you will submit a reflexive diary. Download 
 
 On your own, write your answers to these questions:
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Questions"}
 
 1. What was your first degree or previous work in (for example, business, law, arts)?
 2. What do you expect qualitative research to be like? What assumptions do you have about it?
@@ -98,30 +98,31 @@ In Lab 3, we will cover ethics and you will complete two activities within your 
 
 In your groups, act as the University ethics review board. For each of the three proposed studies below, identify the potential ethical issues, and decide whether you would approve the study or not. Explain why.
 
-::: {.callout-note icon=false}
-
-**Study A: Adult learners' experiences of online postgraduate study**
+::: {.callout-caution icon=false title="Study A: Adult learners' experiences of online postgraduate study"}
 
 An MSc student plans to interview 10 adults on online postgraduate programmes at other UK universities about how they balance study with work and family life. Interviews will take place on Microsoft Teams and be audio-recorded with consent; transcripts will use pseudonyms, and the recordings will be deleted once transcribed.
 
-**Study B: University students' experiences of bereavement**
+:::
+
+::: {.callout-caution icon=false title="Study B: University students' experiences of bereavement"}
 
 A postgraduate researcher plans to interview 8 undergraduates whose parent has died in the past six months, recruiting them through the University's Student Support Service, to understand how bereavement affects their studies and sense of belonging. Interviews will last up to 90 minutes, and the researcher, who has no counselling training, will give participants a list of support services at the end.
 
-**Study C: Students' experiences of academic misconduct**
+:::
+
+::: {.callout-caution icon=false title="Study C: Students' experiences of academic misconduct"}
 
 A lecturer plans to interview students on the course they currently teach about times they have used AI tools or other shortcuts in assessed work, to understand the pressures that lead to academic misconduct. Interviews will take place in the lecturer's office during the semester, and participants will be told that everything they say will remain completely confidential.
 
 :::
+
 ### Lab 3 Activity 2: Fictional focus group example
 
 Angela and John have run a focus group study to explore the experiences of UK university staff members during the pandemic. Below you will find their focus group schedule (the questions that they asked in the focus group), some correspondence they had about the study, and an excerpt of their data for the final write-up they are about to submit to a journal. 
 
 In your groups, try to identify what ethical issues there are, and how they could have been mitigated.
 
-::: {.callout-note icon=false}
-**Focus group schedule**
-
+::: {.callout-caution icon=false title="Focus group schedule"}
 1. What has been your experience with teaching during the pandemic?
 2. How has this affected your personal life? What impact has your increased workload had on that? 
 3. Can you describe some of the negative effects that this has had on your mental health? 
@@ -129,7 +130,9 @@ In your groups, try to identify what ethical issues there are, and how they coul
 4. How has your employer supported you during the pandemic? 
 5. How has your student contact differed from previous years? 
 
-**Correspondence between the authors**
+:::
+
+::: {.callout-caution icon=false title="Correspondence between the authors"}
 
 *Email 1:* 
 
@@ -150,7 +153,9 @@ Thanks for the update! Actually my dissertation student is very interested in th
 -Angela”
 
 
-**Data Excerpt**
+:::
+
+::: {.callout-tip icon=false title="Data excerpt"}
 
 Participant 1: “For me, as I’m the course lead for first-year philosophy, the workload was
 just simply too much to handle at times and I felt so alone.”
@@ -186,10 +191,10 @@ Please have your Research Question ready for your tutor, and discuss it with the
 
 On your own, write your answers to these questions. Don't show them to anybody.
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Questions"}
 
-1. What does feeling part of a team mean to you?
-2. What makes teamwork difficult?
+1. What does being good at something mean to you?
+2. What makes learning something new difficult?
 
 :::
 
@@ -197,10 +202,10 @@ On your own, write your answers to these questions. Don't show them to anybody.
 
 Split into pairs. One person is the interviewer, the other is the participant. The interviewer asks the participant:
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Interview questions"}
 
-1. What does it feel like when you belong to a team?
-2. Can you tell me about a team project that didn't go as smoothly as you'd hoped? What happened?
+1. What does it feel like when something you've been learning finally clicks?
+2. Can you tell me about a time when you tried to learn something new that didn't go as well as you'd hoped? What happened?
 
 **Probes (for the interviewer):**
 
@@ -212,7 +217,7 @@ Split into pairs. One person is the interviewer, the other is the participant. T
 
 **Step 3: How did you find it?**
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Discussion questions"}
 
   * Did you find differences between the answering formats?
   * What do you think are the strengths and shortcomings of each format?
@@ -226,7 +231,7 @@ Split into pairs. One person is the interviewer, the other is the participant. T
 
 Look at the following focus group questions. For each, decide whether it should be adapted or not. Why or why not? If you think it should be, how would you change it?
 
-::: {.callout-note icon=false}
+::: {.callout-caution icon=false title="Focus group questions"}
 
 *Research Question: How does students' sense of belonging relate to participation in team sport?*
 
@@ -251,7 +256,7 @@ Your lab lead will give each of you a role to play. Each role is based on a chal
 
 The moderator asks the questions below. Answer according to your role (overacting is welcome and encouraged!). You can assume that setting the scene, the warm-up and the other starting bits are done, so jump straight into the questions.
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Focus group questions"}
 
 *Topic: Postgraduate students' experiences of using study spaces on campus*
 
@@ -271,7 +276,7 @@ The moderator asks the questions below. Answer according to your role (overactin
 
 After you've finished the mini focus group, try to guess what each other's roles were. Don't tell each other until you've made your guesses! Then discuss:
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Discussion questions"}
 
   * What do you think the different roles were?
   * As a moderator, who did you find the hardest to work with, and why?
@@ -283,7 +288,7 @@ After you've finished the mini focus group, try to guess what each other's roles
 
 In your groups, discuss the following scenarios. What might you do if these happen when you run your focus groups? What might you try to help the situation?  
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Scenarios"}
 
 1. Nobody answers the question you have asked
 2. The conversation goes completely off-topic
@@ -294,6 +299,7 @@ In your groups, discuss the following scenarios. What might you do if these happ
 :::
 
 Note down some suggestions among the group about how you might manage these situations and we will discuss as a class. 
+
 ## Week 7 Lab 6: Data processing and reflection
 
 In this lab, you will practise de-identifying a transcript, and think about your own position as a researcher before you run your focus group.
@@ -302,9 +308,7 @@ In this lab, you will practise de-identifying a transcript, and think about your
 
 Take a look at the short excerpt below. In your group, try to remove any identifiers from it. Which information would you replace, and which would you redact?
 
-::: {.callout-note icon=false}
-
-**Transcript:**
+::: {.callout-tip icon=false title="Transcript"}
 
 Jane:...I grew up in Brighton and you see men holding hands all the time in Brighton, and Tim came out when I was about 12 or 13 (pause) I think he was 16 or maybe 15, he was definitely still at Michael Hall because I used to get teased about being gay myself...
 
@@ -320,7 +324,7 @@ Did you all agree on all the points? If not, why not? Remember that there is no 
 
 On your own, think about the questions below. Your participants will be other postgraduate conversion students. You can make notes on your own device if you want to.
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Questions"}
 
   * What was your first degree or previous work? How might that shape how you approach research?
   * What did you expect qualitative research to be like?
@@ -333,13 +337,13 @@ On your own, think about the questions below. Your participants will be other po
 
 Read the two statements below. Which is stronger?
 
-::: {.callout-note icon=false}
-
-**Statement A:**
+::: {.callout-caution icon=false title="Statement A"}
 
 > I come from a different academic background, which may have influenced how I see things and made me biased. I will try to stay open-minded and objective throughout the research.
 
-**Statement B:**
+:::
+
+::: {.callout-caution icon=false title="Statement B"}
 
 > My economics degree trained me to treat the most common view as the most important. In my analysis, I will look closely at points that only one or two participants raise.
 
@@ -356,7 +360,7 @@ In this lab, we focus on coding (Phase 2 of reflexive thematic analysis) and loo
   * In your groups, code the extract together. Note down anything that seems important and that you think captures what is going on in the data. Do you all agree on the codes, or are there differences of opinion? (It's okay if you don't all agree!)
   * Post the codes your group has chosen [on Mentimeter](https://www.menti.com/al2exezderao).
 
-::: {.callout-note icon=false}
+::: {.callout-tip icon=false title="Interview extract"}
 
 Extract from E_NM4 Interview, [LGBT staff networks on UK Data Service](https://reshare.ukdataservice.ac.uk/855322/). "[…]" shows where we have shortened the extract.
 
@@ -374,7 +378,7 @@ Extract from E_NM4 Interview, [LGBT staff networks on UK Data Service](https://r
 
 Below is an extract from a focus group with students, and two analyses of it. The research question is: *How do students talk about raising problems with their flatmates?*
 
-::: {.callout-note icon=false}
+::: {.callout-tip icon=false title="Focus group extract"}
 
 **Mei:** I've only ever put something in the group chat once, and that was because the landlord said 'sort it out between you'.
 
@@ -386,9 +390,7 @@ Below is an extract from a focus group with students, and two analyses of it. Th
 
 :::
 
-::: {.callout-note icon=false}
-
-**Analyst A**
+::: {.callout-caution icon=false title="Analyst A"}
 
 **Codes:** Only raises problems when told to; Problems must be serious; Leaves notes
 
@@ -398,9 +400,7 @@ Below is an extract from a focus group with students, and two analyses of it. Th
 
 :::
 
-::: {.callout-note icon=false}
-
-**Analyst B**
+::: {.callout-caution icon=false title="Analyst B"}
 
 **Codes:** Needing a good reason to complain; Not wanting to be 'that flatmate'; Hiding who is complaining
 
@@ -418,7 +418,7 @@ Researchers interviewed 14 adults who had started learning a musical instrument 
 
 In your groups, decide whether each of the following would be a **topic** or a **theme**:
 
-::: {.callout-note icon=false}
+::: {.callout-caution icon=false title="Names"}
 
 A. Cost
 
@@ -441,7 +441,7 @@ In this lab, you will try two of the approaches from the lecture: interpretative
 
 ### Lab 8 Activity 1: Three approaches
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Three approaches"}
 
   * **RTA:** patterns of meaning across the whole dataset
   * **IPA:** how each person makes sense of an experience, analysed case by case and then across cases
@@ -451,7 +451,7 @@ In this lab, you will try two of the approaches from the lecture: interpretative
 
 Hannah passed her driving test last year.
 
-::: {.callout-note icon=false}
+::: {.callout-tip icon=false title="Interview extract"}
 
 **Interviewer:** How do you feel about driving now?
 
@@ -461,7 +461,7 @@ Hannah passed her driving test last year.
 
 In your groups, decide whether each option below is RTA, IPA or DP.
 
-::: {.callout-note icon=false}
+::: {.callout-caution icon=false title="Options"}
 
 **Option 1:** Hannah takes the long way round, and only drives when her sister is there. Passing the test seems to have made her a driver on paper, but not yet someone who feels at home behind the wheel.
 
@@ -475,7 +475,7 @@ In your groups, decide whether each option below is RTA, IPA or DP.
 
 When people talk, they are often doing something, such as complaining or making an excuse. Discursive psychology looks at what someone is doing with the language they use, and which words show this.
 
-::: {.callout-note icon=false}
+::: {.callout-note icon=false title="Example"}
 
 **Example:** “Sorry I’m late – the bus didn’t come.”
 
@@ -488,7 +488,7 @@ In your groups, decide which action each sentence is, and which words show this.
 
 **Actions:** A. Complaining; B. Making an excuse; C. Asking for something; D. Criticising politely; E. Claiming to know best
 
-::: {.callout-note icon=false}
+::: {.callout-tip icon=false title="Sentences"}
 
 1. *To a classmate after their presentation:* “No offence, but your slides were a bit hard to follow.”
 2. *To a flatmate:* “I’m not being funny, but whose turn is it to take the bins out?”
@@ -504,7 +504,7 @@ In IPA, the analyst produces an interpretation that is focused on experience. In
 
 Tom’s dad retired in the summer, and Tom took over the family café.
 
-::: {.callout-note icon=false}
+::: {.callout-tip icon=false title="Interview extract"}
 
 **Tom:** When I first took over, the café felt so quiet. Not just the customers – everything. I left Dad’s name on the sign for the first month. My friends say I’m living the dream, my own business. I tell them it’s great. It’s… it’s getting there.
 
@@ -524,9 +524,7 @@ In this lab, we move from codes to themes, and from describing what participants
 
 Researchers interviewed 10 people who got their first dog in the last year. The research question was: *How do first-time dog owners experience their first year with a dog?*
 
-::: {.callout-note icon=false}
-
-**Codes**
+::: {.callout-caution icon=false title="Codes"}
 
   * Walks set the timetable
   * Planning trips around the dog
@@ -555,25 +553,19 @@ The quotes have been removed from each passage below. Read the commentary only, 
 1. What do you think the quote probably said?
 2. Does the commentary tell you anything beyond what the quote probably says?
 
-::: {.callout-note icon=false}
-
-**Passage 1**
+::: {.callout-caution icon=false title="Passage 1"}
 
 “This was evident in the data. As one participant noted: [QUOTE REMOVED]. This shows that participants had mixed feelings about the process.”
 
 :::
 
-::: {.callout-note icon=false}
-
-**Passage 2**
+::: {.callout-caution icon=false title="Passage 2"}
 
 “Participants consistently described feeling excluded from decisions that directly affected their work. One participant described this clearly: [QUOTE REMOVED]. This suggests that the way decisions were made meant staff were told about changes, but not asked about them.”
 
 :::
 
-::: {.callout-note icon=false}
-
-**Passage 3**
+::: {.callout-caution icon=false title="Passage 3"}
 
 “The data revealed themes around communication. Participant 7 said: [QUOTE REMOVED]. Participant 12 also commented on communication.”
 
@@ -583,7 +575,7 @@ Which passage gives you the clearest sense of what the quote might say? Why?
 
 ### Lab 9 Activity 3: So what?
 
-::: {.callout-note icon=false}
+::: {.callout-caution icon=false title="Commentary"}
 
 “Participant 3 said: ‘I never felt like anyone was listening.’ This shows participants felt unheard.”
 

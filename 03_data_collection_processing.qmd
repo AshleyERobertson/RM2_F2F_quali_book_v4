@@ -9,7 +9,7 @@ We suggest scheduling your focus group for Week 8.
 
 Two people should run the focus group  - one person should act as the facilitator and the other person should act as the note-taker. This is the minimum required to run the focus group. 
 
-If other members of your group would like to come along to watch, this is okay (but please ask your participants if they are comfortable with this). If additional members do join to observe, they should not take part in the discussion. If the focus group is online, they should keep their microphones and cameras off so they don’t interfere with the process.
+If your focus group is online, other members of your group can come along to watch, as long as your participants are comfortable with this (please ask them first). They should not take part in the discussion, and they should keep their microphones and cameras off so they don’t interfere with the process. If your focus group is in person, only the facilitator and the note-taker from your group can attend.
 
 We anticipate focus groups will be around 30-45 minutes  (not including ice-breaker and setting things up at the start)  - yours may be shorter or longer than this, but please discuss with your participants if you are planning a longer focus group, and ask them if they’d be comfortable with extending it. 
 
@@ -117,7 +117,7 @@ There is likely to be variety in the class in terms of how to manage group dynam
 
 ### Practical considerations
 
-You can run your focus group online on Microsoft Teams or in person. Either way, you must record it on Teams. You cannot use other platforms, like Zoom, because of University requirements around GDPR. If you meet in person, start a Teams meeting on a laptop in the room and record it, so that you get the recording and the transcript in the same way as an online group.
+You can run your focus group online on Microsoft Teams or in person. Either way, you must record it on Teams. You cannot use other platforms, such as Zoom, because the University does not have an account with them. If you meet in person, your group will need to book a room yourselves. Start a Teams meeting on a laptop in the room and record it, so that you get the recording and the transcript in the same way as an online group.
 
 You will be recording the visual and audio content of this focus group. Practise using Teams with the rest of your group in advance. See [this video](https://echo360.org.uk/media/ac9666b4-d793-4843-b3fe-070098e57110/public) for help. 
 
@@ -135,15 +135,14 @@ Either way, you can write up a really strong project by being reflexive and cons
 
   - Pilot the focus group schedule on friends first
   - Are there any questions that need refined?
-  - Do a test recording beforehand using Microsoft Teams and Microsoft Stream (transcription software). This should be done early enough that you can contact one of the Course Leads if there are any issues. 
+  - Do a test recording beforehand on Microsoft Teams, with transcription switched on. This should be done early enough that you can contact one of the Course Leads if there are any issues. 
   - See the 15 minute video here for how to set up and record a Teams meeting and access the transcript. 
-  - Did everything work okay in the test? Is there anything you are uncertain of? If there were any issues during the test (e.g. if you weren’t able to access Stream), contact the Course Leads ASAP and let them know. 
+  - Did everything work okay in the test? Is there anything you are uncertain of? If there were any issues during the test (e.g. if you couldn’t find the recording or the transcript), contact the Course Leads ASAP and let them know. 
 
 
 #### Downloading the transcript
 
-You can access the transcript on the teams chat that has been set up automatically
-when you record. Stream. You can either download it as a word doc or vtt text file.
+When you record a meeting on Teams, the recording and the transcript are saved automatically. It can take a little while for them to appear after the meeting ends. The recording is saved in the OneDrive of the person who set up the meeting, in a folder called Recordings. By default, only that person can download the recording, so the person who will look after your data should set up the meeting. You can download the transcript either as a Word document or as a .vtt text file.
 
 **Method 1**: Go to the chat for your recording and then select the three dots next to
 ‘transcript’. You can choose to download the transcript either as a word doc or a vtt. We
@@ -153,20 +152,9 @@ recommend the word doc if it’s available, but if not then the vtt will be fine
 knitr::include_graphics("images/downloading the transcript.png")
 ```
 
-**Method 2**: Click the link for the video in the chat. It might only be the person who
-recorded it who has access automatically, or it might be everyone in the chat. Click on
-‘Transcription’. Please note that it will only be the .vtt file you get using this method.
+**Method 2**: Open the meeting in your Teams calendar and go to the Recap tab. You can open the recording and the transcript from there, and download the transcript.
 
-```{r img-download2, echo=FALSE, fig.cap="Downloading the data method 2"}
-knitr::include_graphics("images/downloading the transcript method 2.jpg")
-```
-
-**Method 3**: If you log onto Stream directly, you can access all recordings - click on the
-relevant one and then follow the steps above (in Method 2) to access the transcript
-
-```{r img-download3, echo=FALSE, fig.cap="Downloading the data method 3"}
-knitr::include_graphics("images/downloading the transcript method 3.jpg")
-```
+**Method 3**: The person who set up the meeting can open their OneDrive, go to the Recordings folder and open the recording. The transcript is shown next to the video.
 
 #### GDPR compliance
 
@@ -175,12 +163,12 @@ knitr::include_graphics("images/downloading the transcript method 3.jpg")
 For your project it is important that:
 
 - Data will be retained until after completion of the project on a password-protected encrypted drive and a secure database accessible only to the research team.
-- After this period (the end of the 2026-27 academic year), any paper documents will be shredded and disposed and electronic files will be deleted. 
+- After this period (the end of this academic year), any paper documents will be shredded and disposed and electronic files will be deleted. 
 
 **Storing and Accessing Data Securely**
 
-- Make a copy of the recording from Stream onto a secure file sharing network (i.e. One Drive via Office 365). 
-- Delete the recording from Stream as soon as you have done this (double-/triple-check you have saved the recording properly beforehand!). 
+- The recording is saved automatically to the University OneDrive of the person who set up the meeting. Keep it there, and don’t download it to a personal device.
+- Delete the recording by the report submission day, and let Wil and Ashley know once this is done (double-/triple-check you have the transcript you need beforehand!). 
 - Make sure that you only share the anonymised transcript with the group via One Drive.
 - **Do not share** via social media, Google Drive or personal email which is not secure. 
 - See the [University guidelines](https://www.gla.ac.uk/myglasgow/it/informationsecurity/confidentialdata/) on handling confidential data 
