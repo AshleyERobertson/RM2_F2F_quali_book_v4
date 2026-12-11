@@ -7,12 +7,18 @@ This section is intended to help you in the write up of your qualitative project
 - Chapter 13 in [Braun & Clarke (2013)](https://go.exlibris.link/5g3nFfGx){target="_blank"} is excellent support for writing up qualitative research
 - The feedback your group received on your group proposal
 - The feedback you received from RM1
-- [Braun & Clark (2021) book](https://go.exlibris.link/kbbNSWpN)
+- [Braun & Clarke (2021) book](https://go.exlibris.link/kbbNSWpN)
 - Helpful resources for APA formatting are [OWL Purdue](https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html) and [APA Style](https://apastyle.apa.org/style-grammar-guidelines)
 - We have developed a resource of [Frequently Asked Questions](#ch12_FAQs) from previous cohorts
 - [Student Learning Development](https://www.gla.ac.uk/myglasgow/sld/) have useful information about writing for students
 
-If you have further questions, post on Teams and/or visit your tutor's office hours.  All the best in writing your report.
+If you have further questions, post on Teams and/or visit your tutor’s office hours.  All the best in writing your report.
+
+### Before you start: reflect on your RM1 feedback
+
+Feedback is most useful when you reflect on it and use it in your next assessment. Before you start writing, complete [this document](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/ES-Vc-s5kxZGo8wqcvvfmawBjrTG_q6WpNtTT18StzwS8w?e=aY8Pmx){target="_blank"}. It asks you to look back at the feedback you received in RM1 and think about what you want to focus on improving in your RM2 report.
+
+You will need your RM1 registered report feedback (Stage 1 and Stage 2) and the Assessment Information for the qualitative report.
 
 ### Required Submissions
 
@@ -76,7 +82,7 @@ Aim to summarise all sections of the report in 150 words, including;  1) what do
 ::: {.callout-warning icon=false}
 ## Tips
 - Start out by writing four sentences, each summarising one section of the report (introduction, methods, analysis, discussion). Now, look at the six sections above and see where you might need to add a bit of detail.
-- One common mistake is to ignore the discussion, saying something like 'Findings are discussed in relation to existing research'. This doesn't tell us anything about what your overarching thoughts are about your findings and how they relate to the literature base.
+- One common mistake is to ignore the discussion, saying something like ‘Findings are discussed in relation to existing research’. This doesn’t tell us anything about what your overarching thoughts are about your findings and how they relate to the literature base.
 :::
 
 #### Introduction (suggested word count 750-850 words)
@@ -95,7 +101,7 @@ knitr::include_graphics("images/intro.png")
 You should end with a statement of what the aim of your study was, and the research question.
 
 
-When reviewing previous studies, don't just describe them - evaluate them. Highlight their limitations, but only those your study can realistically address. Consider what the findings mean, note any conflicting results, and think about why they differ. This should naturally build toward a clear rationale for your own study.
+When reviewing previous studies, don’t just describe them - evaluate them. Highlight their limitations, but only those your study can realistically address. Consider what the findings mean, note any conflicting results, and think about why they differ. This should naturally build toward a clear rationale for your own study.
 
 Then, explain your study and clearly state your research question(s), ensuring they connect directly to the issues raised in your introduction.
 
@@ -110,13 +116,13 @@ Remember: just like in a quantitative report, this section shows what has been d
 ::: {.callout-warning icon=false}
 ## Tips
 - In your rationale, remember to tell the reader why the current study (i.e. the topic and group of participants) is **important**. 
-- If identifying limitations of existing research, make sure to pick something that you are able to address in your study. If you say that one issue is that heart rate wasn't gathered, but you don't do this in your study, this can be confusing for a reader.
+- If identifying limitations of existing research, make sure to pick something that you are able to address in your study. If you say that one issue is that heart rate wasn’t gathered, but you don’t do this in your study, this can be confusing for a reader.
 
 :::
 
 #### Method (suggested word count: 350-450 words)
 
-The aim of the method section is to clearly report how your study was conducted – the reader should be able to re-run your research from the details provided. In this case, report details of your focus group and the qualitative analysis you used.  True 'replication' is difficult due to central role of researcher in influencing some aspects of the research such as analysis.  This is not an experiment.
+The aim of the method section is to clearly report how your study was conducted – the reader should be able to re-run your research from the details provided. In this case, report details of your focus group and the qualitative analysis you used.  True ‘replication’ is difficult due to central role of researcher in influencing some aspects of the research such as analysis.  This is not an experiment.
 
 **Participants & Recruitment**
 
@@ -128,13 +134,13 @@ What materials did you use to run the focus group? What information was given to
 
 **Ethics**
 
-Include a brief account of the ethical procedures and consider both 'formal ethics' (getting consent) as well as more nuanced 'non-formal' such as the rapport building, consent as a process and reflective practices of researcher (this may warrant its own sub-heading).
+Include a brief account of the ethical procedures and consider both ‘formal ethics’ (getting consent) as well as more nuanced ‘non-formal’ such as the rapport building, consent as a process and reflective practices of researcher (this may warrant its own sub-heading).
 
 **Reflexivity**
 
 In qualitative research it is important to acknowledge the role of the researcher in interpretation of the data [(Elliot et al., 1999)](https://bpspsychub.onlinelibrary.wiley.com/doi/10.1348/014466599162782){target="_blank"}. 
 
-This is where you question your own motives and attitudes in doing this project. Obviously we told you that you had to do it. But, what motivated you to choose the dataset you did? What assumptions did you hold prior to beginning the research? Had you considered issues around the topic previously? Did they match what the interviews say,  or did you disagree with them? Did this affect which interviews you chose to include in your analysis? And if so, how did this impact on your analysis? Because different people would interpret the data differently, it is useful for you to expose your own attitudes at this point so that others can see how you have impacted on the analysis. 
+This is where you question your own motives and attitudes in doing this project. What drew you to the topic your group chose? What assumptions did you hold before the focus group? Had you thought about the topic before, and did your views match what your participants said, or did you disagree with them? Think about your part in collecting the data too. If you facilitated or took notes, how might your questions, follow-ups or reactions have shaped what participants said? Then think about your analysis. Did your views affect what you noticed in the transcript, or which parts you focused on? Because different people would interpret the data differently, it is useful for you to make your own position visible, so that the reader can see how you have shaped the analysis.
 
 See Braun & Clarke (2013, pp36-37, 303-304) and activities around reflexivity. Reflexive analysis should be concise for this project, perhaps around 3-4 sentences. However, you will also have to include a [reflexivity diary](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/IQATGBmOnXSiSocrxwx1uePzAT6-uMFKdhHgVx_ohWz6-CA?e=i8hnKm){target="_blank"} as a part of your appendices - you can use your notes from this to help write the reflexivity section and give some examples, but please note the section should be much shorter than your full reflexivity diary.
 
@@ -169,7 +175,7 @@ Your goal is to make the analysis transparent, showing clearly how your interpre
 
 **Guidelines**
 
-- Choose a maximum of two themes or one theme with two sub-themes to include in the Analysis section, even if you found more. You will not be able to go into enough depth if you present more themes than this, due to the word count restrictions. 
+- Choose either two themes (no sub-themes) or one theme with 2–3 sub-themes to include in the Analysis section, even if you found more. You will not be able to go into enough depth if you present more themes than this, due to the word count restrictions. 
 - If you want to use parts of a quote, rather than the full quote (e.g. maybe you want to remove the middle sentence, which doesn’t add anything), you can indicate you omitted something with ellipses. 
 - Never alter any of the words or phrasing that is used, even if you think you know what the participant was going to say. This would be as unacceptable as editing numbers in a quantitative analysis! 
 - Try to strike a balance between quotes and interpretation. We sometimes see lots of quotes with very little analysis or lots of analysis with very few quotes, both of which have problems.
@@ -191,7 +197,7 @@ Failing to follow these instructions puts you at risk of academic and research m
     - Present each theme using a sub-heading
     - Give the reader a brief overview of what the theme is. It is likely that you will have to select a few key points that encapsulate your theme, rather than describe everything in your theme in detail. For a dissertation, where you have more available word count, you will be able to cover more.
     - Once you’ve introduced the theme, tell the reader about what you found in your analysis of this theme. Make sure to incorporate quotes to support your analytical points.
-- If you have one theme and two sub-themes:
+- If you have one theme with 2–3 sub-themes:
     - Have sub-headings for the overall theme as well as the sub-themes.
     - Briefly explain the overarching theme and then how the sub-themes relate to the larger theme. Do not present quotes at this point.
     - Then, present each of the sub-themes in turn, under sub-headings. In each of these, tell the reader what you found in the analysis of your theme and incorporate quotes to support your analytical points.
@@ -253,11 +259,11 @@ The Discussion is where you bring together your findings and consider these in l
   
 ::: {.callout-important}
 
-## Going beyond 'agreement/disagreement'
+## Going beyond ‘agreement/disagreement’
 
-It is important to go beyond simple agreement or disagreement, and interpret the data. The following is a 'not so great' example: 
+It is important to go beyond simple agreement or disagreement, and interpret the data. The following is a ‘not so great’ example: 
 
-- "Our theme showed that postgraduate students felt a lot of pressure to succeed, but they did not agree on what “success” actually meant. This is similar to Skye (2023) who said that postgraduates think success means getting good grades, although some thought it meant being a good group member or answering questions in class. Therefore, our results match Skye’s findings."
+- “Our theme showed that postgraduate students felt a lot of pressure to succeed, but they did not agree on what “success” actually meant. This is similar to Skye (2023) who said that postgraduates think success means getting good grades, although some thought it meant being a good group member or answering questions in class. Therefore, our results match Skye’s findings.”
 
 This is a stronger example: 
 
@@ -299,7 +305,7 @@ knitr::include_graphics("images/discussion.png")
 
 - Link to evidence in support of the points you are making throughout the whole Discussion section (including limitations, implications and future directions).
 - Pick limitations that are relevant to qualitative research.
-- It's okay to bring in new literature into the Discussion, but try to also bring back key studies/theories that you introduced earlier on in the report.
+- It’s okay to bring in new literature into the Discussion, but try to also bring back key studies/theories that you introduced earlier on in the report.
 
 :::
 
@@ -440,7 +446,7 @@ When coding, think about the following:
 
 ## Phase 3: What is asked for?
 
-In the template, we ask you to a) tell us about your initial themes and/or subthemes, b) tell us the process of how you developed these, and c) tell us about the initial patterns you observed.
+In the template, we ask you to a) tell us about your initial themes and/or sub-themes, b) tell us the process of how you developed these, and c) tell us about the initial patterns you observed.
 :::
 
 In this section, you start to group together your codes into themes. Some parts might come together nicely and others might feel more difficult to put into groups. This is part of the process and nothing to worry about! 
@@ -496,7 +502,7 @@ This is a short example of how a researcher might change themes from Phase 3 to 
 - This suggested that this initial theme was too broad, and actually captured two different patterns, so I split the theme into two themes.
 - I then changed the names to better reflect the differences between these themes.
 
-**Refined Themes (Phase 4):** Theme 1: "Navigating Others' Judgements" and Theme 2: "Holding Myself to High Standards"
+**Refined Themes (Phase 4):** Theme 1: “Navigating Others’ Judgements” and Theme 2: “Holding Myself to High Standards”
 
 1. “Navigating Others’ Judgements”
 

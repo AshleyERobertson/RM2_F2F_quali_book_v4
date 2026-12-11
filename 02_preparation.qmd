@@ -6,13 +6,13 @@ Welcome to the Chapter where we give you an overview of what you will be doing f
 
 ### Project components
 
-The qualitative project for RM2 has both group and individual components, and you will gain experience of designing a study, collecting data, being a participant in another group's study, processing data, analysing data and writing your data up. All of these will build on the skills you learned in RM1, and will help prepare you to complete your own independent research project for your dissertation. 
+The qualitative project for RM2 has both group and individual components, and you will gain experience of designing a study, collecting data, being a participant in another group’s study, processing data, analysing data and writing your data up. All of these will build on the skills you learned in RM1, and will help prepare you to complete your own independent research project for your dissertation. 
 
 The qualitative project is broken down as follows:
 
 - In your groups, you will write a group proposal detailing the key literature for your project, as well as why it is important to conduct. This is a group assessment and is worth 30% of RM2. 
 - In your groups, you will choose a topic, then finalise your research question. You will then choose questions you want to ask your participants. You will be allocated another group **within your lab** to act as your participants. In turn, you will be the participants for another group within your lab. 
-- In your groups, you will hold a focus group, which will be held online using Microsoft Teams. You will then prepare your focus group transcript and anonymise it.
+- In your groups, you will hold a focus group, either online on Microsoft Teams or in person. Either way, you will record it on Teams. You will then prepare your focus group transcript and anonymise it.
 - From this point on, the remainder of the project is conducted individually, with you completing analysis and writing up your report (worth 50% of RM2) on your own. Please note that you **MUST** use thematic analysis (Braun & Clarke, 2021) for your analysis. You are not allowed to use any other forms of analysis (e.g. IPA). 
 
 ### Suggested Project timeline
@@ -26,7 +26,7 @@ We appreciate that group work can be challenging and we want to support you to h
 
 ### Group Agreement (Lab 2)
 
-Please download the [group agreement template](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/EX0j7-IboldEnapucgQ7h-YBgvV1_YeuUcNhWi9z_996oQ?e=UIaj4k). Then look at the list of potential items to include. These are provided within the template document itself, as well as below. As a group, discuss which items you want to include in addition to the standard ones provided, and if there are any you would like to edit or add outside of this list. Then, allocate tasks for the **group proposal** and upload this document individually to moodle before your Week 3 lab. You will be asked, separately, to allocate tasks for the Focus Group in your **Week 5 lab.**
+Please download the [group agreement template](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/EX0j7-IboldEnapucgQ7h-YBgvV1_YeuUcNhWi9z_996oQ?e=BkLLbx). Then look at the list of potential items to include. These are provided within the template document itself, as well as below. As a group, discuss which items you want to include in addition to the standard ones provided, and if there are any you would like to edit or add outside of this list. Then, allocate tasks for the **group proposal** and upload this document individually to Moodle before your Week 3 lab. You will be asked, separately, to allocate tasks for the Focus Group in your **Week 5 lab.**
 
 #### Group Agreement Items (see Lab 2)
 
@@ -34,12 +34,12 @@ Here is a list of items you may want to discuss with your group and add to the g
 
 - We all agree to establish a common timeline for the project and discuss any deviations from the timeline together as a group
 - We all agree to communicate with each other openly and honestly about the project and get in touch with the course leads in the event of an unsolvable group conflict.
-- We all agree to respect each other's individual ways of working and will discuss these openly as a group. 
+- We all agree to respect each other’s individual ways of working and will discuss these openly as a group. 
 - We all agree to respect diversity in our group. This includes cultural differences, neurodiversity, different work/life situations and may manifest in different ways of working/approaching tasks. We agree to discuss our strengths as a group and divide tasks accordingly.
 - I agree to stay in touch with the group and communicate as established by the group. If I am struggling and I do not feel comfortable sharing that with the group, I will get in touch with the course/programme leads for support
 - We all agree to meet on a regular basis as established by the group. If I cannot make a meeting, I agree to communicate this openly with my group and get in touch to catch up about things I have missed.
 - We agree to plan out the individual contribution of each team member in advance before group work starting and openly communicate any changes that may arise during the project.
-- We agree to establish the best method of communication for our group that's inclusive and takes into account everybody's individual needs.
+- We agree to establish the best method of communication for our group that’s inclusive and takes into account everybody’s individual needs.
 
 
 ### Group Proposal Task Allocation (see Lab 2)
@@ -85,7 +85,7 @@ Please note that this is a *suggested* list of tasks to get you started. You may
 
 ### Focus Group Task Allocation (see Lab 5)
 
-In lab 5, we will ask you to allocate tasks for running the focus group. Please see below for a list of tasks that are involved (there may be additional tasks you wish to allocate among your team).
+In Lab 5, we will ask you to allocate tasks for running the focus group. Please see below for a list of tasks that are involved (there may be additional tasks you wish to allocate among your team).
 
 #### Focus Group items
 
@@ -104,8 +104,8 @@ In lab 5, we will ask you to allocate tasks for running the focus group. Please 
 **Organising the focus group**
 
 - Find out which group will be your participants (this information is on the ‘group allocation’ spreadsheet released at the start of week 2). 
-- Contact your participants and arrange a date and time for the focus group. This will be held online using Microsoft Teams. You should aim to hold it in Week 8 
-- Practice setting up a meeting, including sending an invitation, recording, transcribing and accessing the recording and transcript after the meeting.  
+- Contact your participants and arrange a date and time for the focus group. This can be online on Microsoft Teams or in person, and either way you will record it on Teams. You should aim to hold it in Week 8.
+- Practise setting up a meeting, including sending an invitation, recording, transcribing and accessing the recording and transcript after the meeting.  
 - Send the Information sheet, Consent Form, and (if applicable) Demographics survey to your participants in advance of the focus group. Participants should complete the demographics and return the completed consent form  
 - Send the focus group schedule to participants at least 24 hours in advance of the focus group 
 - Agree who will be the facilitator and note-taker. Decide if the others in the group would like to attend or not (if yes, please ask the participants first and ensure mics/cameras are turned off for the focus group itself) 
@@ -239,7 +239,7 @@ There is extensive evidence that feeling a sense of belonging (also sometimes re
 
 Furthermore, research has found a robust link between feeling like you belong to a range of different social groups (including family, University, workplace, and friend groups) and positive psychological outcomes. These outcomes include a degree of protection from depression (Cruwys et al., 2014; Sani et al. 2012), anxiety (Sani et al., 2012; Wakefield et al., 2013), post-traumatic stress (Swartzman et al., 2016), paranoia (Sani et al.,, 2017; Greenaway et al., 2018), and cognitive decline (Haslam et al., 2010).  
 
-Thinking specifically about University, having a sense of belonging is associated with academic success and motivation (Freeman et al., 2007). There is also evidence that it is related to students’ wellbeing, with higher levels of postive emotions, self-worth and social acceptance being linked with feelings of belonging to University (Pittman and Richmond, 2007; Wilson et al., 2015). Students who do not feel like they connect with their University may be more likely to disengage, increasing the likelihood of considering leaving university without completing (Pedler et al., 2022).  
+Thinking specifically about University, having a sense of belonging is associated with academic success and motivation (Freeman et al., 2007). There is also evidence that it is related to students’ wellbeing, with higher levels of positive emotions, self-worth and social acceptance being linked with feelings of belonging to University (Pittman and Richmond, 2007; Wilson et al., 2015). Students who do not feel like they connect with their University may be more likely to disengage, increasing the likelihood of considering leaving university without completing (Pedler et al., 2022).  
 
 Given these findings, it is important to understand what can help facilitate a sense of belonging at University, and what barriers might be in place to reduce the likelihood of feeling like you belong.  
 
@@ -247,7 +247,7 @@ Given these findings, it is important to understand what can help facilitate a s
 
 There has been a recent focus on how Universities can develop a sense of belonging for their students, e.g, Samura (2022) published an article in The Conversation discussing how we can meaningfully think about belonging at University. WONKHE (an organisation related to debate in Higher Education) and Pearson (an academic publisher) published a (non-peer-reviewed) report exploring ways in which institutions can help students develop a sense of belonging. They found that there were four key areas that were important: connection (e.g. developing friendships and peer connections), inclusion (e.g. diverse, inclusive content), support (e.g. ability to access appropriate support at the point of needing it) and autonomy (e.g. being able to contribute to the wider university experience) (Blake et al., 2022).  
 
-Pedler et al. (2022) found that there are positive correlations between belonging, motivation and enjoyment at University. It also seems to be the case that a sense of belonging is related to specific actions/behaviours that support achievement in students (Gillen-O'Neel, 2021). Many of the studies in this area have looked at these through a quantitative lens, with fewer delving into why these relationships might occur, or why they might be important to students.  
+Pedler et al. (2022) found that there are positive correlations between belonging, motivation and enjoyment at University. It also seems to be the case that a sense of belonging is related to specific actions/behaviours that support achievement in students (Gillen-O’Neel, 2021). Many of the studies in this area have looked at these through a quantitative lens, with fewer delving into why these relationships might occur, or why they might be important to students.  
 
 #### Belonging at University: potential project questions
 
@@ -266,11 +266,11 @@ The main purpose of a focus group is to draw upon the range of respondents’ at
 
 When using qualitative approaches their emphasis is on describing a meaningful social world (Silverman, 2015). Quantitative and qualitative approaches produce different, but not incompatible data. Therefore, using qualitative methods does not detract from what already exists within the quantitative literature. 
 
-Indeed, both qualitative and quantitative approaches can produce different data, which together explores the phenomenon. Let's think about it using a different example to those in the topics above. For example, past research in the area of poor quality sleep suggests that whie sleep quality is accepted as a clinical construct, it represents a complex phenomenon that is difficult to measure and define. It could be argued that “sleep quality” can be measured could contain quantitative aspects- for example duration of time sleeping or number of arousals. However, there are also more subjective aspects to sleep too, such as restfulness. 
+Indeed, both qualitative and quantitative approaches can produce different data, which together explores the phenomenon. Let’s think about it using a different example to those in the topics above. For example, past research in the area of poor quality sleep suggests that while sleep quality is accepted as a clinical construct, it represents a complex phenomenon that is difficult to measure and define. It could be argued that “sleep quality” can be measured could contain quantitative aspects- for example duration of time sleeping or number of arousals. However, there are also more subjective aspects to sleep too, such as restfulness. 
 
 ### Overall guidance and next steps
 
-Some of the topics may be sensitive for people, and therefore it is important to not be overly direct and also to be ethical in the way you ask questions. If you are asking about mental health, for example, don't ask your participants about their own mental health. Remember that you will be working with your peers, and they will be known to you. Instead, ask about their opinions to do with mental health. 
+Some of the topics may be sensitive for people, and therefore it is important to not be overly direct and also to be ethical in the way you ask questions. If you are asking about mental health, for example, don’t ask your participants about their own mental health. Remember that you will be working with your peers, and they will be known to you. Instead, ask about their opinions to do with mental health. 
 
 When designing questions, you can refer to chapter 3 as cited in Braun and Clarke (Braun & Clarke, 2013), as well as guidance cited in Agee (2009). In terms of next steps, you need to agree on a topic area, and potential research questions. Complete your summative assignment for the Group Proposal (Research Question and Rationale) by the due date. 
 

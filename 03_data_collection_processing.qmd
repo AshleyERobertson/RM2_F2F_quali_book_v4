@@ -9,13 +9,13 @@ We suggest scheduling your focus group for Week 8.
 
 Two people should run the focus group  - one person should act as the facilitator and the other person should act as the note-taker. This is the minimum required to run the focus group. 
 
-If other members of your group would like to come along to watch, this is okay (but please ask your participants if they are comfortable with this). If additional members do join to observe, they should not participate in the group, and should have their microphones and camera's turned off so as not to interfere with the process.
+If other members of your group would like to come along to watch, this is okay (but please ask your participants if they are comfortable with this). If additional members do join to observe, they should not take part in the discussion. If the focus group is online, they should keep their microphones and cameras off so they don’t interfere with the process.
 
-We anticipate focus groups will be around 30-45 minutes  (not including ice-breaker and setting things up at the start)  - yours may be shorter or longer than this, but please discuss with your participants if you are planning a longer focus group, and ask them if they'd be comfortable with extending it. 
+We anticipate focus groups will be around 30-45 minutes  (not including ice-breaker and setting things up at the start)  - yours may be shorter or longer than this, but please discuss with your participants if you are planning a longer focus group, and ask them if they’d be comfortable with extending it. 
 
 Ethics information and the finalised version of the focus group schedule (just the main questions, not the probes/prompts) must be sent to your focus group members in advance, and they must return signed consent forms to you. Keep these safe  - they do not need to be passed on to the Course Leads. 
 
-Please use the checklist and allocation activities that were given to you to complete in [Lab 5](01_labs.qmd#week-5-lab-5-running-a-focus-group). 
+Before your focus group, make sure your group has decided who is doing what, using the [focus group tasks](02_preparation.qmd#focus-group-task-allocation-see-lab-5) in the Preparation chapter. You will do this in [Lab 5](01_labs.qmd#week-5-lab-5-running-a-focus-group).
 
 
 ### Ethics
@@ -38,7 +38,7 @@ Sign into Microsoft forms and click new quiz
 knitr::include_graphics("images/new quiz.png")
 ```
 
-Then click add new question and you will be able to select the type of question. There are a number of options; it's most likely that choice (multiple choice) or text (open textbox) will be what you will use.
+Then click add new question and you will be able to select the type of question. There are a number of options; it’s most likely that choice (multiple choice) or text (open textbox) will be what you will use.
 
 ```{r img-addingquestions, echo=FALSE, fig.cap="Adding questions"}
 knitr::include_graphics("images/add questions.png")
@@ -56,21 +56,21 @@ From here, you can add in the agreed questions from your group.
 ```{block, type="info"}
 There are a few things to note: 
 
-Please do not collect names automatically - this can be turned off by going to the three dots to the right of Share (at the top right), then Settings, then untick 'record name'
-You will see your responses come in via the 'responses' tab. These can be downloaded in excel format
+Please do not collect names automatically - this can be turned off by going to the three dots to the right of Share (at the top right), then Settings, then untick ‘record name’
+You will see your responses come in via the ‘responses’ tab. These can be downloaded in excel format
 To share, click share and then you can copy a link that you can send out to your participants.
 ```
 
 
 ### Focus group structure
 
-There are a number of stages to a focus group, and it's not always exactly the same, but we would advise the following structure for your focus group:
+There are a number of stages to a focus group, and it’s not always exactly the same, but we would advise the following structure for your focus group:
 
-**Stage 1:** Setting the scene. The topic of the project should be introduced by the facilitator, and everyone agrees to take part. It must be made clear to the people in your focus group a) that they do not have to answer any questions that they do not feel comfortable with, b) highlight that the session will be recorded, and they have a choice to have their camera on or off, but that the mic must be used, c) what will happen with the recordings (i.e. that they will be kept safe on University-approved servers and the transcript anonymised), d) that everyone has a responsibility to maintain confidentiality of the topics discussed in the group and e) that they are free to leave the session at any time. Run through the Information Sheet and Consent Form here, and discuss any ground rules you have. I would also raise the point here that there are a few questions to get through, and therefore you might have to step in to help manage time. 
+**Stage 1:** Setting the scene. The topic of the project should be introduced by the facilitator, and everyone agrees to take part. It must be made clear to the people in your focus group a) that they do not have to answer any questions that they do not feel comfortable with, b) highlight that the session will be recorded (if the focus group is online, they can choose to have their camera on or off, but their microphone must be on), c) what will happen with the recordings (i.e. that they will be kept safe on University-approved servers and the transcript anonymised), d) that everyone has a responsibility to maintain confidentiality of the topics discussed in the group and e) that they are free to leave the session at any time. Run through the Information Sheet and Consent Form here, and discuss any ground rules you have. I would also raise the point here that there are a few questions to get through, and therefore you might have to step in to help manage time. 
 
 **Stage 2:** Recording. Remember to press record!! This is very important. 
 
-**Stage 3:** Introductions. Go around the 'table' and ask everyone to introduce themselves. Start with yourself and the note-taker first. Everyone should state their first name clearly. 
+**Stage 3:** Introductions. Go around the ‘table’ and ask everyone to introduce themselves. Start with yourself and the note-taker first. Everyone should state their first name clearly. 
 
 **Stage 4:** Ice-breaker. Ask a warm-up question or ice-breaker. The aim is to allow participants to introduce themselves, ensure everyone understands the procedure, and to encourage people to feel comfortable talking. Previous projects have used photos, cartoons, and media, or asked participants to generate meanings of the terms used in the discussion (e.g., “poor sleep”,”well-being”) to get people talking.
 
@@ -78,9 +78,9 @@ There are a number of stages to a focus group, and it's not always exactly the s
 
 **Stage 6:** Facilitating the discussion. The facilitator should be prepared to help steer conversation back on track, and balance discussion so that everyone gets a chance to contribute. Have a few specific prompts that relate to each question and/or some general prompts to keep the discussion flowing.  What are you going to do if no-one participates? Or if one person is contributing?  For example… “has anyone else had a similar experience? ..Does anyone have a different view?” At the same time be ethical and avoid targeting people. Give participants the opportunity to describe their interpretations and take ownership.  E.g.,  “How would…make you feel”, “Have you ever noticed that…” “Think back to when…”,  “What was most important to you about…?” 
 
-**Stage 7:** Ending the discussion. It's good to end the discussion by going round the group and asking each participant if they have anything they want to add to the discussion/sum up their thoughts on what was discussed.Remember to allow focus group members the chance to confirm/withdraw consent for their anonymised contributions to be used.  Also remind them that the discussion cannot be reproduced/recorded for any other purpose than for the qualitative report.
+**Stage 7:** Ending the discussion. It’s good to end the discussion by going round the group and asking each participant if they have anything they want to add to the discussion/sum up their thoughts on what was discussed.Remember to allow focus group members the chance to confirm/withdraw consent for their anonymised contributions to be used.  Also remind them that the discussion cannot be reproduced/recorded for any other purpose than for the qualitative report.
 
-Please discuss some 'ground rules' at the start with the group, and also go through the Information Sheet and consent form at the start, to ensure everyone is aware of their responsibilities.
+Please discuss some ‘ground rules’ at the start with the group, and also go through the Information Sheet and consent form at the start, to ensure everyone is aware of their responsibilities.
 
 
 ### Facilitation and note-taking
@@ -93,7 +93,7 @@ A good interviewer shares the perspective of the people they are talking to thro
 
 #### Note-taking
 
-It is a good idea to have a note-taker there. Hopefully there will be no IT issues that mean that the recording doesn't work! Therefore, the note-taker should remind the facilitator about recording if required, and note down any impressions/initial thoughts around themes/good quotes. This can be helpful when you come to analysis. Was anything unexpected? Did participants focus on a particular aspect of a question over others? Was there anything that the discussion kept coming back to? Also, you could note down how well the questions worked - were there any that participants didn't understand? 
+It is a good idea to have a note-taker there. Hopefully there will be no IT issues that mean that the recording doesn’t work! Therefore, the note-taker should remind the facilitator about recording if required, and note down any impressions/initial thoughts around themes/good quotes. This can be helpful when you come to analysis. Was anything unexpected? Did participants focus on a particular aspect of a question over others? Was there anything that the discussion kept coming back to? Also, you could note down how well the questions worked - were there any that participants didn’t understand? 
 
 
 #### Facilitation: how to manage the group
@@ -103,12 +103,12 @@ There is likely to be variety in the class in terms of how to manage group dynam
 **Balance contributions from those who are quieter and those who are more dominant in a group situation**
 
 - The ice-breaker/easy opening questions are perhaps most important for quieter members of the group, to help make them feel more comfortable.
-- It might be a good idea to use the 'Raise hand' feature on Teams  - this would allow quieter members to show that they want to contribute, but without trying to gauge when to jump in the conversation. You can then take points in order of when they raised their hands. 
-- If some people have contributed to part of the discussion and others haven't, open it up to the rest by asking if anyone who hasn't responded yet has anything to add. However, don't put people on the spot by asking them directly. 
+- If you are online, it might be a good idea to use the ‘Raise hand’ feature on Teams  - this would allow quieter members to show that they want to contribute, but without trying to gauge when to jump in the conversation. You can then take points in order of when they raised their hands. 
+- If some people have contributed to part of the discussion and others haven’t, open it up to the rest by asking if anyone who hasn’t responded yet has anything to add. However, don’t put people on the spot by asking them directly. 
 
 **If the discussion is stuck on one topic**
 
-- Remind the members of the group that there are a number of different questions to explore, and that you are mindful of time, so it might be best to leave that topic for now, and you can return if there's time at the end. 
+- Remind the members of the group that there are a number of different questions to explore, and that you are mindful of time, so it might be best to leave that topic for now, and you can return if there’s time at the end. 
 
 **If you are unsure what someone meant**
 
@@ -117,9 +117,9 @@ There is likely to be variety in the class in terms of how to manage group dynam
 
 ### Practical considerations
 
-You don’t have much control of the environment, as we are all doing our focus groups online using Microsoft Teams. It is not possible to do them in person due to logistical restraints (recording equipment and booking space) and you cannot use platforms other than Microsoft Teams due to logistics (Zoom is limited to 40 mins) as well as University requirements around GDPR.  
+You can run your focus group online on Microsoft Teams or in person. Either way, you must record it on Teams. You cannot use other platforms, like Zoom, because of University requirements around GDPR. If you meet in person, start a Teams meeting on a laptop in the room and record it, so that you get the recording and the transcript in the same way as an online group.
 
-You will be recording the visual and audio content of this focus group. Practice using the Teams environment with the rest of your group in advance. See [this video](https://echo360.org.uk/media/ac9666b4-d793-4843-b3fe-070098e57110/public) for help. 
+You will be recording the visual and audio content of this focus group. Practise using Teams with the rest of your group in advance. See [this video](https://echo360.org.uk/media/ac9666b4-d793-4843-b3fe-070098e57110/public) for help. 
 
 Please press record before you start the focus group! You do not want to end the focus group and find out that you didn’t press the right button and the whole thing is gone. Just in case, a member of the group could be taking notes. This should never be the interviewer, as this would distract them from their task of understanding what is being said.  
 
@@ -131,13 +131,13 @@ After the focus group, consider the following questions:
 Either way, you can write up a really strong project by being reflexive and considering what you could do differently in future.
 
 
-#### Setting up and recording the online focus group
+#### Setting up and recording the focus group
 
   - Pilot the focus group schedule on friends first
   - Are there any questions that need refined?
   - Do a test recording beforehand using Microsoft Teams and Microsoft Stream (transcription software). This should be done early enough that you can contact one of the Course Leads if there are any issues. 
   - See the 15 minute video here for how to set up and record a Teams meeting and access the transcript. 
-  - Did everything work okay in the test? Is there anything you are uncertain of? If there were any issues during the test (e.g. if you weren't able to access Stream), contact the Course Leads ASAP and let them know. 
+  - Did everything work okay in the test? Is there anything you are uncertain of? If there were any issues during the test (e.g. if you weren’t able to access Stream), contact the Course Leads ASAP and let them know. 
 
 
 #### Downloading the transcript
@@ -146,8 +146,8 @@ You can access the transcript on the teams chat that has been set up automatical
 when you record. Stream. You can either download it as a word doc or vtt text file.
 
 **Method 1**: Go to the chat for your recording and then select the three dots next to
-'transcript'. You can choose to download the transcript either as a word doc or a vtt. We
-recommend the word doc if it's available, but if not then the vtt will be fine.
+‘transcript’. You can choose to download the transcript either as a word doc or a vtt. We
+recommend the word doc if it’s available, but if not then the vtt will be fine.
 
 ```{r img-download1, echo=FALSE, fig.cap="Downloading the data method 1"}
 knitr::include_graphics("images/downloading the transcript.png")
@@ -155,7 +155,7 @@ knitr::include_graphics("images/downloading the transcript.png")
 
 **Method 2**: Click the link for the video in the chat. It might only be the person who
 recorded it who has access automatically, or it might be everyone in the chat. Click on
-'Transcription'. Please note that it will only be the .vtt file you get using this method.
+‘Transcription’. Please note that it will only be the .vtt file you get using this method.
 
 ```{r img-download2, echo=FALSE, fig.cap="Downloading the data method 2"}
 knitr::include_graphics("images/downloading the transcript method 2.jpg")
@@ -175,7 +175,7 @@ knitr::include_graphics("images/downloading the transcript method 3.jpg")
 For your project it is important that:
 
 - Data will be retained until after completion of the project on a password-protected encrypted drive and a secure database accessible only to the research team.
-- After this period (end of academic year 2020-21), any paper documents will be shredded and disposed and electronic files will be deleted. 
+- After this period (the end of the 2026-27 academic year), any paper documents will be shredded and disposed and electronic files will be deleted. 
 
 **Storing and Accessing Data Securely**
 
@@ -193,25 +193,25 @@ Transcribing is where you take an audio recording and make a version of this tha
 
 #### Overview of transcribing  for your project
 
-For your RM2 project, you will be recording your groups online. This means that it should be possible to use the auto-generated transcript. The auto-generated transcript normally take a little while longer to generate than the recording - it is normal for it to take up to 24h to arrive. If you use the auto-generated transcript, then it should be relatively easy to obtain a transcript for the whole focus group.
+For your RM2 project, you will be recording your focus group on Teams. This means that it should be possible to use the auto-generated transcript. The auto-generated transcript normally takes a little while longer to generate than the recording - it is normal for it to take up to 24h to arrive. If you use the auto-generated transcript, then it should be relatively easy to obtain a transcript for the whole focus group.
 
 If the auto-generated transcript does not work for any reason, then it is fine to just transcribe a 10 minute portion of the focus group from the recording by hand. Ideally, this should be a whole 10 mins (e.g. not 2 mins at the start, 5 in the middle and 3 at the end).
 
 Please see [Downloading the transcript](#downloading-the-transcript) under Practical considerations for information about how to download your transcript. 
 
-This section will instead contain details of how you should move the content over from the autogenerated text file to the transcript, and what we'd typically expect to see. 
+This section will instead contain details of how you should move the content over from the autogenerated text file to the transcript, and what we’d typically expect to see. 
 
 #### Transcribing and editing your transcript
 
 [Here is an example of a template](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/ETGUHXlV0LJKoJQnFID6WUYBUjRn3BTal_kNoXW6F5296A?e=vR9hvS) that you might find useful. You are not required to use this, but you are welcome to do so.You will have to download your own copy as you will not be able to edit the original.
 
-At the top, complete the details of all those who attended the focus group. We'll anonymise later, as it's easier to do this all at once rather than as we go along. 
+At the top, complete the details of all those who attended the focus group. We’ll anonymise later, as it’s easier to do this all at once rather than as we go along. 
 
-It's advisable to have a time stamp regularly (I normally do one per minute), so that I can easily find the right part in the original recording if I have to. However, if you do not want to put this in, you do not need to. There are line numbers in the template - it is good practice to include these, but it can be time-consuming to do so. If you would prefer to remove the line number column, this is okay.
+It’s advisable to have a time stamp regularly (I normally do one per minute), so that I can easily find the right part in the original recording if I have to. However, if you do not want to put this in, you do not need to. There are line numbers in the template - it is good practice to include these, but it can be time-consuming to do so. If you would prefer to remove the line number column, this is okay.
 
 With each new speaker, take a new line in the table. You will need to add more lines to the table  - do this by inserting rows at the bottom. Only move to a new cell with each new speaker. 
 
-The next step is to go through the transcript and compare it to the recording. Are there any parts that the auto-gen transcript that are incorrect? Replace these in the transcript with what should be the case. 
+The next step is to go through the transcript and compare it to the recording. Are there any parts of the auto-generated transcript that are incorrect? Replace these in the transcript with what should be the case. 
 
 ### Processing data: Pseudonymisation
 
@@ -227,21 +227,21 @@ The next step is to go through the transcript and compare it to the recording. A
 
 If we had a transcript with the following information:
 
-"So, yeah, John and I went to uni together in Leeds, and we met up with Sandy for the first time there. All three of us went a trip to Broughty Ferry."
+“So, yeah, John and I went to uni together in Leeds, and we met up with Sandy for the first time there. All three of us went a trip to Broughty Ferry.”
 
 *Option 1: We have the option of replacing:*
 
-"So, yeah, Mike and I went to uni together in Manchester, and we met up with Karen for the first time there. All three of us went a trip to Montrose."
+“So, yeah, Mike and I went to uni together in Manchester, and we met up with Karen for the first time there. All three of us went a trip to Montrose.”
 
 If you replace, keep it consistent throughout the transcript (e.g. every time John is mentioned, it should be replaced with Mike; each time Leeds is mentioned, it should be replaced with Manchester).
 
-The easiest thing to do is have a key (this is just a document where you have noted what all the replacements are) - in this, just state what you are using for each unique replacement. Once you've replaced everything that needs replaced, you can delete the key.
+The easiest thing to do is have a key (this is just a document where you have noted what all the replacements are) - in this, just state what you are using for each unique replacement. Once you’ve replaced everything that needs replaced, you can delete the key.
 
 You should have a clear rationale for what you are replacing, and should be upfront with the reader in your methods section if you choose this.
 
 *Option 2: We have the option of redacting:*
 
-"So, yeah, (brother) and I went to uni together in (city in England), and we met up with (friend) for the first time there. All three of us went a trip to (small town in Scotland)."
+“So, yeah, (brother) and I went to uni together in (city in England), and we met up with (friend) for the first time there. All three of us went a trip to (small town in Scotland).”
 
 You should always replace the speaker names (i.e. denoting who is speaking in the transcript), but you can redact the actual words spoken if you choose. 
 
@@ -254,7 +254,7 @@ You should always replace the speaker names (i.e. denoting who is speaking in th
 
 For this qualitative project, we have a bank of questions from previous students on the different topics for you to use. You can change the questions you choose slightly to fit the exact research question that you are asking. 
 
-If you are doing a topic where the questions don't quite fit, this is okay, but you will need to run all questions past your tutor in their office hours. You should also make sure that you develop any questions using the guidance in the section below as well as in Lab 4.
+If you are doing a topic where the questions don’t quite fit, this is okay, but you will need to run all questions past your tutor in their office hours. You should also make sure that you develop any questions using the guidance in the section below as well as in Lab 4.
 
 The [list of questions is available as a word document](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/ERxesncQ2BFPiBidPYUUOicBZa3byE2d1B2Ill9KkyPDmA?e=d5Ah2t), as well as listed below.
 
@@ -263,7 +263,7 @@ The [list of questions is available as a word document](https://gla-my.sharepoin
 
 #### Green Spaces
 
-- What green spaces on the university campus do you use? If you don't use any green spaces, why not? 
+- What green spaces on the university campus do you use? If you don’t use any green spaces, why not? 
 - How does spending time in green spaces affect your stress levels? 
 - Can you think of a time where being in a green space influenced your mood? 
 - How does spending time in green spaces affect other aspects of your life? 
@@ -279,8 +279,8 @@ The [list of questions is available as a word document](https://gla-my.sharepoin
 - Do you think you will incorporate walks or time in green space more into your routine? Why or why not? 
 - With the existing green spaces that there are, is there anything you would want to change to make them maybe more attractive for using them? 
 - what are your motivations are for engaging with green spaces? 
-- Do you think that having grown up in a specific environment has shaped how you seek out green spaces when you're in a city? 
-- Are there any specific barriers that you have in your own life when it comes to engaging with green space, whether that's like green spaces in Glasgow or green spaces outside of Glasgow? 
+- Do you think that having grown up in a specific environment has shaped how you seek out green spaces when you’re in a city? 
+- Are there any specific barriers that you have in your own life when it comes to engaging with green space, whether that’s like green spaces in Glasgow or green spaces outside of Glasgow? 
 - How does seeing images of nature on social media make you feel? 
 - Can you think of a situation where social media encouraged you to go into nature? 
 - when you spend time in nature, do you find yourself using social media or thinking about using social media? 
@@ -298,7 +298,7 @@ The [list of questions is available as a word document](https://gla-my.sharepoin
 - How do you feel that the weather might have an impact on you wanting to use green spaces? 
 - How do you feel students might benefit from green spaces on campus? 
 - what do you believe the university could do to improve the benefits of green spaces on campus? 
-- when you're feeling really stressed what kind of things would you try and do to make yourself feel better? 
+- when you’re feeling really stressed what kind of things would you try and do to make yourself feel better? 
 
 #### Mental Health and Wellbeing
 
@@ -352,7 +352,7 @@ The [list of questions is available as a word document](https://gla-my.sharepoin
 - What has helped you feel like you belong at university? 
 - Could you tell us about a time when you felt a sense of belonging at the university? 
 - Could you tell us about a time when you felt disconnected from the university? What made you feel that way? 
-- How has your sense of belonging at university changed from doing and undergraduate degree to doing a postgraduate degree? If it hasn’t changed, why do you think not? 
+- How has your sense of belonging at university changed from doing an undergraduate degree to doing a postgraduate degree? If it hasn’t changed, why do you think not? 
 - Did you find it easier/harder to develop a sense of belonging as an undergraduate student? If so, why? If not, why not? 
 - How do you think sense of belonging might affect students’ university experience? 
 - How can universities improve a sense of belonging for students?   

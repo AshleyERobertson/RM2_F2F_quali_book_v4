@@ -13,7 +13,7 @@ You can find specific details about how the proposal is assessed (including the 
 - **Clearly linked to your rationale:** Make sure that your question is clearly linked to your rationale. It must be clear for the reader why you have chosen this research question, based on the information presented in the rationale. 
 - **Communication:** Keep your research question simple and specific. If you have a very broad question, it can be helpful to break the question down into smaller sub-questions   
 - **Type of question:**  We want the RQ to tap in to more than ‘descriptive’ experience but also offer scope to explore the ‘how’ and ‘why’ of psychological experience–Is the question asking about experiences, understanding, accounts of practice, or influencing factors?  
-- **Practical constraints:** Can the question realistically be explored using an online focus group methodology and a thematic analysis? You may not cover all aspects of your question in one focus group, so consider which aspects of the research question(s) you want to prioritise.   
+- **Practical constraints:** Can the question realistically be explored using a focus group and a thematic analysis? You may not cover all aspects of your question in one focus group, so consider which aspects of the research question(s) you want to prioritise.   
 - **Flexibility:** Research questions are more flexible than hypotheses - it is acceptable for the focus of the RQ to be refined during/after data collection.  
 
 
@@ -56,7 +56,7 @@ When we are conducting research with human participants, it’s really important
 - Make sure the ethical issue you identify is relevant for the methodology and aims of your specific study
 - Explain how you would address it when you are running the study
 - Make sure to cite the BPS code of ethics when you explain the issue and how to address it. Also cite relevant literature to back up your arguments
-- Look at the materials from lab 3 to help you with this part of the proposal. 
+- Look at the materials from Lab 3 to help you with this part of the proposal. 
 
 ## Assessment Checklist
 

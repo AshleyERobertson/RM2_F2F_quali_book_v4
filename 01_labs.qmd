@@ -1,6 +1,6 @@
 # Labs
 
-In this chapter you will find the lab materials/activities. Slides will be linked in this chapter, but can be found on Moodle. Each lab focuses on supporting you with your qualitative project. As part of this project, you will complete two summative assessments: one as a group (30%) and one as an individual (50%).
+In this chapter you will find the lab materials and activities. The lab slides can be found on Moodle. Each lab focuses on supporting you with your qualitative project. As part of this project, you will complete two summative assessments: one as a group (30%) and one as an individual (50%).
 
 The Labs will be on the following topics:
 
@@ -10,56 +10,53 @@ The Labs will be on the following topics:
 - Week 4: Developing a focus group schedule
 - Week 5: Running a focus group
 - Week 7: Data processing and reflection
-- Week 8: Evaluation in the Introduction and Discussion
-- Week 9: Analysis (coding)
-- Week 10: Analysis (themes)
+- Week 8: Analysis (coding)
+- Week 9: Different approaches to qualitative analysis
+- Week 10: Analysis (interpretation)
+- Week 11: Fun recap
 
 
 ## Week 1 Lab 1: What is qualitative research?
 
-In Lab 1, we will introduce you to qualitative research, and consider the differences between qualitative and quantitative. You will work together in groups to complete two activities. 
+In Lab 1, we will introduce you to qualitative research, and consider the differences between qualitative and quantitative research. You will work together in groups to complete two activities. First look at each activity on your own, then discuss it as a group.
 
-### Lab 1 Activity 1: Differences between qualitative and quantitative studies
+### Lab 1 Activity 1: True or false?
 
-Look at the table below, then discuss the questions underneath in your groups.
+Decide whether each statement is true or false. Why?
 
+::: {.callout-note icon=false}
 
-|Quantitative             |Qualitative           |
-|-------------------------|----------------------|
-|Numbers used as data     |Words (written/spoken) and images used as data.|
-|Seeks to identify relationships between variables to explain or predict with the aim of generalising findings to a wider population|Seeks to understand and interpret more local meanings. Recognises data as gathered in a context. *Sometimes* produces knowledge that contributes to more general understandings|
-|Generates "shallow" but broad data: not a lot fo complex detail obtained from each participant but lots of participants take part to generate statistical power|Generates narrow but rich data - "thick descriptions" - detailed and complex accounts from each participant, not many participants|
-|Seeks consensus, norms or general patterns, often aims to reduce diversity of responses to an average response|Tends to seek patterns but accommodates and explores difference and divergence within the data|
-|Tends to be theory-testing and deductive|Tends to be theory generating and *inductive* (working up from the data)|
-|Values detachment and impartiality (objectivity)|Values personal involvement and partiality (subjectivity, reflexivity)|
-|Has a fixed method (harder to change focus when data collection has begun)|Method is less fixed (can accommodate a shift in focus in the same study)|
-|Can be completed quickly|Tends to take longer to complete because it is interpretative and there is no formula|
+1. Qualitative methods lack scientific rigour.
+2. Qualitative research aims to be objective in the same way as quantitative research.
+3. Qualitative research uses research questions rather than hypotheses.
+4. Changing a qualitative research question during the research process is not research misconduct.
+5. Qualitative research is easier than quantitative research.
+6. Qualitative research can still produce meaningful conclusions from a small sample.
+7. Two researchers analysing the same qualitative data could reach different conclusions and both be right.
+8. The researcher's background and assumptions should be kept out of qualitative analysis to avoid bias.
 
-
-  + What might a 'typical' *quantitative* study look like? What kind of data might be collected? What would be the aim of the study? What might your sample look like?
-  + What might a 'typical' *qualitative* study look like? What kind of data might be collected? What would be the aim of the study? What might your sample look like?
-  + What type of research question might be best answered with a *quantitative* design? 
-  + What type of research question might be best answered with a *qualitative* design? 
-
+:::
 
 ### Lab 1 Activity 2: Qualitative or quantitative?
 
 Choose whether a quantitative or qualitative design is most appropriate for each of the following studies. Why did you choose each option?
 
-  1. Angela is conducting a study exploring the experience of people currently experience mental ill health. She is interested in a) better understanding what people with mental ill health experience day-to-day, and b) exploring the support mechanisms that are in place.
-  2. Ali is conducting a study where he is measuring whether the amount of sleep that children get is related to their cognitive performance in class. He asks the children to wear a sleep tracker to bed, so he can see when they are sleeping and when they are awake.
-  3. Sally is conducting a study where she is interested in the effects of violence on TV on children.
-  4. Charlie is conducting a study where they want to better understand motivations for smoking among teenagers.
+  1. Sarah is conducting a study exploring the experiences of people currently experiencing mental ill health. She is interested in a) better understanding what people with mental ill health experience day-to-day, and b) exploring the support mechanisms that are in place.
+  2. John is conducting a study where he is measuring whether the amount of sleep that children get is related to their cognitive performance in class. He asks the children to wear a sleep tracker to bed, so he can see when they are sleeping and when they are awake.
+  3. Sally is conducting a study where she is interested in the effects of television on children.
+  4. James is conducting a study where he wants to better understand motivations for smoking among teenagers.
   5. Elaine is conducting a study exploring whether the amount of studying done in preparation for an exam predicts exam performance.
 
 
 ## Week 2 Lab 2: Groupwork and RQs
 
-In Lab 2, you will form into the groups that you will  be in for the rest of the semester. You will be able to find your group in the spreadsheet at the bottom of the Week 2 Moodle (please note the spreadsheet will only become available once it has been released at the start of Week 2). In these groups, you will a) design, run and transcribe a focus group with a group in your lab as your participants, b) participate in another group's focus group, and c) write a qualitative group proposal. 
+In Lab 2, you will work in the groups that you will be in for the rest of the semester. You will be able to find your group in the Course Information section on Moodle. In these groups, you will a) design, run and transcribe a focus group with a group in your lab as your participants, b) participate in another group's focus group, and c) write a qualitative group proposal. 
 
 In today's lab, there will be some time spent getting to know each other, then we will ask you to develop a group agreement (see below). You should also discuss the different topics that you can choose for your project (see the [Topic Guide](02_preparation.qmd#topic-guide) in the Preparation chapter), seeing whether any stand out as preferred options among the group.
 
-### Lab 2 Activity 1: Group Agreements and Task Allocation
+### Lab 2 Activity 1: Introductions and Group Agreement
+
+Introduce yourselves: What's your name, what's your favourite R function, and what are you most interested in about psychology?
 
 We appreciate that group work can be challenging and we want to support you to have an enjoyable and educational group work experience. To that end, we would like each group to create a group agreement that all members sign. The purpose of this is for the group to come together and establish common ground and rules that each of the group members is committed to. 
 
@@ -67,11 +64,25 @@ After you have all introduced yourselves, download the [group agreement template
 
 After this, you should allocate tasks for the **group proposal** among the members of the group. A starter list of tasks is in [Group Proposal Task Allocation](02_preparation.qmd#group-proposal-task-allocation-see-lab-2) in the Preparation chapter. The task allocation must be uploaded in the same document as the signed group agreement.
 
-Work on a collaborative document on OneDrive to create your group work agreement and allocation of tasks for the group proposal. Once the group is happy with their agreement, *each group member* should sign it and submit it to Moodle individually (Formative Assessment Section). You can either all sign the same document and upload a copy each, or you can sign separately and upload the copy that only you have signed. Each person should submit their signed group agreement and task allocation before their lab in Week 3. 
+Work on a collaborative document on OneDrive to create your group work agreement and allocation of tasks for the group proposal. You will not have time to finish this in the lab. Once the group is happy with their agreement, *each group member* should sign it and submit it to Moodle individually (Formative Assessment Section). You can either all sign the same document and upload a copy each, or you can sign separately and upload the copy that only you have signed. Each person should submit their signed group agreement and task allocation before their lab in Week 3. 
 
 Once the deadline has passed, we will be in touch with any groups where any members have not uploaded a group agreement and task allocation for the group proposal. 
 
-### Lab 2 Activity 2: Research Questions
+### Lab 2 Activity 2: Reflexivity
+
+As part of your qualitative report, you will submit a reflexive diary. Download the [reflexive diary template](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/IQATGBmOnXSiSocrxwx1uePzAT6-uMFKdhHgVx_ohWz6-CA?e=i8hnKm).
+
+On your own, write your answers to these questions:
+
+::: {.callout-note icon=false}
+
+1. What was your first degree or previous work in (for example, business, law, arts)?
+2. What do you expect qualitative research to be like? What assumptions do you have about it?
+3. How do you think both of these might shape how you approach qualitative research?
+
+:::
+
+### Lab 2 Activity 3: Research Questions
 
 In your groups, have a look at the Topic Guide. There are three topics to choose from: Green Spaces, Belonging and Mental Health. 
 
@@ -83,74 +94,25 @@ Once you've chosen a topic (you might not manage this in the lab, which is fine!
 
 In Lab 3, we will cover ethics and you will complete two activities within your groups. 
 
-### Information required for the lab activities
+### Lab 3 Activity 1: Ethics review board
 
-**Research Question (this is also relevant for our FG questions)**
+In your groups, act as the University ethics review board. For each of the three proposed studies below, identify the potential ethical issues, and decide whether you would approve the study or not. Explain why.
 
-*This might look like:* In qualitative research, we often ask about someone’s lived
-experience, or their motivations, or a belief they have. This is quite different to
-quantitative research.
+::: {.callout-note icon=false}
 
-*Why might this be an issue:* Qualitative research tends to be on topics where we ask
-people to be vulnerable and open themselves up to us as researchers. If we don't frame
-this correctly, our interview schedule might contain questions that are inappropriate.
+**Study A: Adult learners' experiences of online postgraduate study**
 
+An MSc student plans to interview 10 adults on online postgraduate programmes at other UK universities about how they balance study with work and family life. Interviews will take place on Microsoft Teams and be audio-recorded with consent; transcripts will use pseudonyms, and the recordings will be deleted once transcribed.
 
-**Data Collection**
+**Study B: University students' experiences of bereavement**
 
-*This might look like:* Data collection is much less likely to be anonymous, as typically in-person or online focus groups or interviews are held. Samples are small, and participants may already be known to the researcher.
+A postgraduate researcher plans to interview 8 undergraduates whose parent has died in the past six months, recruiting them through the University's Student Support Service, to understand how bereavement affects their studies and sense of belonging. Interviews will last up to 90 minutes, and the researcher, who has no counselling training, will give participants a list of support services at the end.
 
-*Why might this be an issue:* There are possible issues of confidentiality, anonymity
-(these will be discussed further down) and bias. Our preconceptions might affect the
-way we frame the questions, how we interact with participants in the focus group, and
-how we interpret the data.
+**Study C: Students' experiences of academic misconduct**
 
+A lecturer plans to interview students on the course they currently teach about times they have used AI tools or other shortcuts in assessed work, to understand the pressures that lead to academic misconduct. Interviews will take place in the lecturer's office during the semester, and participants will be told that everything they say will remain completely confidential.
 
-**Recording a focus group or interview**
-
-*This might look like:* The majority of the time, focus groups and interviews are recorded
-(either audio + video or audio only). This means that the 'raw' data - as it were - is
-identifiable. In contrast, data for quant studies are often collected anonymously.
-
-*Why might this be an issue:* Data should always be kept safe and secure. However, with
-qualitative data, there is a real risk that individual people could be identified from a
-recording of them. This  means that dealing with the recordings in a safe and secure
-way are of utmost importance, and that participants cannot be identified from
-transcripts.
-
-
-**Anonymity**
-
-*This might look like:* In quantitative research, we tend to report summary statistics from
-groups, and therefore it’d be quite unusual to be able to identify a single participant
-from the data. With qualitative, it’s a bit different. We collect people’s words and
-experiences.
-
-*Why might this be an issue:* It is easier to identify someone from the words they use,
-and the situations and circumstances they describe.
-
-
-**Confidentiality**
-
-*This might look like:* In a focus group or interview, people might be very open with us,
-and tell us things about their life, and the lives of others.
-
-*Why might this be an issue:* We have a duty of care to keep anything that comes out in a focus group/interview confidential (unless they disclose a crime or someone is judged to be at risk). It’s also vital that the rest of the focus group members keep the information confidential too.
-
-
-### Lab 3 Activity 1: Mitatigation of the issues
-
-Consider the issues in the section above. In your groups, discuss each one in turn, thinking about the various steps that could be taken to reduce or remove these issues.
-
-The issues that should be discussed are:
-
-- Research Question
-- Data Collection
-- Recording a focus group or interview
-- Anonymity
-- Confidentiality
-
-
+:::
 ### Lab 3 Activity 2: Fictional focus group example
 
 Angela and John have run a focus group study to explore the experiences of UK university staff members during the pandemic. Below you will find their focus group schedule (the questions that they asked in the focus group), some correspondence they had about the study, and an excerpt of their data for the final write-up they are about to submit to a journal. 
@@ -205,7 +167,7 @@ negatively?”
 
 In Lab 4, we will work on developing questions for your focus group. We have made a bank of questions available to you. You can find these in the [Question bank](03_data_collection_processing.qmd#question-bank) in the Data collection and processing chapter. Please select any questions that you would like to use and then adapt them to suit your research question. 
 
-If you have developed a research question that means you need different focus group questions to those in the question bank,then you may need to make up some new questions to go into your focus group schedule. 
+If you have developed a research question that means you need different focus group questions to those in the question bank, then you may need to make up some new questions to go into your focus group schedule. 
 
 If you develop new questions that have not been adapted from the bank of questions provided, please ensure you do the following:
 
@@ -214,13 +176,55 @@ If you develop new questions that have not been adapted from the bank of questio
 
 If, however, you only use questions from the bank that is supplied or make minor tweaks, you are not *required* to formally discuss these with your tutor (although you are welcome to do so if you have specific questions that you want to ask). 
 
-### Lab 4 Activity 1: Research Questions
+### Research question check
 
-Please have your Research Question ready for your tutor, and discuss it with them as they come round the groups. Do you have any other questions about the group proposal that you want to ask? Please work on the other two activities until your tutor makes it to your group.
+Please have your Research Question ready for your tutor, and discuss it with them as they come round the groups. Do you have any other questions about the group proposal that you want to ask? Please work on the activities below until your tutor makes it to your group.
 
-### Lab 4 Activity 2: Appropriateness of questions
+### Lab 4 Activity 1: Role-play
 
-Look at the following focus group questions. For each, decide whether a) they are appropriate and b) whether they should be adapted or not, If you think they should be, how would you change them? 
+**Step 1: Write your answers**
+
+On your own, write your answers to these questions. Don't show them to anybody.
+
+::: {.callout-note icon=false}
+
+1. What does feeling part of a team mean to you?
+2. What makes teamwork difficult?
+
+:::
+
+**Step 2: Interview**
+
+Split into pairs. One person is the interviewer, the other is the participant. The interviewer asks the participant:
+
+::: {.callout-note icon=false}
+
+1. What does it feel like when you belong to a team?
+2. Can you tell me about a team project that didn't go as smoothly as you'd hoped? What happened?
+
+**Probes (for the interviewer):**
+
+  * "Can you tell me more about that?"
+  * "What happened next?"
+  * "How did that feel at the time?"
+
+:::
+
+**Step 3: How did you find it?**
+
+::: {.callout-note icon=false}
+
+  * Did you find differences between the answering formats?
+  * What do you think are the strengths and shortcomings of each format?
+  * How did you feel when you were the interviewer or the participant?
+  * Which format did you feel the most comfortable with?
+  * Which format gave you the most in-depth data?
+
+:::
+
+### Lab 4 Activity 2: Focus group questions
+
+Look at the following focus group questions. For each, decide whether it should be adapted or not. Why or why not? If you think it should be, how would you change it?
 
 ::: {.callout-note icon=false}
 
@@ -228,45 +232,52 @@ Look at the following focus group questions. For each, decide whether a) they ar
 
 1. How many hours of group sport do you participate in each week?
 2. What does being a part of a team mean to you?
-3. What does belonging mean to you? 
-4. How has your sense of belonging improved since joining your sports group?
-5. I'm going to go round the group one at a time. I need each person to tell me about a time where they've felt that they haven't belonged to their team, and how that impacted on them personally? 
-6. Please tell me, on a scale of 1-5 (with 1 being not at all and 5 being hugely) how much you feel like you belong to your sports team?
-7. Do you like being a part of a sports team?
+3. How has your sense of belonging improved since joining your sports group?
+4. I'm going to go round the group one at a time. I need each person to tell me about a time where they've felt that they haven't belonged to their team, and how that impacted on them personally?
+5. Tell me, on a scale from 1-5, how much do you feel like you belong to a sports team?
+6. Do you like being a part of a sports team?
 
 :::
-
-
-
-### Lab 4 Activity 3: Rewording questions
-
-Have a look at these poorly written fictional focus group questions. The research question is there to help you (you do not need to re-word this). 
-
-::: {.callout-note icon=false}
-
-*Research question: Exploring international students' experiences of their sense of belonging and homesickness*
-
-1. Have you ever felt homesick while studying abroad?
-2. How has this negatively affected you?
-3. How often do you feel like you don't belong?
-
-:::
-
-- Try to re-write these questions to improve them, thinking about the clarity and the quality of data they would give you
-- Write your own question to add to the revised questions above, thinking about the guidance you’ve been given about developing good questions
 
 
 ## Week 5 Lab 5: Running a Focus Group
 
 
-In this week's lab, we will cover some key things that you will need to know in order to run a focus group. We also have some activities for you to do in groups. 
+In this week's lab, we will cover some key things that you will need to know in order to run a focus group. We also have some activities for you to do in groups. Before your focus group, make sure your group has decided who is doing what, using the [focus group tasks](02_preparation.qmd#focus-group-task-allocation-see-lab-5) in the Preparation chapter.
 
-### Lab 5 Activity 1: Allocation of tasks
+### Lab 5 Activity 1: Focus group role play
 
+Your lab lead will give each of you a role to play. Each role is based on a challenging thing participants might do during a focus group. Don't tell anyone what your role is.
 
-Look at the list of [focus group tasks](02_preparation.qmd#focus-group-task-allocation-see-lab-5) in the Preparation chapter.
+The moderator asks the questions below. Answer according to your role (overacting is welcome and encouraged!). You can assume that setting the scene, the warm-up and the other starting bits are done, so jump straight into the questions.
 
-Allocate tasks between your group members (write this down and make sure everybody has a copy of it). If you are missing group members, make sure to catch up with them to discuss task allocation. 
+::: {.callout-note icon=false}
+
+*Topic: Postgraduate students' experiences of using study spaces on campus*
+
+1. Can you tell me about your favourite study spot on campus – what is it and why do you like it?
+2. Can you tell me about a time when a study space didn't work for you? What happened and why was it a bad experience?
+3. Does studying with other people change where you choose to study? If so, how?
+
+**Probes (for the moderator):**
+
+  * "Can you say a bit more about that?"
+  * "What was that like for you?"
+  * "Does anyone have a different experience?"
+  * "We've heard a lot from some people – I'd be interested to hear from anyone who hasn't had a chance yet."
+  * "That's interesting – I'd like to come back to the question about..."
+
+:::
+
+After you've finished the mini focus group, try to guess what each other's roles were. Don't tell each other until you've made your guesses! Then discuss:
+
+::: {.callout-note icon=false}
+
+  * What do you think the different roles were?
+  * As a moderator, who did you find the hardest to work with, and why?
+  * How might these behaviours affect the data collected in a real focus group?
+
+:::
 
 ### Lab 5 Activity 2: How would you manage these situations?
 
@@ -274,22 +285,22 @@ In your groups, discuss the following scenarios. What might you do if these happ
 
 ::: {.callout-note icon=false}
 
-1. Nobody answers the questions you have asked
+1. Nobody answers the question you have asked
 2. The conversation goes completely off-topic
 3. One participant dominates the conversation
 4. One participant is seemingly uncomfortable and doesn't say anything
-5. Participants don't seem comfortable/confident answering questions in English
+5. Participants not feeling comfortable/confident answering questions in English
 
 :::
 
 Note down some suggestions among the group about how you might manage these situations and we will discuss as a class. 
-
-
 ## Week 7 Lab 6: Data processing and reflection
 
-### Lab 6 Activity 1: Pseudonymise the transcript
+In this lab, you will practise de-identifying a transcript, and think about your own position as a researcher before you run your focus group.
 
-Take a look at the short excerpt below. In your group, try to remove any identifiers from it, thinking about whether you would choose to redact or replace the information.  
+### Lab 6 Activity 1: De-identify the transcript
+
+Take a look at the short excerpt below. In your group, try to remove any identifiers from it. Which information would you replace, and which would you redact?
 
 ::: {.callout-note icon=false}
 
@@ -299,163 +310,288 @@ Jane:...I grew up in Brighton and you see men holding hands all the time in Brig
 
 Interviewer: And, when did you come out?
 
-Jane: I came out in the first year of university so I must have been 19 or 20, I had a gap year before going to Durham...my mum freaked a bit, she was totally okay, but I think even for her – someone who lives in Brighton and writes for the Guardian – two gay kids was a bit much... my Aunty Julie, my mum’s sister, was absolutely wonderful though, and she’s a lesbian...
+Jane: I came out in the first year of university so I must have been 19 or 20, I had a gap year before going to Durham...my mum freaked a bit, she was totally okay, but I think even for her – someone who lives in Brighton and writes for the Guardian – two gay kids was a bit much... my Aunty Julie, my mum's sister, was absolutely wonderful though, and she's a lesbian...
 
 :::
 
-Did you agree on all the points? If not, why not? Remember that there is no one 'correct' answer; it's not unusual to have different opinions about how you should approach it!
+Did you all agree on all the points? If not, why not? Remember that there is no one 'correct' answer; it's not unusual to have different opinions about how you should approach it!
 
-### Lab 6 Activity 2: Reflection on RM1 
+### Lab 6 Activity 2: Who are you as a researcher?
 
-Feedback is most useful when it is reflected on and incorporated into subsequent assessments. For this reason, we ask you to complete an activity where you reflect on the feedback you received in RM1, thinking about what you want to focus on for your RM2 report. 
-
-- Complete [this document](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/ES-Vc-s5kxZGo8wqcvvfmawBjrTG_q6WpNtTT18StzwS8w?e=aY8Pmx), reflecting on the RM1 feedback you received, and considering what you might focus on improving for your RM2 report.
-- You will need your RM1 registered report feedback (both Stage 1 and Stage 2) and the Qualitative report AIS to complete this activity
-
-
-## Week 8 Lab 7: Evaluation in the Introduction and Discussion
-
-
-We often ask for students to demonstrate *evaluation* in their writing, i.e. going beyond paraphrasing and descriptive writing. Essentially, we are looking for you to develop critical, evidence-based arguments that demonstrate your thinking. 
-
-In today's lab, we are going to focus on how you might incorporate evaluation into your introduction and discussion. This will not only support you for the RM2 report, but also any other submissions you have (including your dissertation). 
-
-### Lab 7: Activity 1: Evaluation in Introductions
-
-The purpose of your introduction is to provide a rationale for your study and answer the WHY question; why is your study worth doing? You want to sell your idea to the reader, using existing literature to show how you are building on the evidence that is there.
-
-In Activity 1, read the following extracts from an introduction section. As a group, identify *two* aspects of evaluation that could be improved for this study.  
+On your own, think about the questions below. Your participants will be other postgraduate conversion students. You can make notes on your own device if you want to.
 
 ::: {.callout-note icon=false}
 
-**Extract 1**
-A study by Lane and Karin (2011) looked at zombie apocalypse survival confidence levels in undergraduate students. The sample consisted of 25 participants (20 male and 5 female), recruited through convenience sampling. The study employed involved a survey comprising Likert-scale questions designed to measure participants' self-assessed confidence in various survival skills. Additionally, participants were asked about their exposure to zombie-related media. The data were subjected to t-tests and regression analyses, and the authors’ found that the biggest predictor of zombie apocalypse confidence was exposure to zombie-themed video games.
-
-**Extract 2**
-It should be noted that the majority of studies on zombie apocalypse survival confidence have looked at samples that consist of mostly men (Lane & Karin, 2011 but see also Grimes & Dixon, 2019), and that previous samples have been small.
-
-**Extract 3**
-To date, there has been only one qualitative study on the topic – Seok (2013) collected data through semi-structured interviews, which were analysed using thematic analysis and two themes, “Survival mode” and “Confidence through skills” were identified. This study looked at undergraduate students; there is no previous literature on postgraduate students’ perceptions of their apocalyptic confidence. Therefore, this qualitative study investigates the perceived confidence of postgraduate students in their abilities to survive a zombie apocalypse.
+  * What was your first degree or previous work? How might that shape how you approach research?
+  * What did you expect qualitative research to be like?
+  * How is your background similar to your participants', and how is it different?
+  * Where might you assume they share your experiences or views, rather than asking?
 
 :::
 
-### Lab 7 Activity 2: Evaluation in Discussions
+### Lab 6 Activity 3: Which is stronger?
 
-The purpose of your discussion is to summarise your results, contextualising them and situating them within the broader research context.  As part of this process, it is important to consider the implications of your work, as well as the limitations and possible future directions. Discussions should be rooted in the evidence base, rather than based on personal opinion.
-
-In Activity 2, read the following extracts from a discussion section. As a group, identify *two* aspects of evaluation that could be improved for this study. 
-
+Read the two statements below. Which is stronger?
 
 ::: {.callout-note icon=false}
 
-**Extract 1**
-In this study, our investigation into the realm of confidence in preparing for the zombie apocalypse has revealed nuanced insights into individuals' perceptions of their readiness for this so-far-unrealised scenario. Theme 1 was perceived media influence of feelings of preparedness. Here, we found that participants were more likely to feel prepared for the apocalypse when they watched zombie TV shows, which is in line with Lincoln and Reedus (2014). In Theme 2, we found that confidence was improved through perceived cooperation. This does not align with the most recent evidence, namely Morgan et al. (2023). These findings contribute to our understanding of how individuals navigate the complex interplay between personal beliefs, social interactions, and cultural representations when assessing their preparedness for extreme and unlikely events.
+**Statement A:**
 
-**Extract 2**
-There were a number of limitations in this study. Firstly, it is important to note that we were unable to generalise as there were only four participants in the study. Secondly, we are currently unable to tell whether confidence in zombie apocalypse survival translates to real-world skills. Finally, a limitation is that the questions did not consider how postgraduates might reduce their vulnerability to zombie attacks.
+> I come from a different academic background, which may have influenced how I see things and made me biased. I will try to stay open-minded and objective throughout the research.
 
-**Extract 3**
-This study offers insights into broader psychological phenomena and practical interventions. Governments around the world should take these findings and incorporate them into their disaster relief programs. This will enable policymakers and educators to further enhance individuals' capacity to critically evaluate their preparedness, bridging the gap between perceived and actual abilities. Moreover, this research illuminates the ways in which fictional contexts can impact real-world perceptions, shedding light on cognitive biases and media's potential to shape individuals' self-assessment (Masterson, 2020). As the world faces increasingly diverse and unpredictable challenges, understanding how individuals approach threats from the zombie apocalypse helps foster a holistic approach to readiness in an ever-changing landscape.
+**Statement B:**
+
+> My economics degree trained me to treat the most common view as the most important. In my analysis, I will look closely at points that only one or two participants raise.
 
 :::
 
 
-## Week 9 Lab 8: Analysis (coding)
+## Week 8 Lab 7: Analysis (coding)
 
-In this week's lab, we are going to focus on coding (i.e. step 2 of Thematic Analysis). We have one activity to support you in the coding stage of your data analysis. 
+In this lab, we focus on coding (Phase 2 of reflexive thematic analysis) and look ahead to themes.
 
+### Lab 7 Activity 1: Coding
 
-### Lab 8 Activity 1: Coding
-
-- Read over [this transcript](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/ETYhcd1SnIRCmeM-gBPyGAEBVyitlNYkOMhPVrih1m8N4w?e=HHZ0LQ), becoming familiar with it. Take some initial notes.
-- In your groups, code the data together. Note down anything that seems important and that you think encapsulates the data. Do you all agree on the codes or are there differences of opinion (remember it's okay if you don't all agree!)?
-- Post the codes that your group has chosen [on mentimeter](https://www.menti.com/al2exezderao)
-
-#### Transcript
+  * Read the transcript extract below and become familiar with it. Make some initial notes.
+  * In your groups, code the extract together. Note down anything that seems important and that you think captures what is going on in the data. Do you all agree on the codes, or are there differences of opinion? (It's okay if you don't all agree!)
+  * Post the codes your group has chosen [on Mentimeter](https://www.menti.com/al2exezderao).
 
 ::: {.callout-note icon=false}
 
-Extract from E_NM4 Interview [LGBT staff networks on UK Data Service](https://reshare.ukdataservice.ac.uk/855322/)  
+Extract from E_NM4 Interview, [LGBT staff networks on UK Data Service](https://reshare.ukdataservice.ac.uk/855322/). "[…]" shows where we have shortened the extract.
 
-RESEARCHER: 
-So, how do you, how do you influence the organisation or how do you try to influence the organisation? 
+**RESEARCHER:** So, how do you, how do you influence the organisation or how do you try to influence the organisation?
 
-CHARLES: 
-Erm, the best person to go to in this organisation is, Lillian.  
+**CHARLES:** Erm, the best person to go to in this organisation is, Lillian.
 
-RESEARCHER: 
-Why's that? 
+**RESEARCHER:** Why's that?
 
-CHARLES: 
-Because, erm, she'll give you a cut and dry answer, a yes or a no, erm, which is great, 'cause that's what you want, you don't want - I don't want to go to someone that, if I go to Leo with it, generally it's, what's it gonna cost me? So, we have a budget of the group, but if it's above the budget, then it's, what's it gonna cost, and then it's always, there's to-ing and fro-ing. Erm, if you go to the levels of management within the Trust, it always gets passed to other people, erm, one example of this is when we got the rainbow lanyard, erm, I, I said to Leo I wanted to get some, erm, we'd got them for getting in the Stonewall Top [ranking] the first year, so Leo agreed that he'd get them. He bought them and then, they came into the organisation and then, er, he said, oh, I've been speaking - he'd spoken to someone and they said, oh, you're gonna have to get approval for them to go out and be used, so I think we were gonna put them out for LGBT History Month initially, but then they just sort of stayed. Leo had gone to HR and HR had said, oh, it's the uniform policy, we don't own that, you'll have to go to ops, operations, so Leo went to operations and they said, oh, we don't own that policy, it'll be HR, you'll have to go to them, so he went back to HR and HR said, well, we're not comfortable saying it 'cause it'll have an impact on ops and it'll have an impact on this, so you'll have to go to - and it just went round and round and round and for like, ten days, Leo was like, I don't know where to go with it, I really don't know what we do, no-one will take ownership. So, I, I picked one of the lanyards up, walked into Lillian's office and said, do you like this, and she said, oh yeah, it's great, can I have one, and I was like, yep, there we go. I was like, the problem is, we don't know who owns the policy, who can we - and immediately she went, no, this is, this is what it's for, this is what it is, put them out, and I think, you know, sometimes you just need someone who's gonna make them decisions and be like, yes actually, we'll support it.  
-
-
-RESEARCHER: 
-Yeah, yeah, no, I can see that, it's kind of a straight answer and, you know, not being sent, you know, around into a circle. So, do you think, you know, when you're thinking about what the network is doing now, do you think the network should be doing something else? 
-
-
-CHARLES: 
-Erm, I don't think we have the capacity to do any more. I think, erm, it'd be great if we had enough people that, someone sat on all of the meetings and all of the groups within the Trust, it had a, a staff network member, erm, I've found that as the chair of the group, I get invited to a lot of these groups now, erm, and I do try and attend as many as I can, so I'm now on a health and wellbeing group and I'm on, erm, there's another one I'm on, erm, but there's other that like, the vehicle working group. I'd like to have someone sat on there so actually, we could influence it, actually could we have an LGBT sticker or can we have - do you know what I mean? Just, and it might be that they have no input for long periods, but there's certain points where there might be that point where they can go, actually, that isn't suitable for LGBT staff. Erm, the - but I'd need more people to step up, I'd need more support, erm, I know with, Camila, that's just joined the group, erm, she's really keen and she's really showing promise now, which is great and sort of, can start seeing if she'll attend some of these meetings. But I'm aware that her manager at the minute is really busy, and she's getting lots of work and I'm not sure what the release is gonna be like for her to go and do this stuff, 'cause that's the other issue.
+**CHARLES:** Because, erm, she'll give you a cut and dry answer, a yes or a no, erm, which is great, 'cause that's what you want […] if you go to the levels of management within the Trust, it always gets passed to other people, erm, one example of this is when we got the rainbow lanyard […] Leo had gone to HR and HR had said, oh, it's the uniform policy, we don't own that, you'll have to go to ops, operations, so Leo went to operations and they said, oh, we don't own that policy, it'll be HR, you'll have to go to them […] and it just went round and round and round and for like, ten days, Leo was like, I don't know where to go with it, I really don't know what we do, no-one will take ownership. So, I, I picked one of the lanyards up, walked into Lillian's office and said, do you like this, and she said, oh yeah, it's great, can I have one, and I was like, yep, there we go. […] immediately she went, no, this is, this is what it's for, this is what it is, put them out, and I think, you know, sometimes you just need someone who's gonna make them decisions and be like, yes actually, we'll support it.
 
 :::
 
+### Lab 7 Activity 2: Two analysts
 
-
-## Week 10 Lab 9: Analysis (themes)
-
-In today's lab (which is our last one in RM2), we have two activities to support you with developing themes using Thematic analysis. If there is time, you will also have the opportunity to get started on your analysis in Activity 3.
-
-### Lab 9 Activity 1: Theme Names
-
-Naming and refining your themes (stage 5) is an important step in communicating your analysis to your reader. 
-
-Below, we have some theme names that are based on a [Zombie Apocalypse transcript](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/EdAZ7naOqiFNtrfDFX-QanABpgJz6sJo9493G68rXKyCIw?e=yBhaqi). 
-
-As a group, discuss these theme names. Do you think they are good/poor? Are you able to tell what type of data might be captured under each theme?
-
-- Theme 1: Apocalypse confidence
-- Theme 2: Survival
-- Theme 3: The importance of media
-- Theme 4: Zombie preparedness planning 
-  - Subtheme 1: Negative aspects of planning
-  - Subtheme 2: Positive aspects of planning
-  
-### Lab 9 Activity 2: Going deeper in your analysis
-
-One of the characteristics of a strong analysis section is that the writer demonstrates an ability to go beyond paraphrasing/summarising. This activity is designed to help you understand what might be involved in doing so. 
-
-Read the following two extracts from an Analysis section and discuss these questions:
-
-1. Which of the two examples is better? Why?
-2. What have the authors done that makes the analysis better?
+Below is an extract from a focus group with students, and two analyses of it. The research question is: *How do students talk about raising problems with their flatmates?*
 
 ::: {.callout-note icon=false}
 
-**Extract 1 - from a study about the impact of the COVID pandemic**
+**Mei:** I've only ever put something in the group chat once, and that was because the landlord said 'sort it out between you'.
 
-Sarah spoke of using her leisure time to plan and fantasise about her wedding: 
+**Jonah:** Same. It has to be something big. Like, a flood.
 
-*“it’s enough of a fantasy… it’s meant to be stressful, but it’s really just been fun. It’s like such a nice break from this humdrum life we’re living in right now” (Sarah: lines 459-461).*
+**Mei:** Yeah, you don't want to be that flatmate.
 
-Organising a significant life event seems to be viewed as granting Sarah an escape from her current monotony. While she refers to it as a “fantasy”, potentially given uncertainty of the pandemic’s progression, she appears to perceive this as constructive and realistic for her future self. Alternately, Mandy’s leisure activity involved impossible daydreams:
-
-*“I started daydreaming more ridiculous stuff... I know it’s never going to come true ‘cause it’s not real, but it still entertains me” (Mandy: lines 443-444)*
-
-While Mandy seems to be under no illusion that her daydreams are feasible, daydreaming impossible scenarios appears to provide more of a release than realistic situations that are subject to ever changing government regulations (e.g. travel bans) that may fall through.
+**Ruth:** I left a note on the fridge once. But I made it sound like it was from all of us. [laughter]
 
 :::
-
 
 ::: {.callout-note icon=false}
 
-**Extract 2 - from a study about social media use during the pandemic**
+**Analyst A**
 
-Some participants said it was difficult to fall asleep at night, including those who knew they should fall asleep but could not (*"if I can't stay up and can't sleep "- Sarah*), or participants subjectively thought that they did not need sleep or did not want to fall asleep (*"I am not really able to sleep at night, or like, sleep isn't really needed."* -Andrew)
+**Codes:** Only raises problems when told to; Problems must be serious; Leaves notes
 
-Participants said that they used social media but that it was only positive at certain points:
+**Theme:** Barriers to raising problems
 
-*I feel like TikTok was fun in the first lockdown during the summer,'cause of all this summer content I guess, but after that it really went downhill. I don't know like, OK personally I deleted all my apps about three weeks ago* (John)
-
-John tells us here that he deleted all his apps, because they all went ‘downhill’. Tik Tok was helpful during the first lockdown, but not after it.
+**Analysis:** Participants described barriers to raising problems with their flatmates. Mei only used the group chat when the landlord told them to, and Jonah felt that only a big problem was worth raising. Ruth prefers to leave notes rather than talk to her flatmates.
 
 :::
+
+::: {.callout-note icon=false}
+
+**Analyst B**
+
+**Codes:** Needing a good reason to complain; Not wanting to be 'that flatmate'; Hiding who is complaining
+
+**Theme:** 'You don't want to be that flatmate': complaining as something you need a reason for
+
+**Analysis:** Participants treated raising a problem as something that needs a good reason. Mei only did it when the landlord told her to, and Jonah's "a flood" sets the bar high. Mei's "that flatmate" suggests that people who complain are seen as a type to avoid, and Ruth's note "from all of us" hides who is complaining. All participants were angry with their flatmates.
+
+:::
+
+In your groups, find one claim in each analysis that goes further than the data supports. What is it that tells you it goes too far?
+
+### Lab 7 Activity 3: Topic or theme?
+
+Researchers interviewed 14 adults who had started learning a musical instrument in the last two years. The research question was: *How do adults experience learning a musical instrument?* You do not have the data, so judge the names only.
+
+In your groups, decide whether each of the following would be a **topic** or a **theme**:
+
+::: {.callout-note icon=false}
+
+A. Cost
+
+B. Giving up being good at things to become a beginner
+
+C. Experiences of the first lesson
+
+D. Earning the right to call yourself a musician
+
+E. Positive and negative aspects of learning
+
+F. Comparison as a constant companion
+
+:::
+
+
+## Week 9 Lab 8: Different approaches to qualitative analysis
+
+In this lab, you will try two of the approaches from the lecture: interpretative phenomenological analysis (IPA) and discursive psychology (DP).
+
+### Lab 8 Activity 1: Three approaches
+
+::: {.callout-note icon=false}
+
+  * **RTA:** patterns of meaning across the whole dataset
+  * **IPA:** how each person makes sense of an experience, analysed case by case and then across cases
+  * **DP:** what the talk is doing (e.g. making an excuse, complaining)
+
+:::
+
+Hannah passed her driving test last year.
+
+::: {.callout-note icon=false}
+
+**Interviewer:** How do you feel about driving now?
+
+**Hannah:** People ask me that and I always say it’s fine, I passed, it’s done. But I still take the long way round to avoid the big roundabout, and I only really drive if my sister’s in the car. Everyone my age just gets in and goes, so I don’t want to be the one who still needs someone sitting next to them.
+
+:::
+
+In your groups, decide whether each option below is RTA, IPA or DP.
+
+::: {.callout-note icon=false}
+
+**Option 1:** Hannah takes the long way round, and only drives when her sister is there. Passing the test seems to have made her a driver on paper, but not yet someone who feels at home behind the wheel.
+
+**Option 2:** Codes: plays down nerves to others; avoids difficult roads; drives only with someone else there. If other participants said similar things, these could form a theme about managing nerves so that they don’t show.
+
+**Option 3:** Hannah first reports what she always says (“it’s fine, I passed”), and only then mentions taking the long way round. “Everyone my age just gets in and goes” sets up a standard. This lets her admit avoiding some roads without sounding like “the one who still needs someone sitting next to them”.
+
+:::
+
+### Lab 8 Activity 2: What is each one doing?
+
+When people talk, they are often doing something, such as complaining or making an excuse. Discursive psychology looks at what someone is doing with the language they use, and which words show this.
+
+::: {.callout-note icon=false}
+
+**Example:** “Sorry I’m late – the bus didn’t come.”
+
+  * **What is it doing?** Making an excuse.
+  * **Which words show this?** “the bus didn’t come” blames something outside the speaker.
+
+:::
+
+In your groups, decide which action each sentence is, and which words show this.
+
+**Actions:** A. Complaining; B. Making an excuse; C. Asking for something; D. Criticising politely; E. Claiming to know best
+
+::: {.callout-note icon=false}
+
+1. *To a classmate after their presentation:* “No offence, but your slides were a bit hard to follow.”
+2. *To a flatmate:* “I’m not being funny, but whose turn is it to take the bins out?”
+3. *Email to a lecturer:* “I would never normally ask, but could I have an extension?”
+4. *To a tutor who has asked them to stop talking:* “Everyone was talking, not just me.”
+5. *In a seminar about care homes:* “As someone who’s actually worked in a care home, I can tell you it’s not like that.”
+
+:::
+
+### Lab 8 Activity 3: Produce different interpretations
+
+In IPA, the analyst produces an interpretation that is focused on experience. In DP, the analyst produces an interpretation that is focused on the words that are used.
+
+Tom’s dad retired in the summer, and Tom took over the family café.
+
+::: {.callout-note icon=false}
+
+**Tom:** When I first took over, the café felt so quiet. Not just the customers – everything. I left Dad’s name on the sign for the first month. My friends say I’m living the dream, my own business. I tell them it’s great. It’s… it’s getting there.
+
+:::
+
+In your groups, what might you pick out of the café example for each of these interpretations?
+
+1. IPA (focus on experience)
+2. Discursive psychology (focus on what is being said)
+
+
+## Week 10 Lab 9: Analysis (interpretation)
+
+In this lab, we move from codes to themes, and from describing what participants said towards interpreting what it might mean.
+
+### Lab 9 Activity 1: From codes to themes
+
+Researchers interviewed 10 people who got their first dog in the last year. The research question was: *How do first-time dog owners experience their first year with a dog?*
+
+::: {.callout-note icon=false}
+
+**Codes**
+
+  * Walks set the timetable
+  * Planning trips around the dog
+  * Saying no to evenings out
+  * Getting up earlier than ever
+  * Worrying what other dog walkers think
+  * Apologising for the dog’s behaviour
+  * Comparing their dog to ‘well-trained’ dogs
+  * Feeling judged at puppy class
+  * Chatting to strangers on walks
+  * Knowing the neighbours’ dogs’ names, not the neighbours’
+  * Making friends at the park
+  * The cost of vet bills
+
+:::
+
+In your groups:
+
+1. Sort the codes into two or three candidate themes. Not every code has to fit.
+2. Name each candidate theme. Make sure it is a theme rather than a topic.
+
+### Lab 9 Activity 2: Cover the quote
+
+The quotes have been removed from each passage below. Read the commentary only, and think about:
+
+1. What do you think the quote probably said?
+2. Does the commentary tell you anything beyond what the quote probably says?
+
+::: {.callout-note icon=false}
+
+**Passage 1**
+
+“This was evident in the data. As one participant noted: [QUOTE REMOVED]. This shows that participants had mixed feelings about the process.”
+
+:::
+
+::: {.callout-note icon=false}
+
+**Passage 2**
+
+“Participants consistently described feeling excluded from decisions that directly affected their work. One participant described this clearly: [QUOTE REMOVED]. This suggests that the way decisions were made meant staff were told about changes, but not asked about them.”
+
+:::
+
+::: {.callout-note icon=false}
+
+**Passage 3**
+
+“The data revealed themes around communication. Participant 7 said: [QUOTE REMOVED]. Participant 12 also commented on communication.”
+
+:::
+
+Which passage gives you the clearest sense of what the quote might say? Why?
+
+### Lab 9 Activity 3: So what?
+
+::: {.callout-note icon=false}
+
+“Participant 3 said: ‘I never felt like anyone was listening.’ This shows participants felt unheard.”
+
+:::
+
+Work through these questions:
+
+1. What might this be about? What experience might be behind the words?
+2. Why might this matter? What might this tell us about the participant’s situation?
+3. What might be the broader point? If others said similar things, what might this suggest?
+4. Rewrite the commentary in two or three sentences.
