@@ -91,7 +91,7 @@ Before your focus group, your group needs to decide who will do each of the task
 
 **Prep work and getting materials together**
 
-- Set up a shared copy of the [focus group checklist](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/IQABtVzcu0LnSrss5Cm0NWhCAXnVHVYLI3kPyMx4vQhLCTM?e=xcVdJN) to keep a record of which tasks you have completed. It lists the same tasks, plus what to do during and after the focus group.
+- Set up a shared copy of the [focus group checklist](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/IQABtVzcu0LnSrss5Cm0NWhCAXnVHVYLI3kPyMx4vQhLCTM?e=xcVdJN) to keep a record of which tasks you have completed. It covers all the tasks in this list, plus a few extra checks and what to do during the focus group.
 - Read over the [Data collection and processing](03_data_collection_processing.qmd) chapter in this book.
 - Choose questions from the [Question bank](03_data_collection_processing.qmd#question-bank), adapting them as required. If you decide to make any new questions, these must be discussed in office hours with your tutor before you collect data. 
 - Pilot your questions (i.e. ask someone to look over them for clarity and to ensure they make sense) 

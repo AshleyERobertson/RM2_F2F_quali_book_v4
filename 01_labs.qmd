@@ -339,13 +339,13 @@ Read the two statements below. Which is stronger?
 
 ::: {.callout-caution icon=false title="Statement A"}
 
-> I come from a different academic background, which may have influenced how I see things and made me biased. I will try to stay open-minded and objective throughout the research.
+I come from a different academic background, which may have influenced how I see things and made me biased. I will try to stay open-minded and objective throughout the research.
 
 :::
 
 ::: {.callout-caution icon=false title="Statement B"}
 
-> My economics degree trained me to treat the most common view as the most important. In my analysis, I will look closely at points that only one or two participants raise.
+My economics degree trained me to treat the most common view as the most important. In my analysis, I will look closely at points that only one or two participants raise.
 
 :::
 
