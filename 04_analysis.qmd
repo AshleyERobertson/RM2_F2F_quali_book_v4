@@ -42,9 +42,16 @@ Insert labels beside quotes - what is interesting about the quote? What does it 
 
 ### How to actually do the coding (logistically)?
 
-While there are many different ways to approach this, **for your RM2 report you must code using Microsoft Word by adding comments**. This is so that we can see your process of coding with time stamps on the comments (we ask you to submit your full coding as a part of your [qualitative report submission document](07_qualitative_report.qmd#submission-2-step-by-step-evidence-of-the-analysis-process). Do not use any other coding software or approach.
+There are many different ways to approach this. For your RM2 report, you can code in whichever way suits you: in Microsoft Word by adding comments, in Excel or by hand on a printed copy of your transcript. You will submit evidence of your coding as part of [Submission 2](07_qualitative_report.qmd#submission-2-step-by-step-evidence-of-the-analysis-process) of your qualitative report. This is either the file your coding is in or, if you coded by hand, photographs or screenshots of up to three pages. Please don’t use NVivo or other coding software for this report.
 
-Code using Word, by adding comments
+Below are two examples: a hand-coded transcript and a transcript coded using comments in Word.
+
+Option 1: Hand-coding
+```{r img-handcoded, echo=FALSE, fig.cap="Example of a hand-coded transcript"}
+knitr::include_graphics("images/handcoded.jpg")
+```
+
+Option 2: Code using Word, by adding comments
 ```{r img-commentcoded, echo=FALSE, fig.cap="Example of a transcript coded using comments on Microsoft Word"}
 knitr::include_graphics("images/commentcoded.png")
 ```

@@ -40,11 +40,11 @@ No, although you can if you want to. We do ask you to consider this in your indi
 
 **2. Is there a suggested structure for the group proposal?**
 
-Yes. As well as your research question, the proposal has three sections:
+Yes. As well as your research question, the proposal has three sections, numbered as in the template:
 
-  - Background to the topic
-  - Rationale for your study
-  - Ethical considerations
+  - Section 1: Background to the topic
+  - Section 2: Rationale for your study (2A qualitative methods, 2B focus groups, 2C your sample)
+  - Section 3: Ethical considerations
 
 You can find more information in the [Group proposal](06_group_proposal.qmd) chapter. We use the ILOs to mark the assessment (see the Assessment Information on Moodle), so use these as guidance.
 
@@ -54,7 +54,7 @@ No, these details belong in the Method section of your report. In the rationale,
 
 **4. Is there a rough word count for each section of the rationale?**
 
-Yes, there is a suggested word count for each section on the [Group Proposal template](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/ET1LYxgoh45MmKwGd8RDvd4BSwnVG6OS83xf3NM6YkEn3g?e=o4B5Gt).
+The rationale has a suggested word count of 500 words in total, which you can find in the [Group proposal](06_group_proposal.qmd) chapter and on the [Group Proposal template](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/ET1LYxgoh45MmKwGd8RDvd4BSwnVG6OS83xf3NM6YkEn3g?e=o4B5Gt). We don’t set separate word counts for 2A, 2B and 2C, but splitting the 500 words roughly equally between them is a sensible starting point.
 
 **5. Is the group proposal similar to the Introduction of the final report, as it covers the literature search, the rationale and the research question?**
 
@@ -179,4 +179,4 @@ No. The word count is tight, but it is good practice in writing concisely, which
 
 **10. Can I use NVivo to code my data?**
 
-Not for this report. You must code your data in Microsoft Word, using comments. Please follow the guidance in the [coding section](04_analysis.qmd#coding-phases-1-2).
+Not for this report. You can code in Microsoft Word (using comments), in Excel or by hand. In Submission 2, you add the file your coding is in or, if you coded by hand, photographs or screenshots of up to three pages. Please follow the guidance in the [coding section](04_analysis.qmd#coding-phases-1-2).
