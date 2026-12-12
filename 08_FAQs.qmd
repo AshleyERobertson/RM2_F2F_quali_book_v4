@@ -22,7 +22,7 @@ No. We use some of the same terms (e.g. coding), but coding in qualitative analy
 
 **4. Are we allowed to use mixed methods for our study, or does it have to be “pure” qualitative?**
 
-The study must be qualitative only, and must follow the guidelines we give you in the course. You will usually collect demographics, but these should not be analysed statistically.
+The study must be qualitative only, and must follow the guidelines we give you in the course. You must collect demographics, but these should not be analysed statistically.
 
 **5. How much freedom do we have after submitting our proposal when it comes to data analysis?**
 
@@ -90,11 +90,11 @@ No. Please keep the focus group as your only data collection point. The one exce
 
 **3. Should we collect demographics?**
 
-Yes, you should collect demographic information. We advise using Microsoft Forms, as it keeps the information secure and makes it easy to send the link to your participants before you meet. You decide which demographics to collect. They should help the reader understand the characteristics of your sample that are relevant to your topic. For example, whether participants have children might matter for a study about postgraduate students’ responsibilities, but much less for one about belonging. You won’t use descriptive statistics, so you would normally report this information in your Method section only.
+Yes, you must collect demographic information, using Microsoft Forms. Forms keeps the information secure and makes it easy to send the link to your participants before you meet. You decide which demographics to collect. They should help the reader understand the characteristics of your sample that are relevant to your topic. For example, whether participants have children might matter for a study about postgraduate students’ responsibilities, but much less for one about belonging. You won’t use descriptive statistics, so you would normally report this information in your Method section only.
 
 **4. How can we stress the importance of confidentiality?**
 
-The consent form includes the statement “I understand that I have a responsibility to ensure that I keep any details that arise during the discussion confidential”. Those running the focus group have the same responsibility. It is a good idea to agree some ‘ground rules’ at the start, for both the group running the focus group and the participants. Transcripts must also be anonymised, which we cover in the labs.
+The consent form includes the statement “I understand that I have a responsibility to ensure that I keep any details that arise during the discussion confidential”. Those running the focus group have the same responsibility. It is a good idea to agree some ‘ground rules’ at the start, for both the group running the focus group and the participants. Transcripts must also be de-identified, which we cover in Lab 6.
 
 **5. How will the focus group work? Do we host a meeting with the other group as a full team, with one person asking questions while the rest of us take notes?**
 
