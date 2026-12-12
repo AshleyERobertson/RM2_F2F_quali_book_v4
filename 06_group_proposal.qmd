@@ -8,7 +8,7 @@ You can find specific details about how the proposal is assessed, including the 
 
 ## Components of the assessment
 
-### Research question (not included in the word count)
+### Research question (not included in the word count) {.unnumbered}
 
 - **Linked to your rationale:** It must be clear to the reader why you chose this research question, based on what you present in the rationale.
 - **Communication:** Keep your research question simple and specific. If your question is very broad, it can help to break it down into smaller sub-questions.
@@ -16,26 +16,26 @@ You can find specific details about how the proposal is assessed, including the 
 - **Practical constraints:** Can the question realistically be explored with a focus group and thematic analysis? One focus group may not cover every aspect of your question, so decide which aspects to prioritise.
 - **Flexibility:** Research questions are more flexible than hypotheses. You can refine the focus of your question during or after data collection.
 
-### Section 1: Background to the topic (suggested word count: 250)
+### Section 1: Background to the topic (suggested word count: 250) {.unnumbered}
 
 The aim of this section is to give the reader an overview of the topic. You will know much more about the topic than the reader, so write for someone who knows about psychology but does not have in-depth knowledge of your topic.
 
 Around 250 words is enough to give the reader some context, but not to go into much depth. What does the reader need to know about the topic so that your rationale can convince them the study is important? Are there any important theoretical considerations to include?
 
-### Section 2: Rationale for the study (suggested word count: 500)
+### Section 2: Rationale for the study (suggested word count: 500) {.unnumbered}
 
 The aim of this section is to justify your research question, your methodology and your topic. Why is your study worth doing? Show how your study builds on existing literature, and back up your arguments with relevant evidence. There is a short introduction to this in [Rationale for using qualitative methodologies](02_preparation.qmd#rationale-for-using-qualitative-methodologies) in the Preparation chapter.
 
 There is no separate word count for 2A, 2B and 2C, so splitting the 500 words roughly equally between them is a sensible starting point.
 
-#### 2A: Why use qualitative methods for this topic?
+#### 2A: Why use qualitative methods for this topic? {.unnumbered}
 
 - Explain why qualitative methods suit your research question.
 - You may want to critique existing studies that have taken a quantitative approach to your topic. What aspects of the topic are they missing?
 - How does qualitative research help us understand your topic better?
 - Which features of qualitative research help you answer your research question?
 
-#### 2B: Why use focus groups?
+#### 2B: Why use focus groups? {.unnumbered}
 
 - Why is a focus group a good method for your research question?
 - Which features of focus groups help you answer your research question?
@@ -43,7 +43,7 @@ There is no separate word count for 2A, 2B and 2C, so splitting the 500 words ro
 
 Practical details, such as whether you run your focus group on Teams or in person and how many questions you plan to ask, belong in the Method section of your report.
 
-#### 2C: Why this specific sample?
+#### 2C: Why this specific sample? {.unnumbered}
 
 Think about the characteristics of your participants that are relevant to your research question, such as being postgraduate students, conversion students or international students.
 
@@ -52,7 +52,7 @@ Think about the characteristics of your participants that are relevant to your r
 - How would studying your sample help us understand the topic better?
 - You may want to critique previous studies that used different samples. What are they missing, and how does your sample address this?
 
-### Section 3: Ethical considerations (suggested word count: 250)
+### Section 3: Ethical considerations (suggested word count: 250) {.unnumbered}
 
 When you conduct research with human participants, you need to think carefully about the ethical implications of your work. In this section, identify **one** potential ethical issue relating to your study and explain how your group will address it.
 
