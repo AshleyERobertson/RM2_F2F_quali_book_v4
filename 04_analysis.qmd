@@ -13,13 +13,15 @@ This chapter has activities to support you with Thematic Analysis. This chapter,
   5. Refining, defining and naming themes (p.108)
   6. Writing up (p.118)
 
-## Before you start
+::: {.callout-important}
 
-### Themes do not emerge
+## Themes do not emerge
 
 It is common to read that themes ‘emerged’ from the data. This suggests that themes are lying in wait for you to discover them, and that any analyst would find the same ones. This is not the case: you actively develop your themes, and your experiences and interpretations will affect the themes you end up with.
 
-### Be clear about the type of knowledge you are aiming for
+:::
+
+## Be clear about the type of knowledge you are aiming for
 
 In the Introduction to Qualitative Research lecture, we covered three types of knowledge that qualitative research can aim to produce:
 
@@ -33,6 +35,8 @@ Thematic analysis can be used to produce any of these, but you need to know whic
 
 Here, we’ll focus on Phases 1 and 2 of the process. Familiarisation starts on p.42 and Coding starts on p.59 of the Braun & Clarke (2021) book. We also covered how to do Phases 1 and 2 of the analysis in the Thematic Analysis lecture.
 
+Your analysis for the report is individual. If you want, you can do Phases 1 and 2 (up to and including coding) in pairs, but do Phases 3–6 on your own. You can talk about your findings with others, but keep the analysis your own.
+
 ### Phase 1: Familiarisation (p.42)
 
   * Transcribing (or correcting and de-identifying your transcript) helps you to become more familiar with your data
@@ -42,6 +46,12 @@ Here, we’ll focus on Phases 1 and 2 of the process. Familiarisation starts on 
 **Practical steps:**
 
 Read through your transcript and take notes and/or make comments in the margins. Generate a list of ideas: what is interesting about the discussion? Are there any contradictions that you spot? What patterns do you observe?
+
+Also note your own responses to the data (for example, how do you feel when you read it?), and try to unpick the assumptions behind them:
+
+  * What was familiar?
+  * What was unfamiliar or surprising?
+  * Why are you reacting to the data in that way?
 
 ### Phase 2: Generating initial codes (p.59)
 
@@ -81,12 +91,12 @@ There are many different ways to approach this. For your RM2 report, you can cod
 
 Below are two examples: a hand-coded transcript and a transcript coded using comments in Word.
 
-Option 1: Hand-coding
+Example 1: Hand-coding
 ```{r img-handcoded, echo=FALSE, fig.cap="Example of a hand-coded transcript"}
 knitr::include_graphics("images/handcoded.jpg")
 ```
 
-Option 2: Code using Word, by adding comments
+Example 2: Coding in Word, by adding comments
 ```{r img-commentcoded, echo=FALSE, fig.cap="Example of a transcript coded using comments on Microsoft Word"}
 knitr::include_graphics("images/commentcoded.png")
 ```
@@ -148,7 +158,7 @@ Look across the entire dataset and consider your theme(s) – do they accurately
 
 **Practical steps:**
 
-  * This involves being able to explain each theme: ‘What story does this theme tell?’ and ‘how does this theme fit into the overall story about the data?’.
+  * Think about the story each theme tells, and consider how it fits into the overall story about the data.
   * Identify the ‘essence’ of each theme and construct a concise, punchy and informative name. For the qualitative report, that means either two themes (no sub-themes) or one theme with 2–3 sub-themes. You will likely have more for a dissertation.
 
 ::: {.callout-note icon=false title="Check your themes"}
@@ -163,7 +173,7 @@ Use these questions to review your candidate themes:
   * Does each theme help to answer the research question?
   * Are any of your themes really just your focus group questions?
 
-If any of these questions shows a problem, go back to Phase 4. See also [Some common problems with thematic analysis](#some-common-problems-with-thematic-analysis).
+If any of these questions shows a problem, go back to Phase 4. See also the [Checklist for a good TA](#checklist-for-a-good-ta) below.
 
 :::
   
@@ -186,7 +196,7 @@ When doing your thematic analysis, it is important to develop a narrative and go
 
 Thematic Analysis requires an active approach from an analyst. It is your role to make sense of the data and to present this in a coherent, understandable and accessible way to the reader. You will take these ‘patterns of meaning’ and make sense of/interpret them, and convey these to the reader.
 
-Remember that [themes do not emerge](#themes-do-not-emerge): the narrative is something you build, and it reflects your interpretation of the data.
+Remember that themes do not emerge (see the start of this chapter): the narrative is something you build, and it reflects your interpretation of the data.
 
 When you present your data in the analysis section, you will have a) your list of themes and b) your quotes. It is your job to combine these with analytical commentary, in order to tell the story of your data. It’s not enough to present the themes and then back these up with quotes. Your job is to add in a narrative that brings the themes and the evidence (i.e. quotes) together.
 
@@ -258,79 +268,3 @@ This checklist is taken from Braun & Clarke (2006).
 13. There is a good fit between what you claim you do, and what you show you have done – i.e. described method and reported analysis are consistent
 14. The language and concepts used in the report are consistent with the epistemological position of the analysis
 15. The researcher is positioned as active in the research process; themes do not just ‘emerge’
-
-## OPTIONAL: Research skills session – Preparing for data analysis
-
-Ashley has recorded **optional** research skills sessions on different aspects of qualitative research. These sessions go a little deeper into some of the topics and may be particularly useful if you are planning on doing a qualitative dissertation next year. 
-
-[Watch the video here](https://echo360.org.uk/media/d4df06eb-4cf1-4ae0-bf8b-cf280d9da7e0/public){target="_blank"}
-
-### Thinking about reflexivity
-
-We ask you to think about your own position in the research as part of your RM2 report (there is a reflexivity diary and a reflexivity section in the Method!).
-
-This can be quite tricky to do, but is very important for qualitative research. Some suggestions to get you started:
-
-  * Think about the topic you are doing for your research and your position in it. Where would you place yourself in relation to it? What are your own views on the topic? Do you feel quite strongly about it or not?
-  * Write as you reflect. Writing – be it using pen or pencil on paper, typing on a keyboard, dictating to some voice capture device, or some other mode – is an important tool for developing reflexive depth. It is good to do this at various stages of the research process.
-  * Start with your own experiences, understandings and views, but then also try to interrogate those (i.e. why do you have these particular understandings, views etc.?)
-
-Some questions that you might ask yourself:
-
-  * What do I expect to come up in the data? How does this relate to what we found?
-  * What broader experiences have I had that might influence how I’m thinking about this?
-  * What are my values (i.e. what is important to me)? What about my beliefs? How might these have influenced my thinking?
-  * How might all of these be connected to my identities and the communities I am a part of?
-  
-### Becoming familiar with the data
-
-It’s important to become familiar with the data in the process of doing the analysis. Read through your data and make the following notes:
-
-  * Things of potential interest
-  * Ideas that you might want to explore further when you are coding
-  * Your responses to the data (e.g. how do you feel when you read it?)
-
-Try to unpick any assumptions you have that underpin your initial reactions and observations:
-
-  * What was familiar?
-  * What was unfamiliar/surprising?
-  * Why are you reacting to the data in that way?
-  
-
-### Some common problems with thematic analysis
-
-  * Thematic analysis that fails to address the research question.
-  * Unconvincing or under-developed analysis: 1) Too many or too few themes 2) Too much overlap between themes or themes are unrelated 3) Themes are vague or not internally consistent or coherent
-  * Little or no analytic work has been carried out (for example, using data collection questions as ‘themes’).
-  * Mismatch between data and analytic claims (e.g. going beyond what your participants say)
-  * Too few or too many data extracts (and little or no analytic commentary).
-  * Paraphrasing rather than analysing and interpreting data
-  * Arguing with the data – pointing out the ‘errors’ in a participant’s account.
-
-### Strategies for ensuring quality in your analysis
-
-**Reflexive journalling**
-
-  * Reflect on your experiences throughout the whole research process (not just at the end!)
-  * Think about your emotional responses to the data
-  * Try to reflect on your assumptions that you already have about the topic
-  
-**Talk about your data with others**
-
-  * Discuss your analysis with other people. It helps to clarify your analytic insights
-  * Do your analysis individually. If you want, you can do Phases 1 and 2 (up to and including coding) in pairs, but do Phases 3–6 on your own
-  * Talk about your findings with others, but keep the analysis your own
-  * Come along to office hours
-  * Present your analysis (even if it’s preliminary). This can help you clarify where you are going with it
-
-**Give yourself time**
-
-  * Try not to leave the analysis until the last minute
-  * Give yourself time to step away and breathe
-  * Perhaps work on other sections of your report at the same time, so that you have a mental break from analysis
-  
-**Make sure themes are themes (and be careful when naming them)**
-
-*Connelly and Peltzer (2016, p.55): “When a researcher designated a 1-word theme, such as ‘collaboration’, what does that mean in relationship to the experiences of the informants as interpreted by the researcher? Using only 1 word as a theme, there is no way of knowing, for example if the experiences of collaboration were positive or negative, or whether collaboration is important to the nurses. One-word themes do not convey what the researcher found out about collaboration”*
-
-
