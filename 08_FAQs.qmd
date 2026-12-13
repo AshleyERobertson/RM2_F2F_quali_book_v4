@@ -36,7 +36,7 @@ We have developed a [suggested timeline](https://gla-my.sharepoint.com/:w:/g/per
 
 **1. Do we have to consider ontology/epistemology in the group proposal?**
 
-No, although you can if you want to. We do ask you to consider this in your individual qualitative report.
+No. In your individual qualitative report, you will state the type of knowledge your analysis aims to produce (see question 6 in the [FAQs on the qualitative report](#qualitative-report)).
 
 **2. Is there a suggested structure for the group proposal?**
 
@@ -161,9 +161,9 @@ Yes, but briefly. For example, you could mention anonymity and confidentiality a
 
 **6. Should we say whether we are using a constructionist or realist/experiential framework for the analysis? Are we free to choose, and where do we state it? Is focusing on semantic themes more doable, given the word count?**
 
-Yes, state the theoretical perspective of your analysis in your Method section, in a sentence or two, and say why you chose it.
+Yes. In your Method section, state in a sentence or two which type of knowledge your analysis aims to produce (realist, phenomenological or social constructionist), and say why you chose it. See [Be clear about the type of knowledge you are aiming for](04_analysis.qmd#be-clear-about-the-type-of-knowledge-you-are-aiming-for) in Chapter 4.
 
-Given the word limit, focusing at a semantic level may well be more manageable. The key thing is to go beyond description and develop a narrative.
+Given the word limit, focusing at a [semantic level](04_analysis.qmd#semantic-and-latent-codes) may well be more manageable. The key thing is to go beyond description and develop a narrative.
 
 **7. Braun and Clarke (2013) say a good analysis links back to previous research on the topic. Should we cite previous research in our Analysis section, or is this better suited to the Discussion, given the word count?**
 
