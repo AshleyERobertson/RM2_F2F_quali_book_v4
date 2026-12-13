@@ -1,95 +1,266 @@
-# Academic writing {#ch9_writing}
+# Academic writing {#ch5_writing}
 
-This chapter has some activities to help with your academic writing. You do not have to complete these - it is entirely optional to do so.
+This chapter has some optional activities to help with your academic writing.
 
 ## Evaluation in introductions {#eval_intro}
 
-The activities in this section are designed to help you improve your evaluation in the introduction of your RM2 report (and your dissertation). To re-cap from RM1, the purpose of your introduction is to provide a rationale for your study and answer the **WHY** question; why is your study worth doing? You want to sell your idea to the reader, using existing literature to show how you are building on the evidence that is there.
+The activities in this section are designed to help you improve your evaluation in the introduction of your RM2 report (and your dissertation). To recap from RM1, the purpose of your introduction is to provide a rationale for your study and answer the **WHY** question; why is your study worth doing? You want to sell your idea to the reader, using existing literature to show how you are building on the evidence that is there.
 
-Although ‘identifying the gap’ is something that is often key in quantitative research, building a rationale is not exactly the same in qualitative research. This is because qualitative research tends to be very much situated in the context of the particular study (i.e. why is this particular research topic or question important in this context/with this group). Regardless of whether you include a gap or not (you still can), you should convey to your reader **why** your study matters (or why a gap you’ve identified is important to explore). 
+Although ‘identifying the gap’ is something that is often key in quantitative research, building a rationale is not exactly the same in qualitative research. This is because qualitative research tends to be very much situated in the context of the particular study (i.e. why is this particular research topic or question important in this context/with this group). Regardless of whether you include a gap or not (you still can), you should convey to your reader **why** your study matters (or why a gap you’ve identified is important to explore).
 
 **Things to do and things to avoid**
-  
+
   1. Avoid doing one study per paragraph – instead, build your arguments using multiple sources
   2. Avoid describing previous studies in a lot of detail – instead, show how your study builds on them
-  3. Avoid critiques that your study cannot answer - instead, focus on aspects that your study will address
+  3. Avoid critiques that your study cannot answer – instead, focus on aspects that your study will address
   4. Just because something has never been done before, doesn’t make it worth doing; show with evidence why we should do the study.
 
+### Activity 1: What could be improved?
 
+The paragraphs below come from an imaginary introduction to a qualitative study investigating postgraduate students’ confidence in their zombie apocalypse survival. For each paragraph, think about what could be improved, using the list above. Then open the box underneath to see one way of improving it.
 
-### Activity 1: Top tips and rationales in published papers
+::: {.callout-caution icon=false title="Paragraph 1"}
+
+A study by Lane and Karin (2011) looked at zombie apocalypse survival confidence levels in undergraduate students. The sample consisted of 25 participants (20 male and 5 female), recruited through convenience sampling. The study involved a survey comprising Likert-scale questions designed to measure participants’ self-assessed confidence in various survival skills. Additionally, participants were asked about their exposure to zombie-related media. The data were subjected to t-tests and regression analyses, and the authors found that the biggest predictor of zombie apocalypse confidence was exposure to zombie-themed video games.
+
+:::
+
+:::: {.callout-note icon=false collapse="true" title="Show me a stronger version of Paragraph 1"}
+
+This paragraph uses just one source, and describes the study in a lot of detail. Instead, it would be better to synthesise evidence from multiple studies and focus on what the findings mean, rather than being descriptive about the studies. Something like:
+
+::: {style="margin-left: 2em;"}
+
+A study by Lane and Karin (2011) found that the biggest predictor of zombie apocalypse survival confidence levels in undergraduate students was exposure to zombie-themed video games. Miller and Williams (2023) had similar findings, but exposure to zombie films was also a significant predictor of confidence. This suggests that simulation through media may increase self-efficacy towards an unknown threat, which has also been found with alien attack research (Ripley, 2017).
+
+:::
+
+::::
+
+::: {.callout-caution icon=false title="Paragraph 2"}
+
+It should be noted that the majority of studies on zombie apocalypse survival confidence have looked at samples that consist of mostly men (Lane & Karin, 2011 but see also Grimes & Dixon, 2019), and that previous samples have been small.
+
+:::
+
+:::: {.callout-note icon=false collapse="true" title="Show me a stronger version of Paragraph 2"}
+
+This paragraph makes criticisms that the study cannot address. Sample size is not something that we can address with qualitative designs, and the point about samples being mostly men only helps your rationale if your study does something about it.
+
+Instead, to create a stronger rationale, it would be better to focus your critical evaluation on aspects which your study actually builds on:
+
+::: {style="margin-left: 2em;"}
+
+While evidence on the behavioural predictors of zombie apocalypse confidence is robust, the majority of research (see Anderson, 2004) has focused on the exposure time to media and survival skills training. Hence, we lack understanding of how participants perceive their confidence beyond simulation experiences.
+
+:::
+
+::::
+
+::: {.callout-caution icon=false title="Paragraph 3"}
+
+To date, there has been only one qualitative study on the topic – Seok (2013) collected data through semi-structured interviews, which were analysed using thematic analysis and two themes, “Survival mode” and “Confidence through skills” were identified. This study looked at undergraduate students; there is no previous literature on postgraduate students’ perceptions of their apocalyptic confidence. Therefore, this qualitative study investigates the perceived confidence of postgraduate students in their abilities to survive a zombie apocalypse.
+
+:::
+
+:::: {.callout-note icon=false collapse="true" title="Show me a stronger version of Paragraph 3"}
+
+Just because something has never been looked at doesn’t automatically mean it should be. Show with evidence why and how you would expect your new sample, method or another part of the study to differ from previous research, and why it’s worth exploring:
+
+::: {style="margin-left: 2em;"}
+
+Previous research has looked at undergraduate students; however, it has been suggested that postgraduate students would be the group most at risk during a zombie apocalypse (Williams, 2021), and also that apocalyptic self-efficacy decreases with age (Anderson, 2004). This suggests that postgraduate students may be the most mentally and physically vulnerable group during a zombie apocalypse, and hence it is important to understand their perceptions of apocalypse confidence, and the lack thereof.
+
+:::
+
+::::
+
+Quite often what we see is students engaging with a lot of literature in the introduction (which is good!), but not really building a rationale or explaining with evidence why the study is worth doing. We want you to move beyond describing the research to critically evaluating it, to show how your study expands on existing knowledge.
+
+### Activity 2: Top tips and rationales in published papers
 
 **Tip 1: Show how your study builds on existing literature**
+
 When you are building your rationale, try to use multiple studies to show your reader what the current context of the literature is, and how your study is expanding that knowledge. What new is your study bringing? How is it expanding on existing studies?
 
 If you look at these paragraphs from [Robertson et al. (2018)](https://www.sciencedirect.com/science/article/pii/S1750946717301277){target="_blank"}, they are building the rationale for their study by showing how it expands on existing literature:
 
-::: {.callout-note icon=false}
+::: {.callout-caution icon=false title="Building a rationale"}
 
-## Building a rationale
+“Kerns and Kendall (2012) published an updated review of the prevalence of anxiety in individuals with ASD, and all studies fell within White et al. (2009)’s original range for anxiety symptoms (11–84%). It should be noted that, of the 24 studies included in the review, only two reported data for individuals older than 19 years of age (Bakken et al., 2010, Hofvander et al., 2009), which illustrates the need to also focus on adults with ASD in future research (Howlin, 2000).”
 
-“Kerns and Kendall (2012) published an updated review of the prevalence of anxiety in individuals with ASD, and all studies fell within White et al. (2009)’s original range for anxiety symptoms (11–84%). It should be noted that, of the 24 studies included in the review, only two reported data for  individuals older than 19 years of age (Bakken et al., 2010, Hofvander et al., 2009), which illustrates the need to also focus on adults with ASD in future research (Howlin, 2000).”
+“Secondly, as far as we are aware, there have been no qualitative studies investigating anxiety in autism using semi-structured interviews. Although focus groups and interviews are both good data collection methods for qualitative data, there is evidence that individual interviews tend to elicit a broader range of discussion points (Guest, Namey, Taylor, Eley, & McKenna, 2017). Again, this further extends the previous investigation conducted by Trembath et al. (2012).”
 
-“Secondly, as far as we are aware, there have been no qualitative studies investigating anxiety in autism using semi-structured interviews.  Although focus groups and interviews are both good data collection methods for qualitative data, there is evidence that individual  interviews tend to elicit a broader range of discussion points (Guest, Namey, Taylor, Eley, & McKenna, 2017). Again, this further extends the previous investigation conducted by Trembath et al. (2012).”
 :::
 
 **Tip 2: Focus your criticism**
 
-When you are critically evaluating studies in your introduction, make  your criticism focused on things that your study is addressing. This  helps you build the rationale. For example, for the RM2 report, don’t  focus on the sample size and generalisability of existing studies in your introduction, because these are not things that your study will actually be able to address. Instead, focus on gaps/problems your study can address.
+When you are critically evaluating studies in your introduction, make your criticism focused on things that your study is addressing. This helps you build the rationale. For example, for the RM2 report, don’t focus on the sample size and generalisability of existing studies in your introduction, because these are not things that your study will actually be able to address. Instead, focus on gaps or problems your study can address.
 
-If you look at this paragraph from [Toivo & Scheepers (2019)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210450){target="_blank"}, they are identifying a gap/problem in existing literature and showing how the new study is addressing this:
+If you look at this paragraph from [Toivo & Scheepers (2019)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210450){target="_blank"}, they are identifying a gap or problem in existing literature and showing how the new study is addressing this:
 
-::: {.callout-note icon=false}
+::: {.callout-caution icon=false title="Focusing criticism"}
 
-## Focusing criticism
-
-“A potential issue in the above SCR studies (as well as in some of the  cognitive studies discussed earlier) is that the stimuli were not very  tightly controlled in terms of lexical variables (length, frequency,  abstractness, etc.), or in terms of syntactic/pragmatic complexity when multi-word phrases were used. This, again, introduces a number of  potential confounds (both within and across languages), making it  difficult to separate effects of emotional resonance from those related  to cognitive effort in word processing. In the present study, we aimed  at eliminating such potential confounds by matching our stimuli on a  number of lexical variables–as was done in the ERP studies discussed above [22, 23]–and by avoiding the use of translation equivalents.”
+“A potential issue in the above SCR studies (as well as in some of the cognitive studies discussed earlier) is that the stimuli were not very tightly controlled in terms of lexical variables (length, frequency, abstractness, etc.), or in terms of syntactic/pragmatic complexity when multi-word phrases were used. This, again, introduces a number of potential confounds (both within and across languages), making it difficult to separate effects of emotional resonance from those related to cognitive effort in word processing. In the present study, we aimed at eliminating such potential confounds by matching our stimuli on a number of lexical variables–as was done in the ERP studies discussed above [22, 23]–and by avoiding the use of translation equivalents.”
 
 :::
 
-**Tip 3: Draw arguments from related topics.**
+**Tip 3: Draw arguments from related topics**
 
-Sometimes if your topic has not been studied much, it might be difficult to create an evidence-based rationale for your research question. In this case, you can draw logical parallels from related topics/domains. Remember to explain to the reader why you would expect the findings to generalise across the related topics.
+Sometimes if your topic has not been studied much, it might be difficult to create an evidence-based rationale for your research question. In this case, you can draw logical parallels from related topics or domains. Remember to explain to the reader why you would expect the findings to generalise across the related topics.
 
-If you look at this paragraph from [Mahrholz et al. (2018)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0204991){target="_blank"}, it acknowledges that evidence on what they are looking at is scarce in voice perception, but the same effect has been found in face perception: 
+If you look at this paragraph from [Mahrholz et al. (2018)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0204991){target="_blank"}, it acknowledges that evidence on what they are looking at is scarce in voice perception, but the same effect has been found in face perception:
 
-::: {.callout-note icon=false}
+::: {.callout-caution icon=false title="Drawing arguments from other topics"}
 
-## Drawing arguments from other topics
+“Similarly, looking at reliability of personality traits across presentation durations, Willis and Todorov [40] found that ratings of trustworthiness, competence, likeability, aggressiveness, and attractiveness for faces, showed moderate to strong positive correlations after 100 ms, 500 ms, and 1000 ms, when compared to ratings made without time constraints. Only participants’ confidence in their own judgements increased as a function of duration. Likewise, again using photographs of faces, Bar et al. [33] reported medium positive correlations between ratings at 39 ms and 1700 ms. The authors indicated that the lower threshold was sufficient for reliable assessments of threat but not intelligence, supporting the theory that rapid first impressions serve as a mean of self-preservation and help determine appropriate approach-avoidance behaviour [1, 33, 38]. The idea being that it should not require much information to decide whether a stranger is friend or foe. Finally, Todorov and colleagues [39] obtained a similar finding, again for faces, showing 33 ms of exposure to be sufficient to distinguish between trustworthy- and untrustworthy-looking stimuli. Whilst correlations with control ratings improved between 33 ms and 100 ms, increased exposure duration did not significantly increase the correlations.
 
-“Similarly, looking at reliability of personality traits across presentation durations, Willis and Todorov [40]  found that ratings of trustworthiness, competence, likeability,  aggressiveness, and attractiveness for faces, showed moderate to strong  positive correlations after 100 ms, 500 ms, and 1000 ms, when compared  to ratings made without time constraints. Only participants’ confidence  in their own judgements increased as a function of duration. Likewise,  again using photographs of faces, Bar et al. [33]  reported medium positive correlations between ratings at 39 ms and 1700  ms. The authors indicated that the lower threshold was sufficient for  reliable assessments of threat but not intelligence, supporting the  theory that rapid first impressions serve as a mean of self-preservation  and help determine appropriate approach-avoidance behaviour [1, 33, 38].  The idea being that it should not require much information to decide  whether a stranger is friend or foe. Finally, Todorov and colleagues [39]  obtained a similar finding, again for faces, showing 33 ms of exposure  to be sufficient to distinguish between trustworthy- and  untrustworthy-looking stimuli. Whilst correlations with control ratings  improved between 33 ms and 100 ms, increased exposure duration did not  significantly increase the correlations.
+In voice research, though there are limited studies that consider the reliability of personality judgements across varying lengths of stimulus types, similar findings have been shown as in face research.”
 
-In voice research, though there are limited studies that consider the  reliability of personality judgements across varying lengths of stimulus  types, similar findings have been shown as in face research.”
 :::
 
-
-### Activity 2: Active reading
+### Activity 3: Active reading
 
 When you are reading journal articles, make sure to take notes and think of how each article can be used to build your rationale in the introduction. [Here is a resource you can use to help structure your notes](https://gla-my.sharepoint.com/:w:/g/personal/wilhelmiina_toivo_glasgow_ac_uk/EXPNU5j4pQhKvRMYVx8dBvcBs85f4Z8q1V21wSokGOIbCA?e=eg7zd0){target="_blank"} about the studies you are going to use for your introduction.
 
 ## Evaluation in your analysis section {#eval_analysis}
 
-### Activity 1
+### Activity 1: Published papers
 
-[Complete this activity](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/EUiKwKgdqr1CsLeOxy5O42kBGNLxmbdeTqANFRu0caPcBA?e=BpEpBb){target="_blank"} to improve your evaluation for your thematic analysis, (as well as the discussion section). We ask you to compare two published papers against some of the qualitative report ILOs.
+[Complete this activity](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/EUiKwKgdqr1CsLeOxy5O42kBGNLxmbdeTqANFRu0caPcBA?e=BpEpBb){target="_blank"} to improve your evaluation for your thematic analysis (as well as the discussion section). We ask you to compare two published papers against some of the qualitative report ILOs.
 
+### Activity 2: Going deeper in your analysis
+
+One of the characteristics of a strong analysis section is that the writer demonstrates an ability to go beyond paraphrasing or summarising. This activity is designed to help you understand what might be involved in doing so.
+
+Read the following two extracts from the Analysis section of an imaginary study on adults’ experiences of taking up running. Both extracts use the same quotes from the same participants. Think about these questions (or discuss them, if you are working with others):
+
+1. Which of the two extracts is better? Why?
+2. What has the author done that makes the analysis better?
+
+:::: {.callout-caution icon=false title="Extract 1"}
+
+**Theme 1: “I’m not really a proper runner”: who counts as a runner**
+
+Participants did not always see themselves as runners, even when they ran regularly. Amara, who had been running for about six months, said:
+
+::: {style="margin-left: 2em;"}
+
+“I do the walk-run thing, so I’m not really a proper runner. People hear I run and ask if I’m doing a marathon, and I’m like, no, I just do a 5k on a Saturday. I’m not fast enough to call myself a runner.” (Amara)
+
+:::
+
+Amara runs every week, but she does not feel that she counts as a runner. She seems to be comparing herself with a “proper” runner, someone who runs marathons and is fast. Other people asking her about marathons may make this comparison stronger. The word “just” in “I just do a 5k” suggests that she sees her own running as not very important.
+
+Callum described feeling the same way when he started:
+
+::: {style="margin-left: 2em;"}
+
+“For ages I’d tell people I just go for a jog, like I didn’t want anyone thinking I was claiming to be a runner. Now I’ve got a 10k booked for March, and this winter’s been awful, it’s dark and slippy, but I still get out. I don’t really care about my time any more. Everyone’s got their own journey.” (Callum)
+
+:::
+
+Callum used to say he would “just go for a jog” so that people would not think he was “claiming” to be a runner. This suggests that calling yourself a runner can feel like something you have to earn. Now he talks about his own goal and says he does not care about his time, which could mean that he has stopped comparing himself with other runners. For both participants, feeling like a runner seemed to be about meeting a standard, such as speed or distance. Callum’s account suggests that this feeling can change over time.
+
+::::
+
+:::: {.callout-caution icon=false title="Extract 2"}
+
+**Theme 1: Experiences of running**
+
+Participants talked about their experiences of running. Amara said that she does walk-run:
+
+::: {style="margin-left: 2em;"}
+
+“I do the walk-run thing, so I’m not really a proper runner. People hear I run and ask if I’m doing a marathon, and I’m like, no, I just do a 5k on a Saturday. I’m not fast enough to call myself a runner.” (Amara)
+
+:::
+
+Amara does walk-run and a 5k on a Saturday. People ask her if she is doing a marathon, but she is not. She said that she is not fast enough to call herself a runner. Callum also talked about running:
+
+::: {style="margin-left: 2em;"}
+
+“For ages I’d tell people I just go for a jog, like I didn’t want anyone thinking I was claiming to be a runner. Now I’ve got a 10k booked for March, and this winter’s been awful, it’s dark and slippy, but I still get out. I don’t really care about my time any more. Everyone’s got their own journey.” (Callum)
+
+:::
+
+Callum used to tell people that he just went for a jog. He has a 10k booked for March, and he still goes out even though the winter has been dark and slippy. He does not care about his time any more, and he said that everyone has their own journey. This shows that participants had different experiences of running.
+
+::::
+
+::: {.callout-note icon=false collapse="true" title="Show me the answer"}
+
+This is one possible answer. You may have noticed other things too.
+
+**Extract 1 is the stronger analysis.** The author:
+
+  * names the theme after a pattern of shared meaning (that people who run regularly may still not feel they count as “runners”), rather than a topic
+  * interprets each quote, saying what it might mean rather than repeating what was said – for example, picking up Amara’s word “just” and Callum’s word “claiming”
+  * makes clear when something is an interpretation (“seems to”, “suggests”, “could mean”), and chooses quotes that let the reader see why
+  * links the two participants, showing that Callum describes the same feeling as Amara and how it changed for him, so the extract builds a narrative instead of listing quotes
+  * ends by saying what the theme tells us about taking up running
+
+**Extract 2 is the weaker analysis**, even though it uses exactly the same quotes. The author:
+
+  * gives the theme a topic name (“Experiences of running”), so it reads as a topic summary (everything participants said about one topic)
+  * paraphrases the quotes, which adds nothing the reader could not get from reading the quotes themselves
+  * ends with a conclusion (“participants had different experiences”) that could be written about almost any data set, so it does not tell the reader anything about this one
+
+You do not need theory or complicated language to start interpreting your data. Looking closely at participants’ own words and saying carefully what they might suggest is a good first step.
+
+:::
+
+### Activity 3: Cover the quote in your own writing
+
+In your Analysis section, your commentary should *interpret* the data, rather than just introduce or repeat it. If the commentary is strong enough, a reader should be able to understand your point even before reading the quote. You practised this with three passages in [Lab 9 Activity 2](01_labs.qmd#lab-9-activity-2-cover-the-quote). You can also try it with Activity 2 above: cover the quotes in Extract 1 and Extract 2, and see which commentary still makes sense on its own.
+
+When you have started writing your own Analysis section, choose a paragraph to test. For example:
+
+  * a paragraph where you introduced a quote but are not sure the commentary adds much
+  * a place where a marker might ask “so what?” (see Activity 4)
+  * a quote that felt self-explanatory, so you did not interpret it further
+
+Cover the quote(s) and ask yourself:
+
+  * What does the commentary tell the reader without the quote?
+  * Does the commentary make an interpretive claim, or does it mainly introduce and summarise the quote?
+  * If the commentary does not stand on its own, how could you strengthen it?
+
+### Activity 4: So what? in your own writing
+
+Moving from describing what participants said to interpreting what it might mean is one of the hardest steps in qualitative analysis. In [Lab 9 Activity 3](01_labs.qmd#lab-9-activity-3-so-what), you broke that step into smaller questions using an example commentary.
+
+When you have started writing your own Analysis section, choose a quote and commentary you are unsure about. For example:
+
+  * a part of your write-up where you think a marker might ask for more
+  * a place where you are not sure the interpretation goes far enough
+  * a quote you have introduced but not really explored
+
+Then work through these questions using your own extract:
+
+1. What might this be about? What experience might be behind the words?
+2. Why might this matter? What might this tell us about the participant’s situation?
+3. What might be the broader point? If others said similar things, what might this suggest?
+4. Rewrite the commentary in two or three sentences.
+
+Afterwards, check where your interpretation came from (the data, your knowledge of the literature, or both). If your rewrite feels like it goes too far, think about what would make it more grounded in the data.
 
 ## Evaluation in discussions {#eval_discussion}
 
-In this section, we aim to provide some guidance about how to go beyond description in your writing. We will specifically focus on the Discussion section for your RM2 qualitative report here, but
-you can apply this to other types of writing. In particular, it should be helpful for you as you proceed to your dissertation.
+In this section, we aim to provide some guidance about how to go beyond description in your writing. We will specifically focus on the Discussion section for your RM2 qualitative report here, but you can apply this to other types of writing. In particular, it should be helpful for you as you proceed to your dissertation.
 
 ### What were your findings?
-In your discussion section, start off by telling us what you found in your analysis. However, the key thing to think about here, in terms of evaluation, is to relate your findings to the wider research. It is likely to be a good idea to consider on a theme by theme basis (if you are doing themes with no sub-themes) or on a sub-theme basis (if you have one theme with 2–3 sub-themes).
+
+In your discussion section, start off by telling us what you found in your analysis. However, the key thing to think about here, in terms of evaluation, is to relate your findings to the wider research. It is likely to be a good idea to consider them on a theme-by-theme basis (if you are doing themes with no sub-themes) or on a sub-theme basis (if you have one theme with 2–3 sub-themes).
 
 **Some things to consider:**
-  
+
   * What did you find? What was your specific contribution?
-  * Thinking about your findings, what are the similarities and differences from other research findings/theory? Why might this be the case?
-  * Situate your findings within the broader context  - tell the reader about why your findings are important. This can help a reader understand the importance of the results.
-  * Do your findings challenge existing research? If so, in what way? 
+  * Thinking about your findings, what are the similarities and differences from other research findings or theory? Why might this be the case?
+  * Situate your findings within the broader context by telling the reader why your findings are important. This can help a reader understand the importance of the results.
+  * Do your findings challenge existing research? If so, in what way?
   * Can you bring in any critical thinking?
-  
+
 #### Activity 1
 
 Read the paragraphs below from [Crompton et al. (2020)](https://journals.sagepub.com/doi/full/10.1177/1362361320908976?fbclid=IwAR0tMsMbmeATwp5RpoKA-yqUr3QzyHuBSuy00uMAvlqZepaS4Pv_48VgQjA){target="_blank"} and think about what the authors are communicating, with a view to considering the points above.
@@ -101,10 +272,8 @@ In particular, identify:
   * How the authors discuss their results in relation to existing research
   * How the authors relate their findings to theory
   * How the authors link the findings to ‘broader issues’
-  
-::: {.callout-note icon=false}
 
-## Study 1: Crompton et al., 2020
+::: {.callout-caution icon=false title="Study 1: Crompton et al., 2020"}
 
 This study aimed to examine the experiences of autistic adults spending time with autistic and non-autistic family and friends using a thematic analysis framework. Social relationships are an important, though often complicated, part of autistic people’s lives. Previous research has tended to focus on autistic people’s relationships with (assumed) non-autistic friends and family. Here, we specifically contrasted relationships across and within neurotypes. The analysis revealed three themes: cross-neurotype understanding, minority status and belonging. The themes help us understand why relationships between autistic and non-autistic people might be so challenging, and how relationships between autistic people are different.
 
@@ -112,17 +281,16 @@ The results align with previous research on the challenges that autistic people 
 
 :::
 
-
 ### What are the implications of the study?
 
-In addition to theoretical implications you would discuss in a quantitative study, there is scope to discuss broader implications here. Try not to go too far in these implications (e.g. saying that the NHS/University could make changes to how they run mental health services...this would require a much more extensive body of work).
+In addition to theoretical implications you would discuss in a quantitative study, there is scope to discuss broader implications here. Try not to go too far in these implications (e.g. saying that the NHS or the University could make changes to how they run mental health services would require a much more extensive body of work).
 
 **Some things to consider:**
 
   * How could these findings be applied to real-life situations?
   * What impact might this have for society in the future (even if with the caveat that it would depend on future research)?
-  * Can you back up your assertions with reference to the literature? Arguments here are much stronger if you are able to cite papers to support.
-  
+  * Can you back up your assertions with reference to the literature? Arguments here are much stronger if you are able to cite papers to support them.
+
 #### Activity 2
 
 Read the paragraph below from [Robertson et al. (2018)](https://www.sciencedirect.com/science/article/pii/S1750946717301277){target="_blank"} and think about how the authors have communicated the implications of the research.
@@ -131,11 +299,9 @@ In particular, identify:
 
   * What the implications of the research are
   * How the authors link the findings to practical suggestions
-  * How the authors back up these suggestions to the existing literature base
-  
-::: {.callout-note icon=false}
+  * How the authors back up these suggestions with the existing literature base
 
-## Study 2: Robertson et al., 2018
+::: {.callout-caution icon=false title="Study 2: Robertson et al., 2018"}
 
 There are a number of potential clinical applications for the findings detailed in this paper. They echo the modifications that are already undertaken for anxiety interventions designed for children and adolescents with ASD (Walters, Loades, & Russell, 2016). For example, it may be important to include support for individuals undertaking an intervention for their anxiety. This has already been identified as helpful in anxiety management interventions for children with ASD (Sofronoff et al., 2005), but the evidence here suggests that this might also be the case for adults. Furthermore, as adults reported feeling that they enjoyed interacting with other autistic people, it would be important to test whether running autism-only groups in terms of anxiety interventions helps outcomes or other aspects related to the feasibility of anxiety management programs (e.g. retention of participants).
 
@@ -143,40 +309,109 @@ There are a number of potential clinical applications for the findings detailed 
 
 ### Limitations
 
-All research will have limitations  - there is never going to be a perfect study. Research is about weighing up the options and choosing the best design for the specific question we want to answer. Remember that qualitative research is not automatically limited because it is not quantitative. Therefore, be very careful not to use criteria we have for quantitative studies (e.g. generalisability, reliability, small sample sizes) and apply them to qualitative studies. Doing so would be similar to critiquing a behavioural study for not asking participants about their experience of interacting with the stimuli ;)
+All research will have limitations, as there is never going to be a perfect study. Research is about weighing up the options and choosing the best design for the specific question we want to answer. Remember that qualitative research is not automatically limited because it is not quantitative. Therefore, be very careful not to use criteria we have for quantitative studies (e.g. generalisability, reliability, small sample sizes) and apply them to qualitative studies. Doing so would be similar to critiquing a behavioural study for not asking participants about their experience of interacting with the stimuli ;)
 
 **Some things to consider:**
 
   * Do you think the quality, source, or types of data (or the analytic process) might have affected the methodological integrity in some way? If so, how?
   * Remember to link your limitations to the evidence base. This makes your argument much stronger than if you do not cite to back your points up.
-  * If you want to mention generalisability, perhaps consider the concept of transferability instead, which is much more relevant to qualitative.
-  * Try to aim for depth rather than breadth here - it’s much stronger to have two points addressed comprehensively than have 12 limitations, each covered in a single sentence (you don’t want to make your discussion section a limitations-fest!).
-  
-  
+  * If you want to mention generalisability, perhaps consider the concept of transferability instead, which is much more relevant to qualitative research.
+  * Try to aim for depth rather than breadth here. It’s much stronger to have two points addressed comprehensively than have 12 limitations, each covered in a single sentence (you don’t want to make your discussion section a limitations-fest!).
+
 #### Activity 3
 
-Read the paragraph below from [Toivo & Scheepers (2019)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210450){target="_blank"}. Although this is not a qualitative paper, the following paragraph exhibits many of the strengths noted above.
+Read the paragraph below from [Toivo & Scheepers (2019)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210450){target="_blank"}. Although this is not a qualitative paper, the following paragraph shows many of the strengths noted above.
 
 In particular, identify:
 
   * What was the limitation observed?
   * How do the authors discuss this limitation, and consider the effect it might have had?
   * How do the authors back up their arguments with evidence from the literature base?
-  
-::: {.callout-note icon=false}
 
-## Study 3: Toivo & Scheepers, 2019
+::: {.callout-caution icon=false title="Study 3: Toivo & Scheepers, 2019"}
 
 One concern might be that we did not explicitly control for L2 proficiency in our sample of bilinguals, which is likely to affect cognitive effort in processing L2. However, all of our bilingual participants (a) self-reported to be highly proficient in English, (b) were Glasgow University students using English as their language of study, and (c) had been living in an English-speaking country for minimum of three months (average: two years and four months) when the study was conducted. Together with the fact that post-trial word recognition rates were well above 90% across participant groups and conditions (Fig 2), we do not believe that variation in L2 proficiency was large enough to have a major impact on our results. That said, we agree that proficiency should ideally be controlled for in future research, e.g. by adding a suitable measure as another person-specific covariate in the analyses. Previous research had identified proficiency as a potential mediating factor of perceived emotionality in the Bilingualism and Emotions Questionnaire [50], and it had also been suggested that bilinguals with close-to-native proficiency in L2 show similar affective processing in L1 and L2 [19].
 
 :::
 
+### Activity 4: Evaluating a discussion
 
+The extracts below come from the discussion section of the imaginary zombie apocalypse study from the [introduction activity](#eval_intro). For each extract, identify at least one aspect of evaluation that could be improved, using the points in this section.
+
+::: {.callout-caution icon=false title="Extract 1"}
+
+In this study, our investigation into the realm of confidence in preparing for the zombie apocalypse has revealed nuanced insights into individuals’ perceptions of their readiness for this so-far-unrealised scenario. Theme 1 was perceived media influence of feelings of preparedness. Here, we found that participants were more likely to feel prepared for the apocalypse when they watched zombie TV shows, which is in line with Lincoln and Reedus (2014). In Theme 2, we found that confidence was improved through perceived cooperation. This does not align with the most recent evidence, namely Morgan et al. (2023). These findings contribute to our understanding of how individuals navigate the complex interplay between personal beliefs, social interactions, and cultural representations when assessing their preparedness for extreme and unlikely events.
+
+:::
+
+::: {.callout-caution icon=false title="Extract 2"}
+
+There were a number of limitations in this study. Firstly, it is important to note that we were unable to generalise as there were only four participants in the study. Secondly, we are currently unable to tell whether confidence in zombie apocalypse survival translates to real-world skills. Finally, a limitation is that the questions did not consider how postgraduates might reduce their vulnerability to zombie attacks.
+
+:::
+
+::: {.callout-caution icon=false title="Extract 3"}
+
+This study offers insights into broader psychological phenomena and practical interventions. Governments around the world should take these findings and incorporate them into their disaster relief programs. This will enable policymakers and educators to further enhance individuals’ capacity to critically evaluate their preparedness, bridging the gap between perceived and actual abilities. Moreover, this research illuminates the ways in which fictional contexts can impact real-world perceptions, shedding light on cognitive biases and media’s potential to shape individuals’ self-assessment (Masterson, 2020). As the world faces increasingly diverse and unpredictable challenges, understanding how individuals approach threats from the zombie apocalypse helps foster a holistic approach to readiness in an ever-changing landscape.
+
+:::
+
+:::: {.callout-note icon=false collapse="true" title="Show me one possible answer"}
+
+This is one possible answer. You may have noticed other things too.
+
+**Extract 1 (findings)**
+
+  * The author says whether the findings agree or disagree with previous studies, but does not go any further. The reader is not told why this matters or why it might be the case.
+  * The first sentence promises “nuanced insights”, but the nuance is never explained. The last sentence says the findings add to our understanding without saying what they add.
+  * “More likely to feel prepared” sounds like a claim about how often something happened, which a qualitative study is not designed to show.
+  * The writing is wordy and not very clear.
+
+A stronger version might look like this:
+
+::: {style="margin-left: 2em;"}
+
+In line with Lincoln and Reedus (2014), participants reported that watching zombie TV shows helped them feel better prepared for the apocalypse. Interestingly, our participants identified that engaging with media meant that they gained advantages that would be useful practically (e.g. where to hide, how to source food), whereas participants in Lincoln and Reedus’s (2014) study reported that it demonstrated the importance of working alongside others to survive. One possible reason for this is that our participants did not have pre-existing relationships, whereas those in Lincoln and Reedus’s (2014) study were part of the same zombie apocalypse preparedness group. As demonstrated by Stone et al. (2021), increased contact with others who share your views and beliefs can make you more likely to find group support valuable. This is supported by previous research which suggests that people who interact with others who contribute to a shared goal are more likely to benefit from peer support than those who do not (Harrelson et al., 2019).
+
+:::
+
+This version goes into more depth. It compares the findings with a previous study, discusses how they are similar and different, and suggests why the difference might have occurred, using evidence and theory.
+
+**Extract 2 (limitations)**
+
+  * Three limitations are each covered in one sentence, so none of them is explored in any depth.
+  * Generalisability is a criterion for quantitative research. Transferability would be more relevant.
+  * There are no links to the evidence base.
+
+A stronger version might look like this:
+
+::: {style="margin-left: 2em;"}
+
+A key limitation of this study was that we were unable to determine how postgraduate students, specifically, might be able to reduce their vulnerability to zombie attacks. Williams (2021) proposed that this group were most at risk as a) zombies prefer the brains of those who have graduated, and b) they also gravitate towards those who are currently in Higher Education. When you combine this with Anderson (2004), who found that apocalyptic self-efficacy is reduced with age, postgraduate students are a particularly vulnerable group. In our study, questions were not targeted specifically at the postgraduate experience. One way to address this would be to include questions that ask specifically about postgraduate students, to better understand their experiences, beliefs and values. Previous research has used similar questions when exploring postgraduates’ beliefs about the Loch Ness monster (Inverness, 2020), and so these could be adapted for the current topic.
+
+:::
+
+This version covers only one limitation, but goes beyond description. It uses the literature to explain why the limitation matters and suggests how future research could address it.
+
+**Extract 3 (implications)**
+
+  * The implications go much too far. A small qualitative study cannot tell governments what to put in their disaster relief programmes.
+  * The second sentence makes a big claim without saying which findings it is based on.
+  * Masterson (2020) is cited, but the reader is not told what Masterson found.
+  * The writing is wordy, and the last sentence is very general.
+
+A stronger version might look like this:
+
+::: {style="margin-left: 2em;"}
+
+Our study suggests that media can have a positive influence by helping to support preparedness for a zombie apocalypse. This is consistent with previous research, with Jovovich (2022) reporting that the number of people signing up for survival skills training increases with the number of hours of zombie TV and films watched in a year. In our study, participants perceived a disparity between media and the realities of surviving the apocalypse. This has implications for those wishing to support preparedness for a zombie apocalypse, as improvements could be made by increasing understanding and awareness of the emotional context of survival. With the number of postgraduate students in the UK increasing steadily (from 100,000 in 2012 to 265,000 in 2022) (Miller & Bingbing, 2023), it is more important than ever that those who are at particular risk are confident in their abilities to survive a zombie apocalypse.
+
+:::
+
+This version cites evidence to support the implication, explains why it matters, and makes a concrete suggestion that follows from the findings.
+
+::::
 
 ### Anything else?
 
 The points above are the key components that we would expect to see in a Discussion section, with some guidance on how to go beyond description. However, you might also consider strengths and future research. It’s also good to include a brief conclusion. You won’t have the word count available to go into the same detail as in these papers, so try to use the examples above to really focus on what you can incorporate within your Discussion section to strengthen your evaluative writing.
-
-
-
-
