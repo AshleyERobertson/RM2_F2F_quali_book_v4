@@ -212,7 +212,7 @@ These are just a few example questions. You are encouraged to develop these idea
 
 ### Topic 2: Mental Health
 
-There has been increasing concern about the mental health of students at university. In a survey of over 2,000 students, suicide ideation was reported by 2%.  Anxiety and depression symptoms were also commonly reported (Eisenberg et al., 2007). Another study conducted over two time points found that mental health problems are persistent and that many people do not seek the help they need (Zivin et al., 2009). 
+There has been increasing concern about the mental health of students at university. In a survey of over 2,000 students, suicide ideation was reported by 2%. Anxiety and depression symptoms were also commonly reported (Eisenberg et al., 2007). Another study conducted over two time points found that mental health problems are persistent and that many people do not seek the help they need (Zivin et al., 2009). 
 
 Interestingly, it has been shown that sleep disturbances in students, when treated, can also improve mental health status (Freeman et al., 2017), suggesting a close link between sleep and mental health. The American Academy of Sleep Medicine and the Sleep Research Society recommend that adults (aged 18–60) sleep 7 hours or more on a regular basis for optimal health (Watson et al., 2015). Students’ mental health has also received media attention, with articles suggesting that there is a “mental health crisis” (Thomas, 2018).   
 
@@ -327,7 +327,7 @@ Mitchell, R., & Popham, F. (2008). Effect of exposure to natural environment on 
 
 Nisbet, E. K., Zelenski, J. M., & Murphy, S. A. (2011). Happiness is in our nature: Exploring nature relatedness as a contributor to subjective well-being. *Journal of Happiness Studies*, *12*(2), 303–322. https://doi.org/10.1007/s10902-010-9197-7
 
-Royal Society for the Protection of Birds. (2010). *The state of the UK’s birds 2010*. https://www.rspb.org.uk/globalassets/downloads/documents/conservation-science/state-of-the-uks-birds_2010.pdf
+Royal Society for the Protection of Birds. (2010). *The state of the UK’s birds 2010*. https://www.bto.org/our-work/science/publications/reports/state-uks-birds/2010
 
 Takano, T., Nakamura, K., & Watanabe, M. (2002). Urban residential environments and senior citizens’ longevity in megacity areas: The importance of walkable green spaces. *Journal of Epidemiology and Community Health*, *56*(12), 913–918. https://doi.org/10.1136/jech.56.12.913
 
@@ -361,7 +361,7 @@ Freeman, D., Sheaves, B., Goodwin, G. M., Yu, L.-M., Nickless, A., Harrison, P. 
 
 Gulliver, A., Griffiths, K. M., & Christensen, H. (2010). Perceived barriers and facilitators to mental health help-seeking in young people: A systematic review. *BMC Psychiatry*, *10*, Article 113. https://doi.org/10.1186/1471-244X-10-113
 
-Mowbray, C. T., Megivern, D., Mandiberg, J. M., Strauss, S., Stein, C. H., Collins, K., . . . Lett, R. (2006). Campus mental health services: Recommendations for change. *American Journal of Orthopsychiatry*, *76*(2), 226–237.
+Mowbray, C. T., Megivern, D., Mandiberg, J. M., Strauss, S., Stein, C. H., Collins, K., Kopels, S., Curlin, C., & Lett, R. (2006). Campus mental health services: Recommendations for change. *American Journal of Orthopsychiatry*, *76*(2), 226–237.
 
 Raunic, A., & Xenos, S. (2008). University counselling service utilisation by local and international students and user characteristics: A review. *International Journal for the Advancement of Counselling*, *30*(4), 262–267.
 

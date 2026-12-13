@@ -2,7 +2,7 @@
 
 ## Report Writing Guide
 
-This section is intended to help you in the write up of your qualitative project report.  When writing your report, remember to use the other resources available to you:
+This section is intended to help you in the write up of your qualitative project report. When writing your report, remember to use the other resources available to you:
 
 - Chapter 13 in [Braun & Clarke (2013)](https://go.exlibris.link/5g3nFfGx){target="_blank"} is excellent support for writing up qualitative research
 - The feedback your group received on your group proposal
@@ -127,7 +127,7 @@ Remember: just like in a quantitative report, this section shows what has been d
 
 #### Method (suggested word count: 350–450 words)
 
-The aim of the method section is to clearly report how your study was conducted – the reader should be able to re-run your research from the details provided. In this case, report details of your focus group and the qualitative analysis you used. True ‘replication’ is difficult due to the central role of the researcher in influencing some aspects of the research such as analysis.  This is not an experiment.
+The aim of the method section is to clearly report how your study was conducted – the reader should be able to re-run your research from the details provided. In this case, report details of your focus group and the qualitative analysis you used. True ‘replication’ is difficult due to the central role of the researcher in influencing some aspects of the research such as analysis. This is not an experiment.
 
 **Participants & Recruitment**
 
@@ -154,9 +154,9 @@ See Braun & Clarke (2013, pp. 36–37, 303–304) and [Lab 6 Activity 2](01_labs
 In this section, explain:
 
 - What analysis method you used and your theoretical approach (see question 6 in the [FAQs on the qualitative report](08_FAQs.qmd#qualitative-report)).
-- The stages of your qualitative analysis. Be clear and specific, as qualitative work is sometimes criticised for being vague. Use recognised guidelines (e.g., Braun & Clarke for Reflexive Thematic Analysis).
+- The phases of your qualitative analysis. Be clear and specific, as qualitative work is sometimes criticised for being vague. Use recognised guidelines (e.g., Braun & Clarke for Reflexive Thematic Analysis).
 
-When outlining the stages:
+When outlining the phases:
 
 - Give a brief summary of the full process, linked to the relevant framework (e.g., RTA). Around three to four sentences total is enough for this length of report.
 - You can keep some phases short (e.g., “familiarisation with the data (Phase 1); coding (Phase 2)…”).

@@ -33,7 +33,7 @@ Decide whether each statement is true or false. Why?
 5. Qualitative research is easier than quantitative research.
 6. Qualitative research can still produce meaningful conclusions from a small sample.
 7. Two researchers analysing the same qualitative data could reach different conclusions and both be right.
-8. The researcher's background and assumptions should be kept out of qualitative analysis to avoid bias.
+8. The researcher’s background and assumptions should be kept out of qualitative analysis to avoid bias.
 
 :::
 
@@ -50,13 +50,13 @@ Choose whether a quantitative or qualitative design is most appropriate for each
 
 ## Week 2 Lab 2: Groupwork and RQs
 
-In Lab 2, you will work in the groups that you will be in for the rest of the semester. You will be able to find your group in the Course Information section on Moodle. In these groups, you will a) design, run and transcribe a focus group with a group in your lab as your participants, b) participate in another group's focus group, and c) write a qualitative group proposal. 
+In Lab 2, you will work in the groups that you will be in for the rest of the semester. You will be able to find your group in the Course Information section on Moodle. In these groups, you will a) design, run and transcribe a focus group with a group in your lab as your participants, b) participate in another group’s focus group, and c) write a qualitative group proposal. 
 
-In today's lab, there will be some time spent getting to know each other, then we will ask you to develop a group agreement (see below). You should also discuss the different topics that you can choose for your project (see the [Topic Guide](02_preparation.qmd#topic-guide) in the Preparation chapter), seeing whether any stand out as preferred options among the group.
+In today’s lab, there will be some time spent getting to know each other, then we will ask you to develop a group agreement (see below). You should also discuss the different topics that you can choose for your project (see the [Topic Guide](02_preparation.qmd#topic-guide) in the Preparation chapter), seeing whether any stand out as preferred options among the group.
 
 ### Lab 2 Activity 1: Introductions and Group Agreement
 
-Introduce yourselves: What's your name, what's your favourite R function, and what are you most interested in about psychology?
+Introduce yourselves: What’s your name, what’s your favourite R function, and what are you most interested in about psychology?
 
 We appreciate that group work can be challenging and we want to support you to have an enjoyable and educational group work experience. To that end, we would like each group to create a group agreement that all members sign. The purpose of this is for the group to come together and establish common ground and rules that each of the group members is committed to. 
 
@@ -86,9 +86,9 @@ On your own, write your answers to these questions:
 
 In your groups, have a look at the Topic Guide. There are three topics to choose from: Green Spaces, Belonging and Mental Health. 
 
-As part of the group allocation, you will have been asked what topic you preferred. Are you all in agreement? Either way, have a look over the topics together. You might know immediately what you'd like to focus on, or might need to discuss all of them in your group. 
+As part of the group allocation, you will have been asked what topic you preferred. Are you all in agreement? Either way, have a look over the topics together. You might know immediately what you’d like to focus on, or might need to discuss all of them in your group. 
 
-Once you've chosen a topic (you might not manage this in the lab, which is fine!), have a think about possible research questions. You will need to have a finalised RQ for your group proposal, which is submitted in Week 5. 
+Once you’ve chosen a topic (you might not manage this in the lab, which is fine!), have a think about possible research questions. You will need to have a finalised RQ for your group proposal, which is submitted in Week 5. 
 
 ## Week 3 Lab 3: Ethics
 
@@ -98,21 +98,21 @@ In Lab 3, we will cover ethics and you will complete two activities within your 
 
 In your groups, act as the University ethics review board. For each of the three proposed studies below, identify the potential ethical issues, and decide whether you would approve the study or not. Explain why.
 
-::: {.callout-caution icon=false title="Study A: Adult learners' experiences of online postgraduate study"}
+::: {.callout-caution icon=false title="Study A: Adult learners’ experiences of online postgraduate study"}
 
 An MSc student plans to interview 10 adults on online postgraduate programmes at other UK universities about how they balance study with work and family life. Interviews will take place on Microsoft Teams and be audio-recorded with consent; transcripts will use pseudonyms, and the recordings will be deleted once transcribed.
 
 :::
 
-::: {.callout-caution icon=false title="Study B: University students' experiences of bereavement"}
+::: {.callout-caution icon=false title="Study B: University students’ experiences of bereavement"}
 
-A postgraduate researcher plans to interview 8 undergraduates whose parent has died in the past six months, recruiting them through the University's Student Support Service, to understand how bereavement affects their studies and sense of belonging. Interviews will last up to 90 minutes, and the researcher, who has no counselling training, will give participants a list of support services at the end.
+A postgraduate researcher plans to interview 8 undergraduates whose parent has died in the past six months, recruiting them through the University’s Student Support Service, to understand how bereavement affects their studies and sense of belonging. Interviews will last up to 90 minutes, and the researcher, who has no counselling training, will give participants a list of support services at the end.
 
 :::
 
-::: {.callout-caution icon=false title="Study C: Students' experiences of academic misconduct"}
+::: {.callout-caution icon=false title="Study C: Students’ experiences of academic misconduct"}
 
-A lecturer plans to interview students on the course they currently teach about times they have used AI tools or other shortcuts in assessed work, to understand the pressures that lead to academic misconduct. Interviews will take place in the lecturer's office during the semester, and participants will be told that everything they say will remain completely confidential.
+A lecturer plans to interview students on the course they currently teach about times they have used AI tools or other shortcuts in assessed work, to understand the pressures that lead to academic misconduct. Interviews will take place in the lecturer’s office during the semester, and participants will be told that everything they say will remain completely confidential.
 
 :::
 
@@ -177,7 +177,7 @@ If you have developed a research question that means you need different focus gr
 If you develop new questions that have not been adapted from the bank of questions provided, please ensure you do the following:
 
 1. Questions must be developed using the guidance provided to you in this lab and the information in [How to structure your focus group schedule](03_data_collection_processing.qmd#how-to-structure-your-focus-group-schedule) in the Data collection and processing chapter.
-2. You **must** attend your tutor's office hours and ask for feedback on your questions. 
+2. You **must** attend your tutor’s office hours and ask for feedback on your questions. 
 
 If, however, you only use questions from the bank that is supplied or make minor tweaks, you are not *required* to formally discuss these with your tutor (although you are welcome to do so if you have specific questions that you want to ask). 
 
@@ -189,7 +189,7 @@ Please have your Research Question ready for your tutor, and discuss it with the
 
 **Step 1: Write your answers**
 
-On your own, write your answers to these questions. Don't show them to anybody.
+On your own, write your answers to these questions. Don’t show them to anybody.
 
 ::: {.callout-note icon=false title="Questions"}
 
@@ -204,14 +204,14 @@ Split into pairs. One person is the interviewer, the other is the participant. T
 
 ::: {.callout-note icon=false title="Interview questions"}
 
-1. What does it feel like when something you've been learning finally clicks?
-2. Can you tell me about a time when you tried to learn something new that didn't go as well as you'd hoped? What happened?
+1. What does it feel like when something you’ve been learning finally clicks?
+2. Can you tell me about a time when you tried to learn something new that didn’t go as well as you’d hoped? What happened?
 
 **Probes (for the interviewer):**
 
-  * "Can you tell me more about that?"
-  * "What happened next?"
-  * "How did that feel at the time?"
+  * “Can you tell me more about that?”
+  * “What happened next?”
+  * “How did that feel at the time?”
 
 :::
 
@@ -233,12 +233,12 @@ Look at the following focus group questions. For each, decide whether it should 
 
 ::: {.callout-caution icon=false title="Focus group questions"}
 
-*Research Question: How does students' sense of belonging relate to participation in team sport?*
+*Research Question: How does students’ sense of belonging relate to participation in team sport?*
 
 1. How many hours of group sport do you participate in each week?
 2. What does being a part of a team mean to you?
 3. How has your sense of belonging improved since joining your sports group?
-4. I'm going to go round the group one at a time. I need each person to tell me about a time where they've felt that they haven't belonged to their team, and how that impacted on them personally?
+4. I’m going to go round the group one at a time. I need each person to tell me about a time where they’ve felt that they haven’t belonged to their team, and how that impacted on them personally?
 5. Tell me, on a scale from 1-5, how much do you feel like you belong to a sports team?
 6. Do you like being a part of a sports team?
 
@@ -248,33 +248,33 @@ Look at the following focus group questions. For each, decide whether it should 
 ## Week 5 Lab 5: Running a Focus Group
 
 
-In this week's lab, we will cover some key things that you will need to know in order to run a focus group. We also have some activities for you to do in groups. Before your focus group, make sure your group has decided who is doing what, using the [focus group tasks](02_preparation.qmd#focus-group-task-allocation-see-lab-5) in the Preparation chapter.
+In this week’s lab, we will cover some key things that you will need to know in order to run a focus group. We also have some activities for you to do in groups. Before your focus group, make sure your group has decided who is doing what, using the [focus group tasks](02_preparation.qmd#focus-group-task-allocation-see-lab-5) in the Preparation chapter.
 
 ### Lab 5 Activity 1: Focus group role play
 
-Your lab lead will give each of you a role to play. Each role is based on a challenging thing participants might do during a focus group. Don't tell anyone what your role is.
+Your lab lead will give each of you a role to play. Each role is based on a challenging thing participants might do during a focus group. Don’t tell anyone what your role is.
 
 The moderator asks the questions below. Answer according to your role (overacting is welcome and encouraged!). You can assume that setting the scene, the warm-up and the other starting bits are done, so jump straight into the questions.
 
 ::: {.callout-note icon=false title="Focus group questions"}
 
-*Topic: Postgraduate students' experiences of using study spaces on campus*
+*Topic: Postgraduate students’ experiences of using study spaces on campus*
 
 1. Can you tell me about your favourite study spot on campus – what is it and why do you like it?
-2. Can you tell me about a time when a study space didn't work for you? What happened and why was it a bad experience?
+2. Can you tell me about a time when a study space didn’t work for you? What happened and why was it a bad experience?
 3. Does studying with other people change where you choose to study? If so, how?
 
 **Probes (for the moderator):**
 
-  * "Can you say a bit more about that?"
-  * "What was that like for you?"
-  * "Does anyone have a different experience?"
-  * "We've heard a lot from some people – I'd be interested to hear from anyone who hasn't had a chance yet."
-  * "That's interesting – I'd like to come back to the question about..."
+  * “Can you say a bit more about that?”
+  * “What was that like for you?”
+  * “Does anyone have a different experience?”
+  * “We’ve heard a lot from some people – I’d be interested to hear from anyone who hasn’t had a chance yet.”
+  * “That’s interesting – I’d like to come back to the question about...”
 
 :::
 
-After you've finished the mini focus group, try to guess what each other's roles were. Don't tell each other until you've made your guesses! Then discuss:
+After you’ve finished the mini focus group, try to guess what each other’s roles were. Don’t tell each other until you’ve made your guesses! Then discuss:
 
 ::: {.callout-note icon=false title="Discussion questions"}
 
@@ -293,7 +293,7 @@ In your groups, discuss the following scenarios. What might you do if these happ
 1. Nobody answers the question you have asked
 2. The conversation goes completely off-topic
 3. One participant dominates the conversation
-4. One participant is seemingly uncomfortable and doesn't say anything
+4. One participant is seemingly uncomfortable and doesn’t say anything
 5. Participants not feeling comfortable/confident answering questions in English
 
 :::
@@ -314,11 +314,11 @@ Jane:...I grew up in Brighton and you see men holding hands all the time in Brig
 
 Interviewer: And, when did you come out?
 
-Jane: I came out in the first year of university so I must have been 19 or 20, I had a gap year before going to Durham...my mum freaked a bit, she was totally okay, but I think even for her – someone who lives in Brighton and writes for the Guardian – two gay kids was a bit much... my Aunty Julie, my mum's sister, was absolutely wonderful though, and she's a lesbian...
+Jane: I came out in the first year of university so I must have been 19 or 20, I had a gap year before going to Durham...my mum freaked a bit, she was totally okay, but I think even for her – someone who lives in Brighton and writes for the Guardian – two gay kids was a bit much... my Aunty Julie, my mum’s sister, was absolutely wonderful though, and she’s a lesbian...
 
 :::
 
-Did you all agree on all the points? If not, why not? Remember that there is no one 'correct' answer; it's not unusual to have different opinions about how you should approach it!
+Did you all agree on all the points? If not, why not? Remember that there is no one ‘correct’ answer; it’s not unusual to have different opinions about how you should approach it!
 
 ### Lab 6 Activity 2: Who are you as a researcher?
 
@@ -328,7 +328,7 @@ On your own, think about the questions below. Your participants will be other po
 
   * What was your first degree or previous work? How might that shape how you approach research?
   * What did you expect qualitative research to be like?
-  * How is your background similar to your participants', and how is it different?
+  * How is your background similar to your participants’, and how is it different?
   * Where might you assume they share your experiences or views, rather than asking?
 
 :::
@@ -357,20 +357,20 @@ In this lab, we focus on coding (Phase 2 of reflexive thematic analysis) and loo
 ### Lab 7 Activity 1: Coding
 
   * Read the transcript extract below and become familiar with it. Make some initial notes.
-  * In your groups, code the extract together. Note down anything that seems important and that you think captures what is going on in the data. Do you all agree on the codes, or are there differences of opinion? (It's okay if you don't all agree!)
+  * In your groups, code the extract together. Note down anything that seems important and that you think captures what is going on in the data. Do you all agree on the codes, or are there differences of opinion? (It’s okay if you don’t all agree!)
   * Post the codes your group has chosen [on Mentimeter](https://www.menti.com/al2exezderao).
 
 ::: {.callout-tip icon=false title="Interview extract"}
 
-Extract from E_NM4 Interview, [LGBT staff networks on UK Data Service](https://reshare.ukdataservice.ac.uk/855322/). "[…]" shows where we have shortened the extract.
+Extract from E_NM4 Interview, [LGBT staff networks on UK Data Service](https://reshare.ukdataservice.ac.uk/855322/). “[…]” shows where we have shortened the extract.
 
 **RESEARCHER:** So, how do you, how do you influence the organisation or how do you try to influence the organisation?
 
 **CHARLES:** Erm, the best person to go to in this organisation is, Lillian.
 
-**RESEARCHER:** Why's that?
+**RESEARCHER:** Why’s that?
 
-**CHARLES:** Because, erm, she'll give you a cut and dry answer, a yes or a no, erm, which is great, 'cause that's what you want […] if you go to the levels of management within the Trust, it always gets passed to other people, erm, one example of this is when we got the rainbow lanyard […] Leo had gone to HR and HR had said, oh, it's the uniform policy, we don't own that, you'll have to go to ops, operations, so Leo went to operations and they said, oh, we don't own that policy, it'll be HR, you'll have to go to them […] and it just went round and round and round and for like, ten days, Leo was like, I don't know where to go with it, I really don't know what we do, no-one will take ownership. So, I, I picked one of the lanyards up, walked into Lillian's office and said, do you like this, and she said, oh yeah, it's great, can I have one, and I was like, yep, there we go. […] immediately she went, no, this is, this is what it's for, this is what it is, put them out, and I think, you know, sometimes you just need someone who's gonna make them decisions and be like, yes actually, we'll support it.
+**CHARLES:** Because, erm, she’ll give you a cut and dry answer, a yes or a no, erm, which is great, ’cause that’s what you want […] if you go to the levels of management within the Trust, it always gets passed to other people, erm, one example of this is when we got the rainbow lanyard […] Leo had gone to HR and HR had said, oh, it’s the uniform policy, we don’t own that, you’ll have to go to ops, operations, so Leo went to operations and they said, oh, we don’t own that policy, it’ll be HR, you’ll have to go to them […] and it just went round and round and round and for like, ten days, Leo was like, I don’t know where to go with it, I really don’t know what we do, no-one will take ownership. So, I, I picked one of the lanyards up, walked into Lillian’s office and said, do you like this, and she said, oh yeah, it’s great, can I have one, and I was like, yep, there we go. […] immediately she went, no, this is, this is what it’s for, this is what it is, put them out, and I think, you know, sometimes you just need someone who’s gonna make them decisions and be like, yes actually, we’ll support it.
 
 :::
 
@@ -380,11 +380,11 @@ Below is an extract from a focus group with students, and two analyses of it. Th
 
 ::: {.callout-tip icon=false title="Focus group extract"}
 
-**Mei:** I've only ever put something in the group chat once, and that was because the landlord said 'sort it out between you'.
+**Mei:** I’ve only ever put something in the group chat once, and that was because the landlord said ‘sort it out between you’.
 
 **Jonah:** Same. It has to be something big. Like, a flood.
 
-**Mei:** Yeah, you don't want to be that flatmate.
+**Mei:** Yeah, you don’t want to be that flatmate.
 
 **Ruth:** I left a note on the fridge once. But I made it sound like it was from all of us. [laughter]
 
@@ -402,11 +402,11 @@ Below is an extract from a focus group with students, and two analyses of it. Th
 
 ::: {.callout-caution icon=false title="Analyst B"}
 
-**Codes:** Needing a good reason to complain; Not wanting to be 'that flatmate'; Hiding who is complaining
+**Codes:** Needing a good reason to complain; Not wanting to be ‘that flatmate’; Hiding who is complaining
 
-**Theme:** 'You don't want to be that flatmate': complaining as something you need a reason for
+**Theme:** ‘You don’t want to be that flatmate’: complaining as something you need a reason for
 
-**Analysis:** Participants treated raising a problem as something that needs a good reason. Mei only did it when the landlord told her to, and Jonah's "a flood" sets the bar high. Mei's "that flatmate" suggests that people who complain are seen as a type to avoid, and Ruth's note "from all of us" hides who is complaining. All participants were angry with their flatmates.
+**Analysis:** Participants treated raising a problem as something that needs a good reason. Mei only did it when the landlord told her to, and Jonah’s “a flood” sets the bar high. Mei’s “that flatmate” suggests that people who complain are seen as a type to avoid, and Ruth’s note “from all of us” hides who is complaining. All participants were angry with their flatmates.
 
 :::
 

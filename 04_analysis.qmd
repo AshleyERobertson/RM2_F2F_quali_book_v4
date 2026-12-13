@@ -53,7 +53,7 @@ Also note your own responses to the data (for example, how do you feel when you 
   * What was unfamiliar or surprising?
   * Why are you reacting to the data in that way?
 
-### Phase 2: Generating initial codes (p.59)
+### Phase 2: Coding (p.59)
 
   * Codes identify a feature of the data that seems interesting or relevant to your research question
   * The process of coding involves going through the transcript and thinking about the data, and picking out what seems interesting/important.
