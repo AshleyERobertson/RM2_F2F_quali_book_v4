@@ -1,2 +1,48 @@
-# Employability Resources
+# Employability {#appendix_b_employability}
 
+This appendix is optional. It picks out some of the skills you develop in the qualitative project and shows where similar skills appear in job descriptions, so that you can talk about them when you apply for jobs or further study.
+
+The University’s [Embedding Employability Framework](https://www.gla.ac.uk/myglasgow/learningandteaching/studentskills/abouttheframework/){target="_blank"} aims to help students recognise the skills they build during their degree and explain them to others. Many of these skills come from the work you are already doing on your course, so you don’t need to do anything extra to develop them. The harder part is often noticing them and putting them into words.
+
+## Skills you develop in the qualitative project
+
+| Skill | Where you use it in RM2 |
+|---|---|
+| Designing research | Writing your research question and focus group questions (Labs 2 and 4) and the group proposal |
+| Running a focus group | Facilitating or taking notes in your group’s focus group, and taking part in another group’s (Lab 5 and Week 8) |
+| Research ethics and data protection | Judging the ethics of research studies (Lab 3), gaining informed consent from your participants, and de-identifying your transcript (Lab 6) |
+| Qualitative analysis | Coding your transcript and developing themes (Labs 7 and 9) for your report |
+| Teamwork | Planning the project, sharing tasks and agreeing decisions with your group |
+| Written communication | Writing your report for a reader who was not in the focus group |
+| Reflexivity | Thinking about how your own experiences and views shape the research (Lab 6 and your reflexive diary) |
+
+## What job descriptions ask for
+
+Many jobs ask for the skills in the table above. The job profiles below come from [Prospects](https://www.prospects.ac.uk/){target="_blank"}, a UK graduate careers website. Each one describes what the job involves, the skills employers look for and the usual routes in. All four list psychology as a useful degree subject.
+
+- [Social researcher](https://www.prospects.ac.uk/job-profiles/social-researcher){target="_blank"}: carrying out interviews and other qualitative fieldwork, analysing the findings, making sure the research meets ethical and data protection standards, and writing reports.
+- [Government social research officer](https://www.prospects.ac.uk/job-profiles/government-social-research-officer){target="_blank"}: drafting interview guides, analysing interview data, protecting participants and handling sensitive information, and explaining findings and their limitations to people who are not researchers. Entry routes ask for training in research methods, and qualitative methods and research ethics are among the topics that count.
+- [Market researcher](https://www.prospects.ac.uk/job-profiles/market-researcher){target="_blank"}: moderating focus groups, analysing focus group transcripts to find patterns, and presenting the results.
+- [UX researcher](https://www.prospects.ac.uk/job-profiles/ux-analyst){target="_blank"}: interviewing and observing users of websites and apps, analysing their feedback to understand what they need, and presenting findings to design and product teams.
+
+When you read a job advert, compare its list of skills with the table above. You will often find that you have an example from RM2 for several of them.
+
+## Putting your skills into words
+
+::: {.callout-note title="Reflect on your skills" icon=false}
+
+Choose one skill from the table and answer these questions in a few sentences each:
+
+1. What exactly did you do? Describe it so that someone who has never done qualitative research would understand.
+2. What was difficult, and how did you deal with it?
+3. What did you learn, and how could you use it in a job you are interested in?
+
+:::
+
+Your answers can be the starting point for a line on your CV or an answer in an interview. For example, a CV line might say: “Designed and facilitated a focus group on students’ sense of belonging, including gaining informed consent from participants, and de-identified the transcript before analysis.”
+
+In interviews, employers often ask you to describe a time you used a particular skill. A common way to structure your answer is STAR: the Situation, the Task you had to do, the Action you took and the Result.
+
+## Where to get support
+
+The University’s [Careers, Employability & Opportunity](https://www.gla.ac.uk/myglasgow/careers/){target="_blank"} service supports taught postgraduate students, and graduates for up to two years after graduating. You can [get one-to-one advice](https://www.gla.ac.uk/myglasgow/careers/career-development/getadvice){target="_blank"} through Peer Career Support or Career Coaching, and the [Your Future: Careers & Employability](https://www.gla.ac.uk/myglasgow/careers/career-development/courses-pathways/){target="_blank"} Moodle course gives an overview of the support available.

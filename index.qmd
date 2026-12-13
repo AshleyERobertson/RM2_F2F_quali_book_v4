@@ -2,9 +2,8 @@
 
 In this book, you will find the resources you need to complete the qualitative project for your Research Methods 2 course. 
 
-We will work through the book step-by-step, linking to relevant sections on Moodle. However, as the resources are made available from the start, you will also have some flexibility to work at a pace that suits you. 
+We will work through the book step by step, linking to relevant sections on Moodle. However, as the resources are available from the start, you can also work at a pace that suits you. 
 
-You will become familiar with the book in the labs, as it supports the teaching there and helps guide you through the two main summative assignments for this course (the group proposal and the individual report). 
+You will get to know the book in the labs, as it supports the teaching there and guides you through the two summative assignments for the qualitative project: the group proposal and the individual report. The assessment information for both is on Moodle.
 
-You will find links to each chapter at the left hand side of the page, and then there will be links to each heading within a chapter at the right hand side.
-
+You will find links to each chapter on the left-hand side of the page, and links to each heading within a chapter on the right-hand side. If you have a question about the project, check the [FAQs](08_FAQs.qmd) first. The appendices on [qualitative research showcases](appendix_a_showcase.qmd) and [employability](appendix_b_employability.qmd) are optional extra reading.
