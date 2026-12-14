@@ -83,6 +83,7 @@ format:
     code-line-numbers: true
     code-overflow: wrap
     code-copy: hover
+    link-external-newwindow: true
     highlight-style: a11y
     mainfont: ''
     monofont: ''
